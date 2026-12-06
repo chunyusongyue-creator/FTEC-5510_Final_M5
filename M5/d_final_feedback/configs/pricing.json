@@ -1,0 +1,6 @@
+{
+  "status": "NA",
+  "note": "No verified provider price for this batch was available when the experiment ran. Monetary cost is therefore reported as NA; only token counts are authoritative. Fill in the verified values (and keep the old ones in history) before quoting any cost in the report.",
+  "entries": [],
+  "schema": ["model_name", "provider", "input_cache_hit_per_mtok", "input_cache_miss_per_mtok", "output_per_mtok", "currency", "effective_date", "source"]
+}

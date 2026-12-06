@@ -1,0 +1,1395 @@
+{
+  "created_utc": "2026-12-04T00:40:12+00:00",
+  "rule": "Every file under 5510 final (excluding M5/**) and every file under M3_v2_DELIVERY. M5 original top-level files are hashed separately.",
+  "tree_roots": {
+    "project_root": "/mnt/data/FTEC5510_Integrated",
+    "m3_v2_delivery": "/mnt/data/FTEC5510_Integrated/M3_v2_DELIVERY"
+  },
+  "file_count": 346,
+  "files": {
+    "project_root::.gitignore": {
+      "sha256": "4fcb67e70d97d598e23409a3bec67b3008e674ec34bf510cf0dff4292eff72fc",
+      "size": 82
+    },
+    "project_root::.mcp.json": {
+      "sha256": "0d63b2dc60193c0c5501f8d5c199dbb3bd300bd70578670edc713d1df50dac65",
+      "size": 534
+    },
+    "project_root::M1/7_Member1_Final_Handoff/README.md": {
+      "sha256": "4b32e87ea59c7a87fcd7e918f6f638c32035cb6f77a9bbb19d9138ee2642bac8",
+      "size": 23622
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/generator_snapshot/FREEZE.json": {
+      "sha256": "2c9411163e79a53cec17d8864c5097547fc19f3f7c7b442e8b7de9563dea8e86",
+      "size": 2044
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/generator_snapshot/config/default.json": {
+      "sha256": "114db344a7fb68871e44b90f2c5ca30b4d82ac848dec5eb30b8bb0d9aa17c131",
+      "size": 3844
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/generator_snapshot/requirements-lock.txt": {
+      "sha256": "4fd0bfba28c12210de56cf294958e401e71718da6e8a0e22c5eb512e13413c8b",
+      "size": 291
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/generator_snapshot/src/payment_risk/__init__.py": {
+      "sha256": "3556179120c7803d4a3e3e2e1d7b1641c1f7622ce055f5de1a5b8082b88f2a35",
+      "size": 64
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/generator_snapshot/src/payment_risk/documentation.py": {
+      "sha256": "8a3126d6f621c9a082c8b0c3504070b06b3e50a0c0c8d8f2f13c1c72ba858a76",
+      "size": 11502
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/generator_snapshot/src/payment_risk/evaluation.py": {
+      "sha256": "a96ebdd92db7609408c3e6a50c074a62ccc84bd3012fdafd89c0c1177c18cae8",
+      "size": 5072
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/generator_snapshot/src/payment_risk/features.py": {
+      "sha256": "de407b00c7aeda553bcbaeaee0c2c84eb7bf66133957fc36e01af6f1cf1c79d3",
+      "size": 14496
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/generator_snapshot/src/payment_risk/generator.py": {
+      "sha256": "4898460004fba8591b0cfb536aada43155179d3bb1c0ce2de0fa62bb1cc367ec",
+      "size": 25058
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/generator_snapshot/src/payment_risk/io.py": {
+      "sha256": "a0372e81f000c62bd50157794f96a3f1686682e8fcebe62d140bcb0a5e0b0dee",
+      "size": 1094
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/generator_snapshot/src/payment_risk/models.py": {
+      "sha256": "daf2a71ae04437df552309bbd4384c58f4601959648891d326a1d123bfd228d3",
+      "size": 6666
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/generator_snapshot/src/payment_risk/pipeline.py": {
+      "sha256": "095db320ce8eb0ad5f307f05b16c31d3186f3372fbb5deba1a56592b728862c5",
+      "size": 9848
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/generator_snapshot/src/payment_risk/quality.py": {
+      "sha256": "a23cdc12f02a91563d9ab8fb67be42a48da4dc890f84d6b6ac4351f1419c0731",
+      "size": 9315
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/generator_snapshot/src/payment_risk/reporting.py": {
+      "sha256": "6adff1b19a51a1a536493cea57952106ba9fc2d5df5db8d6239421548ed0486a",
+      "size": 8717
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/generator_snapshot/src/payment_risk/rules.py": {
+      "sha256": "1b95f583e13941db978d1a4db5ac7029215b5e23c86e80800ee0f194044de094",
+      "size": 7841
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/generator_snapshot/src/payment_risk/scenario_audit.py": {
+      "sha256": "6c940a55df0930cdcc8ec3f3e065bcae0c8489f1cde202ff3e268414c7d86093",
+      "size": 6753
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/generator_snapshot/src/payment_risk/tools.py": {
+      "sha256": "54ee5a333aa0e01764daa3fc31cd76fbfb6593a83683e93220b5cdb26dd495b4",
+      "size": 2274
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/history/calibration/candidates/rule_candidate_1.diff": {
+      "sha256": "e2a81f45c38af137e235ab451c3a25fbf883596a84cc37953abe47f63fb193b1",
+      "size": 2036
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/history/calibration/candidates/rule_candidate_1.py": {
+      "sha256": "fa2891ee11cbbe6f5146ba4d1f2bc9469f7247e5f6d5f342e3d1a5e928a726d2",
+      "size": 8166
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/history/calibration/candidates/rule_candidate_1_r3_synced.diff": {
+      "sha256": "6badf333e6ac6e1ca56d0d9ecea4d6a5ecebdd3f0999fdab6f4d478144a8250b",
+      "size": 1493
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/history/calibration/candidates/rule_candidate_1_r3_synced.py": {
+      "sha256": "acbf0069c2d77707d32ab610b6ef883226b64b139d0ad192045e7e22c6acc2fa",
+      "size": 8179
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/history/calibration/prepare_frozen_validation.py": {
+      "sha256": "4ab06c69270310da2967963e1339b7688e8c0df18b61942eed64c3572bf578f3",
+      "size": 11262
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/history/calibration/run_rule_candidate.py": {
+      "sha256": "7dd39448ed45f6f1c81ea01efea0540c66de6b0dbee7104d01b6b53e62a91c5f",
+      "size": 7070
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/history/calibration/run_rule_candidate_r3_sync.py": {
+      "sha256": "190a350c62c4ee5df94a97c2ac3c951141e80304dc1528215511b29dc3321eec",
+      "size": 7172
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/history/calibration/run_validation_sensitivity.py": {
+      "sha256": "adad40bb5f308f7a9a3da1e8d7a348a7e9b2915c673131314164a1406e1570a9",
+      "size": 7320
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/history/finalize_rule_policy.py": {
+      "sha256": "d467e1947b6b443e079bf712b32aef361b9eb6c7f4e4121ffd489ec0810c4f2e",
+      "size": 9953
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/history/tests/test_final_policy.py": {
+      "sha256": "cb43633abea447dd2c6d4e313e0b34669a851607aa91339913a00ba1a1e27151",
+      "size": 2910
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/history/tests/test_frozen_validation.py": {
+      "sha256": "f3fb22ad07ce989f97a3523cefbb7f361752098ea7ae2ce162b8b7a92700c97f",
+      "size": 2288
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/history/tests/test_project.py": {
+      "sha256": "2418c5f41a9a84b5c185695f167152fd764f7012b3afe53c47e993e59adc80e2",
+      "size": 12604
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/history/tests/test_review_regressions.py": {
+      "sha256": "eac6455df113186f521f1535e93313bf50760c9ce95ad0637a6519b2abc3c8db",
+      "size": 9573
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/history/tests/test_rule_candidate.py": {
+      "sha256": "5544a0b918d8ec6142aac93525e035c2b1bb190d9a0944f3d886823489b55b50",
+      "size": 2490
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/history/tests/test_rule_candidate_r3_sync.py": {
+      "sha256": "1fee4229b0a9f9b607969988dcdca844ec498c7b44fcc40581318e2bc4a8e93f",
+      "size": 2779
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/history/tests/test_validation_sensitivity.py": {
+      "sha256": "4417e3e966e5dde0c010ab120fadfc9345b9a25bbe8f165887b15bdd482a539c",
+      "size": 3115
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/integration/analyze_team_results.py": {
+      "sha256": "109c60cf6e4b2d058a1006b7ee38a3d7b046296c2eb7c7ec8c53d383102d1dc9",
+      "size": 7914
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/integration/formal_log_template.csv": {
+      "sha256": "b0804bad0adef944044349d9212a08854713262b60cc09378df0e9384cb87f9e",
+      "size": 113
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/integration/src/payment_risk/__init__.py": {
+      "sha256": "3556179120c7803d4a3e3e2e1d7b1641c1f7622ce055f5de1a5b8082b88f2a35",
+      "size": 64
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/integration/src/payment_risk/documentation.py": {
+      "sha256": "8a3126d6f621c9a082c8b0c3504070b06b3e50a0c0c8d8f2f13c1c72ba858a76",
+      "size": 11502
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/integration/src/payment_risk/evaluation.py": {
+      "sha256": "a96ebdd92db7609408c3e6a50c074a62ccc84bd3012fdafd89c0c1177c18cae8",
+      "size": 5072
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/integration/src/payment_risk/features.py": {
+      "sha256": "de407b00c7aeda553bcbaeaee0c2c84eb7bf66133957fc36e01af6f1cf1c79d3",
+      "size": 14496
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/integration/src/payment_risk/generator.py": {
+      "sha256": "4898460004fba8591b0cfb536aada43155179d3bb1c0ce2de0fa62bb1cc367ec",
+      "size": 25058
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/integration/src/payment_risk/io.py": {
+      "sha256": "2acce6f47afbb7898d9c701fda56d040a5493f4aa7c38e8d0cdcae68d409dbd8",
+      "size": 1072
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/integration/src/payment_risk/models.py": {
+      "sha256": "daf2a71ae04437df552309bbd4384c58f4601959648891d326a1d123bfd228d3",
+      "size": 6666
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/integration/src/payment_risk/pipeline.py": {
+      "sha256": "095db320ce8eb0ad5f307f05b16c31d3186f3372fbb5deba1a56592b728862c5",
+      "size": 9848
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/integration/src/payment_risk/quality.py": {
+      "sha256": "a23cdc12f02a91563d9ab8fb67be42a48da4dc890f84d6b6ac4351f1419c0731",
+      "size": 9315
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/integration/src/payment_risk/reporting.py": {
+      "sha256": "d6de72d8c656b8a58ddb1a1e20f77698778744bbb30339758d6a3c775c7f1b2f",
+      "size": 8601
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/integration/src/payment_risk/rules.py": {
+      "sha256": "1b95f583e13941db978d1a4db5ac7029215b5e23c86e80800ee0f194044de094",
+      "size": 7841
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/integration/src/payment_risk/scenario_audit.py": {
+      "sha256": "6c940a55df0930cdcc8ec3f3e065bcae0c8489f1cde202ff3e268414c7d86093",
+      "size": 6753
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/integration/src/payment_risk/tools.py": {
+      "sha256": "54ee5a333aa0e01764daa3fc31cd76fbfb6593a83683e93220b5cdb26dd495b4",
+      "size": 2274
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/policy_v1.2/FREEZE.json": {
+      "sha256": "c3923879392a4b8f6307efc3eb922d376431c620e33353b0130d3bfba8901f3f",
+      "size": 1932
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/policy_v1.2/Rule_Policy_v1.2_source.docx": {
+      "sha256": "11b7cf75758dcb10c05629497dcf2af8405dcce789bfd7990a3ae212d7cd5b8f",
+      "size": 75601
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/policy_v1.2/config.json": {
+      "sha256": "c2bff91113f251332393c03e0195b3c28dfa2517c81e95073f0628c368e53567",
+      "size": 3829
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/policy_v1.2/rules.py": {
+      "sha256": "265e686a91c02fab6eb2c6d48955e4487c24c8beb2fb8d845deda03be5d2d27b",
+      "size": 8549
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/provenance/FORMAL_DATA_MANIFEST.json": {
+      "sha256": "77018f744a55e8b0d950c508d5c3b95992e4bff225a7346895a85b92eaa81410",
+      "size": 10653
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/provenance/input_documents/Payment_Risk_Scenarios.docx": {
+      "sha256": "02f9e7a0a74a95fe39c1c14516104d3bd68335edf0f733da7c6d71a8cc7de252",
+      "size": 37401
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/provenance/input_documents/Rule_Policy_v1.1_reference.docx": {
+      "sha256": "2da44a90b7704f7595a004fe5afda9bc8bef9333dcbb4af5b6f4ca6dfbee1227",
+      "size": 71917
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/provenance/stage_history.json": {
+      "sha256": "c99193ca5bb1986003e50e6957bf4a9d33c7be43996bf60fc500134e7e59e598",
+      "size": 524
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/regenerate_frozen_data.py": {
+      "sha256": "3743622ef09d323b4a7f1d8295d93145b6dbcf6c8a37efae4e3ea650cf054ba8",
+      "size": 2173
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/reproduce_final_policy_results.py": {
+      "sha256": "c45f9c5c1a2032e881d58125e23ba2e2944e60f3f0fe83d127d2a9f4510dd290",
+      "size": 3475
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/requirements-lock.txt": {
+      "sha256": "4fd0bfba28c12210de56cf294958e401e71718da6e8a0e22c5eb512e13413c8b",
+      "size": 291
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/schema/features.csv": {
+      "sha256": "3c79d4eaf7436c7aa5f87dd3dba5f61d95b52d5befbc7c4dd9be190f6444640c",
+      "size": 10832
+    },
+    "project_root::M1/7_Member1_Final_Handoff/code/schema/features.json": {
+      "sha256": "307a56c23117aaf14c54cec39297923ae175e1802f6b6fcd1959d0fe8fea71cc",
+      "size": 23818
+    },
+    "project_root::M1/7_Member1_Final_Handoff/data/history/accounts.csv": {
+      "sha256": "db3486747ab80ec5c6122afb9ca72758358e297a27198a6384c42633f855d441",
+      "size": 200146
+    },
+    "project_root::M1/7_Member1_Final_Handoff/data/history/beneficiaries.csv": {
+      "sha256": "a3552116ac070679ba6930d6503b646ac73e11dad72983273d7ea3d0d413f214",
+      "size": 2616041
+    },
+    "project_root::M1/7_Member1_Final_Handoff/data/history/devices.csv": {
+      "sha256": "73723e4421cbb6b319e15311ea5641eeba3ba67f9b252143fca7773f5e0b1d5d",
+      "size": 172267
+    },
+    "project_root::M1/7_Member1_Final_Handoff/data/history/feature_provenance.csv": {
+      "sha256": "e6b97da99c0a5c5791cfbc183d821d850e9a39c55e5c42d9878ac1457cf96aaa",
+      "size": 5369801
+    },
+    "project_root::M1/7_Member1_Final_Handoff/data/history/raw_events.csv": {
+      "sha256": "03b81ac996666273e3e820c947601a8d9b51823750049dff667816b020db1d7c",
+      "size": 34928258
+    },
+    "project_root::M1/7_Member1_Final_Handoff/data/test/base_features.csv": {
+      "sha256": "d04dfacd748becef1b8611624f81bd83bb99b86d9141874a378400cec9151dca",
+      "size": 4807353
+    },
+    "project_root::M1/7_Member1_Final_Handoff/data/test/context_features.csv": {
+      "sha256": "ac1acd2c09ba7c9c216158b488a5bff0823b02a3e35d3af821047ff3425413b1",
+      "size": 4812007
+    },
+    "project_root::M1/7_Member1_Final_Handoff/data/test/labels.csv": {
+      "sha256": "3312f34abd43bb4ef710e5431726ac45e8c766090528ce6b2fdd30d539bdde7c",
+      "size": 778952
+    },
+    "project_root::M1/7_Member1_Final_Handoff/data/train/base_features.csv": {
+      "sha256": "495c1f3e0792ab3af9facf6652b03edd07cab8a593606f23792f412a134db717",
+      "size": 14517343
+    },
+    "project_root::M1/7_Member1_Final_Handoff/data/train/context_features.csv": {
+      "sha256": "40da3fc124af509011779add851e36fa912e0b8604e17948822cd7550199ab6d",
+      "size": 14531388
+    },
+    "project_root::M1/7_Member1_Final_Handoff/data/train/labels.csv": {
+      "sha256": "1f8a161ec5850486d348b2c3078f41d5b1427eaee03f052593e407e15290cdcb",
+      "size": 2354200
+    },
+    "project_root::M1/7_Member1_Final_Handoff/data/validation/base_features.csv": {
+      "sha256": "b431781f3577b3f12364bab08c7773f154cee10849763ae48b3c28893609b3e7",
+      "size": 4985204
+    },
+    "project_root::M1/7_Member1_Final_Handoff/data/validation/context_features.csv": {
+      "sha256": "e1dc59f9ce44890c7b402eee73954ecf0189a5bdbb41c70ef70a32035f9f542e",
+      "size": 4989810
+    },
+    "project_root::M1/7_Member1_Final_Handoff/data/validation/labels.csv": {
+      "sha256": "b9b64317c2785bddd468b34b81e467420ab838a75ce49d801bcb565d68230ee7",
+      "size": 782785
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/analyze_team_results.py": {
+      "sha256": "109c60cf6e4b2d058a1006b7ee38a3d7b046296c2eb7c7ec8c53d383102d1dc9",
+      "size": 7914
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/config/default.json": {
+      "sha256": "114db344a7fb68871e44b90f2c5ca30b4d82ac848dec5eb30b8bb0d9aa17c131",
+      "size": 3844
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/formal_log_template.csv": {
+      "sha256": "b0804bad0adef944044349d9212a08854713262b60cc09378df0e9384cb87f9e",
+      "size": 113
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/predict.py": {
+      "sha256": "f7d55e9f317b36f7e3d8136102dc2697e3a1368ae862a10f24c1cab74d96b493",
+      "size": 1429
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/requirements-lock.txt": {
+      "sha256": "4fd0bfba28c12210de56cf294958e401e71718da6e8a0e22c5eb512e13413c8b",
+      "size": 291
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/requirements.txt": {
+      "sha256": "6b451b7989e05cb52d1b4271349b6eb22fe71b78608e26d08274ee2b967924cb",
+      "size": 55
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/run_project.py": {
+      "sha256": "fd3e7fc0a48b6c494bbd6b158ffc4bed6fdbefa3c602431b4967fbdc21cf60a9",
+      "size": 2522
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/src/payment_risk/__init__.py": {
+      "sha256": "3556179120c7803d4a3e3e2e1d7b1641c1f7622ce055f5de1a5b8082b88f2a35",
+      "size": 64
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/src/payment_risk/documentation.py": {
+      "sha256": "8a3126d6f621c9a082c8b0c3504070b06b3e50a0c0c8d8f2f13c1c72ba858a76",
+      "size": 11502
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/src/payment_risk/evaluation.py": {
+      "sha256": "a96ebdd92db7609408c3e6a50c074a62ccc84bd3012fdafd89c0c1177c18cae8",
+      "size": 5072
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/src/payment_risk/features.py": {
+      "sha256": "de407b00c7aeda553bcbaeaee0c2c84eb7bf66133957fc36e01af6f1cf1c79d3",
+      "size": 14496
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/src/payment_risk/generator.py": {
+      "sha256": "4898460004fba8591b0cfb536aada43155179d3bb1c0ce2de0fa62bb1cc367ec",
+      "size": 25058
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/src/payment_risk/io.py": {
+      "sha256": "2acce6f47afbb7898d9c701fda56d040a5493f4aa7c38e8d0cdcae68d409dbd8",
+      "size": 1072
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/src/payment_risk/models.py": {
+      "sha256": "daf2a71ae04437df552309bbd4384c58f4601959648891d326a1d123bfd228d3",
+      "size": 6666
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/src/payment_risk/pipeline.py": {
+      "sha256": "095db320ce8eb0ad5f307f05b16c31d3186f3372fbb5deba1a56592b728862c5",
+      "size": 9848
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/src/payment_risk/quality.py": {
+      "sha256": "a23cdc12f02a91563d9ab8fb67be42a48da4dc890f84d6b6ac4351f1419c0731",
+      "size": 9315
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/src/payment_risk/reporting.py": {
+      "sha256": "d6de72d8c656b8a58ddb1a1e20f77698778744bbb30339758d6a3c775c7f1b2f",
+      "size": 8601
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/src/payment_risk/rules.py": {
+      "sha256": "1b95f583e13941db978d1a4db5ac7029215b5e23c86e80800ee0f194044de094",
+      "size": 7841
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/src/payment_risk/scenario_audit.py": {
+      "sha256": "6c940a55df0930cdcc8ec3f3e065bcae0c8489f1cde202ff3e268414c7d86093",
+      "size": 6753
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/src/payment_risk/tools.py": {
+      "sha256": "54ee5a333aa0e01764daa3fc31cd76fbfb6593a83683e93220b5cdb26dd495b4",
+      "size": 2274
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/tests/test_project.py": {
+      "sha256": "2418c5f41a9a84b5c185695f167152fd764f7012b3afe53c47e993e59adc80e2",
+      "size": 12604
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/code/tests/test_review_regressions.py": {
+      "sha256": "eac6455df113186f521f1535e93313bf50760c9ce95ad0637a6519b2abc3c8db",
+      "size": 9573
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/provenance/manifest_v1.2_seed5510.json": {
+      "sha256": "2f53fa987d2175ed0a129804347396048f632241eafa0a8ec90f1abc7efbdfb5",
+      "size": 13302
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/checks/code_tests.txt": {
+      "sha256": "61a6e80425708a75892b0ce2e0f3c6dcacb59400e1fe917e388cdbff6d5f7d38",
+      "size": 5076
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/checks/data_quality.json": {
+      "sha256": "a44acd669c38aa29036aa0131a07f3aa13ba93052e4216f62ef266748ad68ce8",
+      "size": 5071
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/checks/missingness.csv": {
+      "sha256": "abc1adf37e4e79f5434ebc7454ba994861e29959c607d5aad6ae8a77dc38292c",
+      "size": 1587
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/checks/model_load_prediction.json": {
+      "sha256": "60986702d7259c9af890d0094d32823d710db19d8c81c514d3ba1aba07de1ec7",
+      "size": 138
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/checks/scenario_distribution.csv": {
+      "sha256": "a4723668b6d5bc2850da93b31d15e1e33cde84aa97b4ec0b4f0b49c70a8bd35b",
+      "size": 1151
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/figures/baseline_comparison.png": {
+      "sha256": "a852fa3b92b173f4c7ad137de1e4678787d6fa07a1439007202018783f5f439a",
+      "size": 74102
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/figures/scenario_recall.png": {
+      "sha256": "08cd60585aca44fbf0988787d0eb61cff90365357dc1678f991f43206de8ee42",
+      "size": 95234
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/metrics/baseline_comparison.csv": {
+      "sha256": "eeff45ebbb974fef6b8e89ee914c138ea78c311f21b6303c43e818a585fbbe50",
+      "size": 1073
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/metrics/bootstrap_confidence.json": {
+      "sha256": "72baae78f30601b84332739a6aab45a19f61595e6c14531afb7df551d8afeaf4",
+      "size": 3644
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/metrics/data_stress_summary.csv": {
+      "sha256": "e2b64329ae3c4b6aaeee090a9317573c814841b5c65f577a447f38c9e9a3755e",
+      "size": 2411
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/metrics/error_examples.csv": {
+      "sha256": "a2b7355dffd29624a67cf72a7152d873b101d73d585c82e9ddb83102f6bd333e",
+      "size": 8272
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/metrics/feature_importance_B.csv": {
+      "sha256": "1c47786afa4f4b3b2fca1c959060fbaba6f6fc63e5337c52d3e749a6960fcf4e",
+      "size": 1750
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/metrics/feature_importance_B_plus.csv": {
+      "sha256": "e8c648cd49625123c87303d15ff3430e8e45f259a586ebcd12df14956d8f984a",
+      "size": 5035
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/metrics/generator_before_after.csv": {
+      "sha256": "058abeb9e012ac37b1ed6868660d8a137837822824560c2583bbe0e24237010d",
+      "size": 46310
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/metrics/independent_dataset_run_metrics.csv": {
+      "sha256": "3e1e3ba6de9918fc0b11acfa132d2249782a2e4907ce4e7b92bd3f04fa352715",
+      "size": 2864
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/metrics/independent_dataset_summary.csv": {
+      "sha256": "37a7b9348ab02b5789124f87a213294c034099110c016e59c374570a2b194bb2",
+      "size": 2758
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/metrics/model_runs.csv": {
+      "sha256": "4509a1f0ca8a284b1ce5f9862199230843b10dba230bfa6cc6cc73a7a8389c36",
+      "size": 2665
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/metrics/model_seed_statistics.csv": {
+      "sha256": "568f10e7cf0a783a24f28461c6d5cdc75e0029097f36e3925c96222b4dab3888",
+      "size": 1385
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/metrics/predictions.csv": {
+      "sha256": "4d57a98e48060afc8e58d19d936fc698e19543b6ada03ca8d266ab1f286047f4",
+      "size": 5653226
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/metrics/repeat_protocol.json": {
+      "sha256": "b13e812d713cfe850867acc5dec4975d66de48fe4bc4274da1da40d48e3299d8",
+      "size": 219
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/metrics/rule_sensitivity_validation.csv": {
+      "sha256": "6c1af421120f294ca82be0e1c2845ada77a4ccb424ac62f790cdc375a211d1c0",
+      "size": 5150
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/metrics/scenario_audit.csv": {
+      "sha256": "02f95b0b10344ffc9a3058ee27e536ee95211ee31e7aea75a03dc40c7aed8b06",
+      "size": 136635
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/metrics/scenario_errors.csv": {
+      "sha256": "7b095863c9b1d9bd84145934fed35d6089b8a8519a2734247ef6152da4a5aa67",
+      "size": 2394
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/models/B.joblib": {
+      "sha256": "e284b98a003ae3bae57fd535e93cbbf47ac654a2d6f3d05f92b8a62e83c7ae74",
+      "size": 2228997
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/models/B_plus.joblib": {
+      "sha256": "b5fd9b8572ab5ca1e4a3a24cd64bae079d2e9d76542060aa5c85778c66c4a657",
+      "size": 2126674
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/models/model_contract.json": {
+      "sha256": "75a0911b14a1dbbf05d0413746ebbedbf1b8f5458ececbd45f610ed7a9f00f52",
+      "size": 2467
+    },
+    "project_root::M1/7_Member1_Final_Handoff/development_reference/results/models/validation_thresholds.json": {
+      "sha256": "b2d0d961a622a78e53fc8656f9797ad770860ab7e41e047480ba58c219440a2d",
+      "size": 5146
+    },
+    "project_root::M1/7_Member1_Final_Handoff/manifest.json": {
+      "sha256": "7edaedb7a78adef84199c9c1cdc523da57fbbc96c6d9e9e5c3e74e5e4d9086ff",
+      "size": 18918
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/bundle_verification.json": {
+      "sha256": "1646d9518c2d73dc42021699ef917130bf690dec5e13c672ae9e4161aeb60c3c",
+      "size": 367
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/calibration/decision_changes_vs_current.csv": {
+      "sha256": "dbc5d0bcbf5b96de8848153b48f7ea7bff0fc818b981684d9cf57094475fde89",
+      "size": 3034
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/calibration/experiment_settings.csv": {
+      "sha256": "c58e26db95c8e46be4a5dff62dd130cdad41f5969718ab3a5d41a4fdfb0bc53a",
+      "size": 1096
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/calibration/global_parameters_validation.csv": {
+      "sha256": "1b2ff55d6f9fb0e3265d78dc74c277207f441d9acebff0d88c492bbcdcc78a85",
+      "size": 7708
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/calibration/history_gate_validation.csv": {
+      "sha256": "c5f7ac7f26fe6123bfc9558e376fbedb1441210ab10d45006a8111dc6d4d0f1e",
+      "size": 2061
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/calibration/scenario_parameters_validation.csv": {
+      "sha256": "de2e8ff099230fff0063bba995e563b482679edcfb464ad937b2d15b186971b3",
+      "size": 55842
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/calibration/sensitivity_manifest.json": {
+      "sha256": "43d95dbca5bf21e4ed5eb01718b7b6ced5811cf1f90318770dda4779727423d0",
+      "size": 31497
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/code_tests.txt": {
+      "sha256": "f1aa3d3663c44283eecaf73ba213e5d4c7461f4083db74c1840be1125b0938cb",
+      "size": 9074
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/complete_handoff_verification.json": {
+      "sha256": "9cfcafb93e051877917cd8bfb711f70d596560a674a8d1ec56c3b80e946da24a",
+      "size": 869
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/test/A_v1.2_enriched_decisions.csv": {
+      "sha256": "fae6c75f0ca9f982bbcce80e36b3f0719eb28ff697e17d5ea5a32d2122902e82",
+      "size": 810317
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/test/A_v1.2_enriched_rule_traces.jsonl": {
+      "sha256": "f10c08ef04337af6c2cecae1d4df3fd528f16ef4bbf36cca59ba04ae5e6d7b68",
+      "size": 2868440
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/test/A_v1.2_initial_decisions.csv": {
+      "sha256": "6bbaa84a3eed21054de1b9fa408706c8a4ff581c2e509df3e216f1320bfc8750",
+      "size": 819514
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/test/A_v1.2_initial_rule_traces.jsonl": {
+      "sha256": "fb080307d24336a0257be6a21c4e5b028258b81dd0d66da433ba0b3b62e673dd",
+      "size": 2854696
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/test/RUN_MANIFEST.json": {
+      "sha256": "3d825ef180a42e55fdcf063a475900056efe82af2317200ba37db257178fda85",
+      "size": 1961
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/test/error_cases.csv": {
+      "sha256": "5b983daf145cf30f0c82ec34d5085d5c255c513b179b6968ac5bfc6c5a3d5fe5",
+      "size": 280411
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/test/overall_results.csv": {
+      "sha256": "6340d5adeb14608a562b7d26a9e9a522dd5529e40281009ffa541ece6a42608c",
+      "size": 541
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/test/review_sample_NOT_MODEL_INPUT.csv": {
+      "sha256": "38eb3aaa02addb1ff3bcd55653759b5fbc1341fea8a53819d076abe61573dc39",
+      "size": 68729
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/test/scenario_audit.csv": {
+      "sha256": "efb925bf73ccdde3372240368502218c1a3cdd5914a3897412e8f5c1c7108516",
+      "size": 46438
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/test/scenario_results.csv": {
+      "sha256": "1f9f4b8230bbacc0a2bb870bf033e476d27f62dc6c796a94ec4a404aa1313c47",
+      "size": 2620
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/validation/A_v1.2_enriched_decisions.csv": {
+      "sha256": "fcd45ed5cada37dbbfd1d3ed35346bb127ed6ffea5bb0e3f519d2d6fa4e69511",
+      "size": 883751
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/validation/A_v1.2_enriched_rule_traces.jsonl": {
+      "sha256": "3fba4b5862005b2dbf57c77dcc969c0dff6bd3f25f5e2ce4557125cbc2376d12",
+      "size": 2885314
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/validation/A_v1.2_initial_decisions.csv": {
+      "sha256": "adeac3326d33dba99817f2e41313061a9f62a618bb364a9a7d195207e7791c81",
+      "size": 892919
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/validation/A_v1.2_initial_rule_traces.jsonl": {
+      "sha256": "c70e5aec2ddb722d8b4f6e8f1e27fdbb90471764feafe5f6fd190f3c24f31cd5",
+      "size": 2873077
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/validation/RUN_MANIFEST.json": {
+      "sha256": "420fcbbeefdb2ca9f19630c0d4bc20a087eb0f97fb5fc3e523451ac4beadc80e",
+      "size": 1832
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/validation/error_cases.csv": {
+      "sha256": "11949d9c99243a3b186a373b99f47036b9072bbc2085415c9d5978aff436643f",
+      "size": 294605
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/validation/overall_results.csv": {
+      "sha256": "48798ef77826bd9389fedf8b1aa1983083c760e9c733c1e58abe4b58310758d7",
+      "size": 523
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/validation/scenario_audit.csv": {
+      "sha256": "2c7cd4fa04cb31de0407b47b604760f2f081bb3ef52a44cac1aa1b983c260e99",
+      "size": 46163
+    },
+    "project_root::M1/7_Member1_Final_Handoff/results/validation/scenario_results.csv": {
+      "sha256": "2266fca4669bd8ed66000c878f65409da5ce02f6548bcd6b5458ae65ccd0579d",
+      "size": 2646
+    },
+    "project_root::M2/README_归属说明.md": {
+      "sha256": "262e79870d344479ae63882f305ee98e734fe8612e3ec00cfdb38ceed32cbbf7",
+      "size": 394
+    },
+    "project_root::M2/shared_M1_policy/code/policy_v1.2/FREEZE.json": {
+      "sha256": "c3923879392a4b8f6307efc3eb922d376431c620e33353b0130d3bfba8901f3f",
+      "size": 1932
+    },
+    "project_root::M2/shared_M1_policy/code/policy_v1.2/Rule_Policy_v1.2_source.docx": {
+      "sha256": "11b7cf75758dcb10c05629497dcf2af8405dcce789bfd7990a3ae212d7cd5b8f",
+      "size": 75601
+    },
+    "project_root::M2/shared_M1_policy/code/policy_v1.2/config.json": {
+      "sha256": "c2bff91113f251332393c03e0195b3c28dfa2517c81e95073f0628c368e53567",
+      "size": 3829
+    },
+    "project_root::M2/shared_M1_policy/code/policy_v1.2/rules.py": {
+      "sha256": "265e686a91c02fab6eb2c6d48955e4487c24c8beb2fb8d845deda03be5d2d27b",
+      "size": 8549
+    },
+    "project_root::M2/shared_M1_policy/code/provenance/input_documents/Payment_Risk_Scenarios.docx": {
+      "sha256": "02f9e7a0a74a95fe39c1c14516104d3bd68335edf0f733da7c6d71a8cc7de252",
+      "size": 37401
+    },
+    "project_root::M2/shared_M1_policy/code/provenance/input_documents/Rule_Policy_v1.1_reference.docx": {
+      "sha256": "2da44a90b7704f7595a004fe5afda9bc8bef9333dcbb4af5b6f4ca6dfbee1227",
+      "size": 71917
+    },
+    "project_root::M2/shared_M1_policy/results/calibration/decision_changes_vs_current.csv": {
+      "sha256": "dbc5d0bcbf5b96de8848153b48f7ea7bff0fc818b981684d9cf57094475fde89",
+      "size": 3034
+    },
+    "project_root::M2/shared_M1_policy/results/calibration/experiment_settings.csv": {
+      "sha256": "c58e26db95c8e46be4a5dff62dd130cdad41f5969718ab3a5d41a4fdfb0bc53a",
+      "size": 1096
+    },
+    "project_root::M2/shared_M1_policy/results/calibration/global_parameters_validation.csv": {
+      "sha256": "1b2ff55d6f9fb0e3265d78dc74c277207f441d9acebff0d88c492bbcdcc78a85",
+      "size": 7708
+    },
+    "project_root::M2/shared_M1_policy/results/calibration/history_gate_validation.csv": {
+      "sha256": "c5f7ac7f26fe6123bfc9558e376fbedb1441210ab10d45006a8111dc6d4d0f1e",
+      "size": 2061
+    },
+    "project_root::M2/shared_M1_policy/results/calibration/scenario_parameters_validation.csv": {
+      "sha256": "de2e8ff099230fff0063bba995e563b482679edcfb464ad937b2d15b186971b3",
+      "size": 55842
+    },
+    "project_root::M2/shared_M1_policy/results/calibration/sensitivity_manifest.json": {
+      "sha256": "43d95dbca5bf21e4ed5eb01718b7b6ced5811cf1f90318770dda4779727423d0",
+      "size": 31497
+    },
+    "project_root::M2/shared_M1_policy/results/test/A_v1.2_enriched_decisions.csv": {
+      "sha256": "fae6c75f0ca9f982bbcce80e36b3f0719eb28ff697e17d5ea5a32d2122902e82",
+      "size": 810317
+    },
+    "project_root::M2/shared_M1_policy/results/test/A_v1.2_enriched_rule_traces.jsonl": {
+      "sha256": "f10c08ef04337af6c2cecae1d4df3fd528f16ef4bbf36cca59ba04ae5e6d7b68",
+      "size": 2868440
+    },
+    "project_root::M2/shared_M1_policy/results/test/A_v1.2_initial_decisions.csv": {
+      "sha256": "6bbaa84a3eed21054de1b9fa408706c8a4ff581c2e509df3e216f1320bfc8750",
+      "size": 819514
+    },
+    "project_root::M2/shared_M1_policy/results/test/A_v1.2_initial_rule_traces.jsonl": {
+      "sha256": "fb080307d24336a0257be6a21c4e5b028258b81dd0d66da433ba0b3b62e673dd",
+      "size": 2854696
+    },
+    "project_root::M2/shared_M1_policy/results/test/RUN_MANIFEST.json": {
+      "sha256": "3d825ef180a42e55fdcf063a475900056efe82af2317200ba37db257178fda85",
+      "size": 1961
+    },
+    "project_root::M2/shared_M1_policy/results/test/overall_results.csv": {
+      "sha256": "6340d5adeb14608a562b7d26a9e9a522dd5529e40281009ffa541ece6a42608c",
+      "size": 541
+    },
+    "project_root::M2/shared_M1_policy/results/test/scenario_results.csv": {
+      "sha256": "1f9f4b8230bbacc0a2bb870bf033e476d27f62dc6c796a94ec4a404aa1313c47",
+      "size": 2620
+    },
+    "project_root::M2/shared_M1_policy/results/validation/A_v1.2_enriched_decisions.csv": {
+      "sha256": "fcd45ed5cada37dbbfd1d3ed35346bb127ed6ffea5bb0e3f519d2d6fa4e69511",
+      "size": 883751
+    },
+    "project_root::M2/shared_M1_policy/results/validation/A_v1.2_enriched_rule_traces.jsonl": {
+      "sha256": "3fba4b5862005b2dbf57c77dcc969c0dff6bd3f25f5e2ce4557125cbc2376d12",
+      "size": 2885314
+    },
+    "project_root::M2/shared_M1_policy/results/validation/A_v1.2_initial_decisions.csv": {
+      "sha256": "adeac3326d33dba99817f2e41313061a9f62a618bb364a9a7d195207e7791c81",
+      "size": 892919
+    },
+    "project_root::M2/shared_M1_policy/results/validation/A_v1.2_initial_rule_traces.jsonl": {
+      "sha256": "c70e5aec2ddb722d8b4f6e8f1e27fdbb90471764feafe5f6fd190f3c24f31cd5",
+      "size": 2873077
+    },
+    "project_root::M2/shared_M1_policy/results/validation/RUN_MANIFEST.json": {
+      "sha256": "420fcbbeefdb2ca9f19630c0d4bc20a087eb0f97fb5fc3e523451ac4beadc80e",
+      "size": 1832
+    },
+    "project_root::M2/shared_M1_policy/results/validation/overall_results.csv": {
+      "sha256": "48798ef77826bd9389fedf8b1aa1983083c760e9c733c1e58abe4b58310758d7",
+      "size": 523
+    },
+    "project_root::M2/shared_M1_policy/results/validation/scenario_results.csv": {
+      "sha256": "2266fca4669bd8ed66000c878f65409da5ce02f6548bcd6b5458ae65ccd0579d",
+      "size": 2646
+    },
+    "project_root::M3_v2_DELIVERY/ACCEPTANCE.json": {
+      "sha256": "83d0308f857d50ffca055cd244712b8d3a1c9d97ae4fb72c1f8a7d7bb0ba8566",
+      "size": 859
+    },
+    "project_root::M3_v2_DELIVERY/DATASET_MAP.json": {
+      "sha256": "6c2117aff3da189d780c1b20e5ab98d9cdcf7c3ccb0d1cbb7f22923ce2beba6c",
+      "size": 626
+    },
+    "project_root::M3_v2_DELIVERY/HANDOVER.md": {
+      "sha256": "6195252ce0c3d7fa14d2fe553a8b59109802e58add2205655d0230b63824f79b",
+      "size": 10969
+    },
+    "project_root::M3_v2_DELIVERY/MANIFEST.json": {
+      "sha256": "91c2eb6330a649701a5c1d24da0041db12da5196dae7df32e72cacd095398bae",
+      "size": 7793
+    },
+    "project_root::M3_v2_DELIVERY/MODEL_SCOPE.md": {
+      "sha256": "0717cd9a9411d85ddc88f1e1ad402441114c3ec4f7561f2563bbba54af500fea",
+      "size": 5809
+    },
+    "project_root::M3_v2_DELIVERY/README.md": {
+      "sha256": "db937b2d70d6e6ce0387cd200f4ec6a67d0583e4189fc01187be5a8ca88d8873",
+      "size": 3898
+    },
+    "project_root::M3_v2_DELIVERY/delivery.py": {
+      "sha256": "b171599f7ef6ab1aa38146357004c665f3957a4399167671d917449891b80ea3",
+      "size": 9640
+    },
+    "project_root::M3_v2_DELIVERY/evidence/EXPERIMENT_PROTOCOL.md": {
+      "sha256": "b07e5249cae774f9c0f77d242cf0da3312d179bf80a76ac210b7472bb738b905",
+      "size": 2496
+    },
+    "project_root::M3_v2_DELIVERY/evidence/HOLDOUT_PROTOCOL.md": {
+      "sha256": "200ad5ec40f5527a4a7cab422eed28144f2e2c50fde7165e4062e0879ac1e9ad",
+      "size": 3992
+    },
+    "project_root::M3_v2_DELIVERY/evidence/M3_v2_实施报告.md": {
+      "sha256": "3578b406ee0ee3caddf69c75aa0c3d04106e3c0b4d273c641a2edad7200595fc",
+      "size": 7508
+    },
+    "project_root::M3_v2_DELIVERY/evidence/PRE_EVALUATION_REVIEW.md": {
+      "sha256": "052573521118e5d117d69e67898a594ff612fa7507dac84d3a3cd7345016d259",
+      "size": 939
+    },
+    "project_root::M3_v2_DELIVERY/evidence/data_audit.json": {
+      "sha256": "90c23141724bb9032970977eaf985fb7190482773c76b0f9b799ea5ce1ca80e0",
+      "size": 1048
+    },
+    "project_root::M3_v2_DELIVERY/evidence/frozen_check.log": {
+      "sha256": "4034a7442cffe2cc43f0338602e4d98b45a6aaf141e5677ab55a4d04fa2a3286",
+      "size": 3933
+    },
+    "project_root::M3_v2_DELIVERY/evidence/frozen_selection.json": {
+      "sha256": "9c51d58e013436ff5bf6411ddc672413f495198b77cf1718b2cd1d7664d505d1",
+      "size": 913
+    },
+    "project_root::M3_v2_DELIVERY/evidence/holdout_comparison.png": {
+      "sha256": "93742992989bd73fea632352a98486a4b4f843144977eec03ca9f4dfe51e46df",
+      "size": 136195
+    },
+    "project_root::M3_v2_DELIVERY/evidence/holdout_metrics.json": {
+      "sha256": "4d270dbdde33785425bf6f8d18936128603892ff2d0a0a2617686f326551a7b5",
+      "size": 4749
+    },
+    "project_root::M3_v2_DELIVERY/evidence/search_trials.json": {
+      "sha256": "ed20e494ae5d735dad86937d59113530d74689f253bfd84d19995397af9fb46d",
+      "size": 35260
+    },
+    "project_root::M3_v2_DELIVERY/evidence/training_account_split.csv": {
+      "sha256": "ac1af02c68284acff799617a9489e9aaa8920347e80c87c5039ca6d1daefcecd",
+      "size": 20183
+    },
+    "project_root::M3_v2_DELIVERY/evidence/validation_metrics.json": {
+      "sha256": "11c47b4add6e46a089bee23d7845154885584e935a8e8c78352e0dd45d602ebf",
+      "size": 5619
+    },
+    "project_root::M3_v2_DELIVERY/feature_runtime.py": {
+      "sha256": "afef72763576bb7731294fc85b1cee16ab68be9ca5d8cea50acb620d1ac3fadc",
+      "size": 3405
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/holdout/evaluation_labels.csv": {
+      "sha256": "d22a9dc779111ec8a1ee1e35dd4ea218c37bbba14d683219ade0e52592cec9ff",
+      "size": 782021
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/holdout/expected_routes.csv": {
+      "sha256": "6574945c8c130b1049c3a5dd55bc7e1d7896776e7f65ab7fbcc37650c84275f2",
+      "size": 292791
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/holdout/inputs.csv": {
+      "sha256": "6b6997c10f557b4acd1ef22a79d0390a0d157ec5a53aaa46f838740f365316aa",
+      "size": 5197670
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/holdout/m1/data/test/base_features.csv": {
+      "sha256": "b37c63c28fb21ec5eeb0dfc3051c61ac2a92133d2ff29381687c3533296d0e21",
+      "size": 4810860
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/holdout/m1/data/test/context_features.csv": {
+      "sha256": "8a8ef13b83fd39f95cb3985840970a2985504666e338e96a6d741e6ef055ef3a",
+      "size": 4815611
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/holdout/m1/data/test/labels.csv": {
+      "sha256": "d22a9dc779111ec8a1ee1e35dd4ea218c37bbba14d683219ade0e52592cec9ff",
+      "size": 782021
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/holdout/m1/results/test/A_v1.2_initial_decisions.csv": {
+      "sha256": "394316cda6a3961dcf5876c38867638b221a8096c52a0164693bc673109b98e5",
+      "size": 208624
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/holdout/probs.csv": {
+      "sha256": "8cc9b54ee15789eaaf36d4b0ad17290beb3e60586dbeed26701ba454584435f3",
+      "size": 453746
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/holdout/rules.csv": {
+      "sha256": "394316cda6a3961dcf5876c38867638b221a8096c52a0164693bc673109b98e5",
+      "size": 208624
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/validation/evaluation_labels.csv": {
+      "sha256": "b9b64317c2785bddd468b34b81e467420ab838a75ce49d801bcb565d68230ee7",
+      "size": 782785
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/validation/expected_routes.csv": {
+      "sha256": "35dd3d51564789676f3620efe302c5febcd70ae775708536fadeb15ae4ed5df5",
+      "size": 294126
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/validation/inputs.csv": {
+      "sha256": "d539983d8710d112e206b8000bf4e0c03ed8d6ef68c5c8cc5347d833c92752bf",
+      "size": 5372082
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/validation/m1/data/validation/base_features.csv": {
+      "sha256": "b431781f3577b3f12364bab08c7773f154cee10849763ae48b3c28893609b3e7",
+      "size": 4985204
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/validation/m1/data/validation/context_features.csv": {
+      "sha256": "e1dc59f9ce44890c7b402eee73954ecf0189a5bdbb41c70ef70a32035f9f542e",
+      "size": 4989810
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/validation/m1/data/validation/labels.csv": {
+      "sha256": "b9b64317c2785bddd468b34b81e467420ab838a75ce49d801bcb565d68230ee7",
+      "size": 782785
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/validation/m1/results/validation/A_v1.2_initial_decisions.csv": {
+      "sha256": "adeac3326d33dba99817f2e41313061a9f62a618bb364a9a7d195207e7791c81",
+      "size": 892919
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/validation/probs.csv": {
+      "sha256": "a2dbb4b01baa8ce0d4266fe5cd9852913d3868a311948d66f05589499b214dcf",
+      "size": 453940
+    },
+    "project_root::M3_v2_DELIVERY/fixtures/validation/rules.csv": {
+      "sha256": "adeac3326d33dba99817f2e41313061a9f62a618bb364a9a7d195207e7791c81",
+      "size": 892919
+    },
+    "project_root::M3_v2_DELIVERY/model/booster.txt": {
+      "sha256": "81d49abcc283b9c85189ed31229e1d9bdf83dac4ccf7f979e6fe12d9f5a147e2",
+      "size": 491147
+    },
+    "project_root::M3_v2_DELIVERY/model/calibration.json": {
+      "sha256": "a433dbb5beadd1e8e0fd4821dd5d3bb53c0234f92bed5c0badd620e52d199743",
+      "size": 189
+    },
+    "project_root::M3_v2_DELIVERY/model/encoder.json": {
+      "sha256": "1df747f47a47ee3fd338ec1d08b86ec3f2b768aa3d391e1abd863b4d1a9a7ef4",
+      "size": 2937
+    },
+    "project_root::M3_v2_DELIVERY/probabilities/controlled_base_holdout.csv": {
+      "sha256": "a92f40428cb3c79ef3f9ee12b0b20b5ac621c098fc4e00a5e0d93748e18b4bc2",
+      "size": 393711
+    },
+    "project_root::M3_v2_DELIVERY/probabilities/controlled_base_validation.csv": {
+      "sha256": "4e4f91017b886009567bf1f03fb2fa515f2048ac8622d36a9deff7fe7b6f0b0d",
+      "size": 507376
+    },
+    "project_root::M3_v2_DELIVERY/probabilities/holdout_probs.csv": {
+      "sha256": "8cc9b54ee15789eaaf36d4b0ad17290beb3e60586dbeed26701ba454584435f3",
+      "size": 453746
+    },
+    "project_root::M3_v2_DELIVERY/probabilities/test_probs.csv": {
+      "sha256": "8cc9b54ee15789eaaf36d4b0ad17290beb3e60586dbeed26701ba454584435f3",
+      "size": 453746
+    },
+    "project_root::M3_v2_DELIVERY/probabilities/val_probs.csv": {
+      "sha256": "a2dbb4b01baa8ce0d4266fe5cd9852913d3868a311948d66f05589499b214dcf",
+      "size": 453940
+    },
+    "project_root::M3_v2_DELIVERY/probabilities/validation_probs.csv": {
+      "sha256": "a2dbb4b01baa8ce0d4266fe5cd9852913d3868a311948d66f05589499b214dcf",
+      "size": 453940
+    },
+    "project_root::M3_v2_DELIVERY/requirements.txt": {
+      "sha256": "fb5e6749ad694297d0954d9a298ea655bc6ede7c612ac200dbc3f1cd673c2c2a",
+      "size": 63
+    },
+    "project_root::M3_v2_DELIVERY/research/SOURCE_MAP.json": {
+      "sha256": "d451e8785a1ec899d0ba56250ce8a79227f10bad48a60c52ef074771a88e7eab",
+      "size": 389
+    },
+    "project_root::M3_v2_DELIVERY/research/experiment.py": {
+      "sha256": "e30cf15f8404b87465813db4442296d1f77430b37d4545d0e626fefe34b0a3e5",
+      "size": 18095
+    },
+    "project_root::M3_v2_DELIVERY/research/original_features.py": {
+      "sha256": "de407b00c7aeda553bcbaeaee0c2c84eb7bf66133957fc36e01af6f1cf1c79d3",
+      "size": 14496
+    },
+    "project_root::M3_v2_DELIVERY/research/prepare_holdout.py": {
+      "sha256": "5a773f7f9f98c5e2a149552e83db6d67fc87a2d1bf2d528d80b69ef9027b6d45",
+      "size": 10319
+    },
+    "project_root::M3_v2_DELIVERY/thresholds.json": {
+      "sha256": "792fb59ca2150e35c568ec49f490e712c29b8dabd19904ad58a86668e2f2e100",
+      "size": 543
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/m5_adapters.py": {
+      "sha256": "8e7fa5c2678f7f8aca8edd73eca1fa16c21e91e5c8ad19f58bb91a61872ca96c",
+      "size": 8603
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/m5_agent.py": {
+      "sha256": "7b0bcb5d30af65837836d443e1f546cc13f053471b6c8dce758718a61db89b07",
+      "size": 23797
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/m5_demo.py": {
+      "sha256": "fc4656f323e3b7cf3de7b67ae1f68dea06e54941490bbfe70a76ecba22a1d373",
+      "size": 3888
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/m5_experiments.py": {
+      "sha256": "e19391de3dee9dc82f23d7d52e4f7cce010dd773fc718b2dfd1616b8ded1fd5d",
+      "size": 13415
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/m5_integration.py": {
+      "sha256": "c0256a0d8e20a7ab912cd1b2f3467f73c67f4f5e5aab74d5d2b7fe22fc3c40bd",
+      "size": 1546
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/m5_llm.py": {
+      "sha256": "079a2f79c3cd369f28e753582a5844203c711cb3a17adcca466c0ce16f8cf40e",
+      "size": 9291
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/m5_mcp_client.py": {
+      "sha256": "5cb693b1888af50e90d4ccd16d0bb7fd937447a28e2111e53b5d8827dc4629bf",
+      "size": 11820
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/m5_pipeline.py": {
+      "sha256": "a35453bc20bfc8c2d13c3c0c85f8b6d82a1cd7b52cd9b3475abdbee0ce7aeaad",
+      "size": 11888
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/m5_run.py": {
+      "sha256": "6bc432f82fd333fd2a2e595bed0f5241c067d4fe863e06c41d08edfac3972bc0",
+      "size": 15810
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/m5_tools.py": {
+      "sha256": "82ef92911627195b0ca0d111b4dd71d7d6830289abfd14a62b5bd0611ea5034e",
+      "size": 11017
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/models.py": {
+      "sha256": "2bdd9265048eada7b2f3b26392245fc7b4e571e32ce016e8f7e219a8450b6ec7",
+      "size": 1968
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/router.py": {
+      "sha256": "8d436f77bb3249901f0eac0b68cb04dcf34934719b03b9b4f3fa80947114deaa",
+      "size": 8574
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/test_agent_conclusion.py": {
+      "sha256": "bd82e3b50395e1cbb1b2bab62091097c6d96d1314df04103fd492943904b66cf",
+      "size": 17741
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/test_decline_gate.py": {
+      "sha256": "70515c8e969b742022ad75dd24deef64d2c368e1aca2ee000a4fabe8cbddd271",
+      "size": 1709
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/test_harness_mock_integration.py": {
+      "sha256": "f01d4ac056f3790dbab5d4e535ce78eab35457b0ba351bf66a5207213a20785a",
+      "size": 2973
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/test_m3_frozen_integration.py": {
+      "sha256": "6e4667a5798d4b7c33562a0c520db641fef6aec8041fcf1e38f4b9b78a5e9d8a",
+      "size": 3493
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/test_m5.py": {
+      "sha256": "4fdcbcd543d1346ce04195695241ad0bf5ab75419d5d49963a5852f4a6e72360",
+      "size": 13584
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/test_sqlite_mcp.py": {
+      "sha256": "34be5c3727c798bf68642aa28e3b9b5f769c95b0cdb0f40eca295e3afa6f9829",
+      "size": 6395
+    },
+    "project_root::M3_v2_DELIVERY/vendor_m5/test_verification_evidence.py": {
+      "sha256": "d417983db5221c32f15ac4fba2a2b87f0b0d2f96d1adefa1d2619f205b3b2d7a",
+      "size": 22430
+    },
+    "project_root::M4/D5_路由规格_M3_to_M5.md": {
+      "sha256": "b68d408976639d93fe8c9e6293f26fde572b52dbefed20975789ce89c47a3a82",
+      "size": 6308
+    },
+    "project_root::M4/README_归属说明.md": {
+      "sha256": "36fedbd59a9902e771582769913a241543d62144927bb01d7f99fb753f22619c",
+      "size": 380
+    },
+    "project_root::M4/models.py": {
+      "sha256": "2bdd9265048eada7b2f3b26392245fc7b4e571e32ce016e8f7e219a8450b6ec7",
+      "size": 1968
+    },
+    "project_root::M4/router.py": {
+      "sha256": "8d436f77bb3249901f0eac0b68cb04dcf34934719b03b9b4f3fa80947114deaa",
+      "size": 8574
+    },
+    "project_root::M4/test_decline_gate.py": {
+      "sha256": "70515c8e969b742022ad75dd24deef64d2c368e1aca2ee000a4fabe8cbddd271",
+      "size": 1709
+    },
+    "project_root::M4/test_fusion.py": {
+      "sha256": "3065471a452f681f83714136571a70dee0ed748e1f5a40e7318fd20efcdd9755",
+      "size": 4284
+    },
+    "project_root::M4/test_fusion_输出.txt": {
+      "sha256": "1d3bf5ed435210baa1a7709ce43e4bb947a709e33be4ad8c1a7e735c19f4f8a7",
+      "size": 2334
+    },
+    "project_root::MCP/build_db.py": {
+      "sha256": "37ff66d76305b077ae0be014ef5474d1a029d62c248d75e2eb18d43a585d929d",
+      "size": 7099
+    },
+    "project_root::MCP/build_verification_evidence.py": {
+      "sha256": "622f7edbb1f5292363c5ec13417297b111009328c28f3c0d7bac7bfd63029abe",
+      "size": 17099
+    },
+    "project_root::MCP/data/bank_history.manifest.json": {
+      "sha256": "2f6fb0051741da91a24c1cd2444057d6948c621e4ac35290317f30f9a1a27134",
+      "size": 3054
+    },
+    "project_root::MCP/data/bank_history.sqlite3": {
+      "sha256": "91cead8191ae8be627e724c1a9fbcb361432c18e0610c59087f0f348f9e2d292",
+      "size": 122466304
+    },
+    "project_root::MCP/server.py": {
+      "sha256": "14643dadf83f787d240dda4e44122c6e2549475951f192c16ded6f80ee6e869c",
+      "size": 4996
+    },
+    "project_root::MCP/store.py": {
+      "sha256": "4b356b13ec0a158ba3d6c97d070b95020515766a3907b7a17f265f33f381dbbd",
+      "size": 9692
+    },
+    "project_root::MCP/verification.py": {
+      "sha256": "df3cf7b938fc2217dc49b56b0ad4d209d9156aee6a2d7b37118e21e1a729a903",
+      "size": 11057
+    },
+    "project_root::MCP/verify_db.py": {
+      "sha256": "26c1b165c0a4c5599c1240e306e3ae0b2907004f890f03d149ad4b9fb01736a9",
+      "size": 2792
+    },
+    "project_root::README_开始这里.md": {
+      "sha256": "5feabc9bb93b44d94ffddaf4982f5673e9c1aace56e2c89adad127b1defdb8f7",
+      "size": 1176
+    },
+    "project_root::Team_materials/Group7_FTEC5510_FiveMinute_Bilingual_Script.docx": {
+      "sha256": "51c0b4b6b837816067e88acddb506d2af42317381e98ab6f9dcfa6c5d4e220a3",
+      "size": 45006
+    },
+    "project_root::Team_materials/Group7_FTEC5510_FiveMinute_Presentation_EN.pptx": {
+      "sha256": "c13b13dff98817c4f57a9be87497ed7fb661d5d8eba7d48858cb4e26840e8ca0",
+      "size": 70168
+    },
+    "project_root::整理清单.json": {
+      "sha256": "46bc33e2d244eac06c77483eb6ffc284302f428fca3ebaa06fbfe4568dbaca58",
+      "size": 171572
+    },
+    "m3_v2_delivery::ACCEPTANCE.json": {
+      "sha256": "83d0308f857d50ffca055cd244712b8d3a1c9d97ae4fb72c1f8a7d7bb0ba8566",
+      "size": 859
+    },
+    "m3_v2_delivery::DATASET_MAP.json": {
+      "sha256": "6c2117aff3da189d780c1b20e5ab98d9cdcf7c3ccb0d1cbb7f22923ce2beba6c",
+      "size": 626
+    },
+    "m3_v2_delivery::HANDOVER.md": {
+      "sha256": "6195252ce0c3d7fa14d2fe553a8b59109802e58add2205655d0230b63824f79b",
+      "size": 10969
+    },
+    "m3_v2_delivery::MANIFEST.json": {
+      "sha256": "91c2eb6330a649701a5c1d24da0041db12da5196dae7df32e72cacd095398bae",
+      "size": 7793
+    },
+    "m3_v2_delivery::MODEL_SCOPE.md": {
+      "sha256": "0717cd9a9411d85ddc88f1e1ad402441114c3ec4f7561f2563bbba54af500fea",
+      "size": 5809
+    },
+    "m3_v2_delivery::README.md": {
+      "sha256": "db937b2d70d6e6ce0387cd200f4ec6a67d0583e4189fc01187be5a8ca88d8873",
+      "size": 3898
+    },
+    "m3_v2_delivery::delivery.py": {
+      "sha256": "b171599f7ef6ab1aa38146357004c665f3957a4399167671d917449891b80ea3",
+      "size": 9640
+    },
+    "m3_v2_delivery::evidence/EXPERIMENT_PROTOCOL.md": {
+      "sha256": "b07e5249cae774f9c0f77d242cf0da3312d179bf80a76ac210b7472bb738b905",
+      "size": 2496
+    },
+    "m3_v2_delivery::evidence/HOLDOUT_PROTOCOL.md": {
+      "sha256": "200ad5ec40f5527a4a7cab422eed28144f2e2c50fde7165e4062e0879ac1e9ad",
+      "size": 3992
+    },
+    "m3_v2_delivery::evidence/M3_v2_实施报告.md": {
+      "sha256": "3578b406ee0ee3caddf69c75aa0c3d04106e3c0b4d273c641a2edad7200595fc",
+      "size": 7508
+    },
+    "m3_v2_delivery::evidence/PRE_EVALUATION_REVIEW.md": {
+      "sha256": "052573521118e5d117d69e67898a594ff612fa7507dac84d3a3cd7345016d259",
+      "size": 939
+    },
+    "m3_v2_delivery::evidence/data_audit.json": {
+      "sha256": "90c23141724bb9032970977eaf985fb7190482773c76b0f9b799ea5ce1ca80e0",
+      "size": 1048
+    },
+    "m3_v2_delivery::evidence/frozen_check.log": {
+      "sha256": "4034a7442cffe2cc43f0338602e4d98b45a6aaf141e5677ab55a4d04fa2a3286",
+      "size": 3933
+    },
+    "m3_v2_delivery::evidence/frozen_selection.json": {
+      "sha256": "9c51d58e013436ff5bf6411ddc672413f495198b77cf1718b2cd1d7664d505d1",
+      "size": 913
+    },
+    "m3_v2_delivery::evidence/holdout_comparison.png": {
+      "sha256": "93742992989bd73fea632352a98486a4b4f843144977eec03ca9f4dfe51e46df",
+      "size": 136195
+    },
+    "m3_v2_delivery::evidence/holdout_metrics.json": {
+      "sha256": "4d270dbdde33785425bf6f8d18936128603892ff2d0a0a2617686f326551a7b5",
+      "size": 4749
+    },
+    "m3_v2_delivery::evidence/search_trials.json": {
+      "sha256": "ed20e494ae5d735dad86937d59113530d74689f253bfd84d19995397af9fb46d",
+      "size": 35260
+    },
+    "m3_v2_delivery::evidence/training_account_split.csv": {
+      "sha256": "ac1af02c68284acff799617a9489e9aaa8920347e80c87c5039ca6d1daefcecd",
+      "size": 20183
+    },
+    "m3_v2_delivery::evidence/validation_metrics.json": {
+      "sha256": "11c47b4add6e46a089bee23d7845154885584e935a8e8c78352e0dd45d602ebf",
+      "size": 5619
+    },
+    "m3_v2_delivery::feature_runtime.py": {
+      "sha256": "afef72763576bb7731294fc85b1cee16ab68be9ca5d8cea50acb620d1ac3fadc",
+      "size": 3405
+    },
+    "m3_v2_delivery::fixtures/holdout/evaluation_labels.csv": {
+      "sha256": "d22a9dc779111ec8a1ee1e35dd4ea218c37bbba14d683219ade0e52592cec9ff",
+      "size": 782021
+    },
+    "m3_v2_delivery::fixtures/holdout/expected_routes.csv": {
+      "sha256": "6574945c8c130b1049c3a5dd55bc7e1d7896776e7f65ab7fbcc37650c84275f2",
+      "size": 292791
+    },
+    "m3_v2_delivery::fixtures/holdout/inputs.csv": {
+      "sha256": "6b6997c10f557b4acd1ef22a79d0390a0d157ec5a53aaa46f838740f365316aa",
+      "size": 5197670
+    },
+    "m3_v2_delivery::fixtures/holdout/m1/data/test/base_features.csv": {
+      "sha256": "b37c63c28fb21ec5eeb0dfc3051c61ac2a92133d2ff29381687c3533296d0e21",
+      "size": 4810860
+    },
+    "m3_v2_delivery::fixtures/holdout/m1/data/test/context_features.csv": {
+      "sha256": "8a8ef13b83fd39f95cb3985840970a2985504666e338e96a6d741e6ef055ef3a",
+      "size": 4815611
+    },
+    "m3_v2_delivery::fixtures/holdout/m1/data/test/labels.csv": {
+      "sha256": "d22a9dc779111ec8a1ee1e35dd4ea218c37bbba14d683219ade0e52592cec9ff",
+      "size": 782021
+    },
+    "m3_v2_delivery::fixtures/holdout/m1/results/test/A_v1.2_initial_decisions.csv": {
+      "sha256": "394316cda6a3961dcf5876c38867638b221a8096c52a0164693bc673109b98e5",
+      "size": 208624
+    },
+    "m3_v2_delivery::fixtures/holdout/probs.csv": {
+      "sha256": "8cc9b54ee15789eaaf36d4b0ad17290beb3e60586dbeed26701ba454584435f3",
+      "size": 453746
+    },
+    "m3_v2_delivery::fixtures/holdout/rules.csv": {
+      "sha256": "394316cda6a3961dcf5876c38867638b221a8096c52a0164693bc673109b98e5",
+      "size": 208624
+    },
+    "m3_v2_delivery::fixtures/validation/evaluation_labels.csv": {
+      "sha256": "b9b64317c2785bddd468b34b81e467420ab838a75ce49d801bcb565d68230ee7",
+      "size": 782785
+    },
+    "m3_v2_delivery::fixtures/validation/expected_routes.csv": {
+      "sha256": "35dd3d51564789676f3620efe302c5febcd70ae775708536fadeb15ae4ed5df5",
+      "size": 294126
+    },
+    "m3_v2_delivery::fixtures/validation/inputs.csv": {
+      "sha256": "d539983d8710d112e206b8000bf4e0c03ed8d6ef68c5c8cc5347d833c92752bf",
+      "size": 5372082
+    },
+    "m3_v2_delivery::fixtures/validation/m1/data/validation/base_features.csv": {
+      "sha256": "b431781f3577b3f12364bab08c7773f154cee10849763ae48b3c28893609b3e7",
+      "size": 4985204
+    },
+    "m3_v2_delivery::fixtures/validation/m1/data/validation/context_features.csv": {
+      "sha256": "e1dc59f9ce44890c7b402eee73954ecf0189a5bdbb41c70ef70a32035f9f542e",
+      "size": 4989810
+    },
+    "m3_v2_delivery::fixtures/validation/m1/data/validation/labels.csv": {
+      "sha256": "b9b64317c2785bddd468b34b81e467420ab838a75ce49d801bcb565d68230ee7",
+      "size": 782785
+    },
+    "m3_v2_delivery::fixtures/validation/m1/results/validation/A_v1.2_initial_decisions.csv": {
+      "sha256": "adeac3326d33dba99817f2e41313061a9f62a618bb364a9a7d195207e7791c81",
+      "size": 892919
+    },
+    "m3_v2_delivery::fixtures/validation/probs.csv": {
+      "sha256": "a2dbb4b01baa8ce0d4266fe5cd9852913d3868a311948d66f05589499b214dcf",
+      "size": 453940
+    },
+    "m3_v2_delivery::fixtures/validation/rules.csv": {
+      "sha256": "adeac3326d33dba99817f2e41313061a9f62a618bb364a9a7d195207e7791c81",
+      "size": 892919
+    },
+    "m3_v2_delivery::model/booster.txt": {
+      "sha256": "81d49abcc283b9c85189ed31229e1d9bdf83dac4ccf7f979e6fe12d9f5a147e2",
+      "size": 491147
+    },
+    "m3_v2_delivery::model/calibration.json": {
+      "sha256": "a433dbb5beadd1e8e0fd4821dd5d3bb53c0234f92bed5c0badd620e52d199743",
+      "size": 189
+    },
+    "m3_v2_delivery::model/encoder.json": {
+      "sha256": "1df747f47a47ee3fd338ec1d08b86ec3f2b768aa3d391e1abd863b4d1a9a7ef4",
+      "size": 2937
+    },
+    "m3_v2_delivery::probabilities/controlled_base_holdout.csv": {
+      "sha256": "a92f40428cb3c79ef3f9ee12b0b20b5ac621c098fc4e00a5e0d93748e18b4bc2",
+      "size": 393711
+    },
+    "m3_v2_delivery::probabilities/controlled_base_validation.csv": {
+      "sha256": "4e4f91017b886009567bf1f03fb2fa515f2048ac8622d36a9deff7fe7b6f0b0d",
+      "size": 507376
+    },
+    "m3_v2_delivery::probabilities/holdout_probs.csv": {
+      "sha256": "8cc9b54ee15789eaaf36d4b0ad17290beb3e60586dbeed26701ba454584435f3",
+      "size": 453746
+    },
+    "m3_v2_delivery::probabilities/test_probs.csv": {
+      "sha256": "8cc9b54ee15789eaaf36d4b0ad17290beb3e60586dbeed26701ba454584435f3",
+      "size": 453746
+    },
+    "m3_v2_delivery::probabilities/val_probs.csv": {
+      "sha256": "a2dbb4b01baa8ce0d4266fe5cd9852913d3868a311948d66f05589499b214dcf",
+      "size": 453940
+    },
+    "m3_v2_delivery::probabilities/validation_probs.csv": {
+      "sha256": "a2dbb4b01baa8ce0d4266fe5cd9852913d3868a311948d66f05589499b214dcf",
+      "size": 453940
+    },
+    "m3_v2_delivery::requirements.txt": {
+      "sha256": "fb5e6749ad694297d0954d9a298ea655bc6ede7c612ac200dbc3f1cd673c2c2a",
+      "size": 63
+    },
+    "m3_v2_delivery::research/SOURCE_MAP.json": {
+      "sha256": "d451e8785a1ec899d0ba56250ce8a79227f10bad48a60c52ef074771a88e7eab",
+      "size": 389
+    },
+    "m3_v2_delivery::research/experiment.py": {
+      "sha256": "e30cf15f8404b87465813db4442296d1f77430b37d4545d0e626fefe34b0a3e5",
+      "size": 18095
+    },
+    "m3_v2_delivery::research/original_features.py": {
+      "sha256": "de407b00c7aeda553bcbaeaee0c2c84eb7bf66133957fc36e01af6f1cf1c79d3",
+      "size": 14496
+    },
+    "m3_v2_delivery::research/prepare_holdout.py": {
+      "sha256": "5a773f7f9f98c5e2a149552e83db6d67fc87a2d1bf2d528d80b69ef9027b6d45",
+      "size": 10319
+    },
+    "m3_v2_delivery::thresholds.json": {
+      "sha256": "792fb59ca2150e35c568ec49f490e712c29b8dabd19904ad58a86668e2f2e100",
+      "size": 543
+    },
+    "m3_v2_delivery::vendor_m5/m5_adapters.py": {
+      "sha256": "8e7fa5c2678f7f8aca8edd73eca1fa16c21e91e5c8ad19f58bb91a61872ca96c",
+      "size": 8603
+    },
+    "m3_v2_delivery::vendor_m5/m5_agent.py": {
+      "sha256": "7b0bcb5d30af65837836d443e1f546cc13f053471b6c8dce758718a61db89b07",
+      "size": 23797
+    },
+    "m3_v2_delivery::vendor_m5/m5_demo.py": {
+      "sha256": "fc4656f323e3b7cf3de7b67ae1f68dea06e54941490bbfe70a76ecba22a1d373",
+      "size": 3888
+    },
+    "m3_v2_delivery::vendor_m5/m5_experiments.py": {
+      "sha256": "e19391de3dee9dc82f23d7d52e4f7cce010dd773fc718b2dfd1616b8ded1fd5d",
+      "size": 13415
+    },
+    "m3_v2_delivery::vendor_m5/m5_integration.py": {
+      "sha256": "c0256a0d8e20a7ab912cd1b2f3467f73c67f4f5e5aab74d5d2b7fe22fc3c40bd",
+      "size": 1546
+    },
+    "m3_v2_delivery::vendor_m5/m5_llm.py": {
+      "sha256": "079a2f79c3cd369f28e753582a5844203c711cb3a17adcca466c0ce16f8cf40e",
+      "size": 9291
+    },
+    "m3_v2_delivery::vendor_m5/m5_mcp_client.py": {
+      "sha256": "5cb693b1888af50e90d4ccd16d0bb7fd937447a28e2111e53b5d8827dc4629bf",
+      "size": 11820
+    },
+    "m3_v2_delivery::vendor_m5/m5_pipeline.py": {
+      "sha256": "a35453bc20bfc8c2d13c3c0c85f8b6d82a1cd7b52cd9b3475abdbee0ce7aeaad",
+      "size": 11888
+    },
+    "m3_v2_delivery::vendor_m5/m5_run.py": {
+      "sha256": "6bc432f82fd333fd2a2e595bed0f5241c067d4fe863e06c41d08edfac3972bc0",
+      "size": 15810
+    },
+    "m3_v2_delivery::vendor_m5/m5_tools.py": {
+      "sha256": "82ef92911627195b0ca0d111b4dd71d7d6830289abfd14a62b5bd0611ea5034e",
+      "size": 11017
+    },
+    "m3_v2_delivery::vendor_m5/models.py": {
+      "sha256": "2bdd9265048eada7b2f3b26392245fc7b4e571e32ce016e8f7e219a8450b6ec7",
+      "size": 1968
+    },
+    "m3_v2_delivery::vendor_m5/router.py": {
+      "sha256": "8d436f77bb3249901f0eac0b68cb04dcf34934719b03b9b4f3fa80947114deaa",
+      "size": 8574
+    },
+    "m3_v2_delivery::vendor_m5/test_agent_conclusion.py": {
+      "sha256": "bd82e3b50395e1cbb1b2bab62091097c6d96d1314df04103fd492943904b66cf",
+      "size": 17741
+    },
+    "m3_v2_delivery::vendor_m5/test_decline_gate.py": {
+      "sha256": "70515c8e969b742022ad75dd24deef64d2c368e1aca2ee000a4fabe8cbddd271",
+      "size": 1709
+    },
+    "m3_v2_delivery::vendor_m5/test_harness_mock_integration.py": {
+      "sha256": "f01d4ac056f3790dbab5d4e535ce78eab35457b0ba351bf66a5207213a20785a",
+      "size": 2973
+    },
+    "m3_v2_delivery::vendor_m5/test_m3_frozen_integration.py": {
+      "sha256": "6e4667a5798d4b7c33562a0c520db641fef6aec8041fcf1e38f4b9b78a5e9d8a",
+      "size": 3493
+    },
+    "m3_v2_delivery::vendor_m5/test_m5.py": {
+      "sha256": "4fdcbcd543d1346ce04195695241ad0bf5ab75419d5d49963a5852f4a6e72360",
+      "size": 13584
+    },
+    "m3_v2_delivery::vendor_m5/test_sqlite_mcp.py": {
+      "sha256": "34be5c3727c798bf68642aa28e3b9b5f769c95b0cdb0f40eca295e3afa6f9829",
+      "size": 6395
+    },
+    "m3_v2_delivery::vendor_m5/test_verification_evidence.py": {
+      "sha256": "d417983db5221c32f15ac4fba2a2b87f0b0d2f96d1adefa1d2619f205b3b2d7a",
+      "size": 22430
+    }
+  }
+}

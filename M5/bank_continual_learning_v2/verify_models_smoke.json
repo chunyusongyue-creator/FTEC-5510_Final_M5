@@ -1,0 +1,65 @@
+{
+  "mode": "smoke",
+  "status": "PASS",
+  "checks": 6,
+  "passed": 6,
+  "failed": 0,
+  "not_run": 0,
+  "max_numeric_difference": 1.1102230246251565e-16,
+  "tasks": [
+    {
+      "task": "g1-R1-H0.80-s1001",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18479,
+      "issues": []
+    },
+    {
+      "task": "g1-R2-H0.80-s1001",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22729,
+      "issues": []
+    },
+    {
+      "task": "g2-R1-H0.80-A0.70-B0.10-s1001",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18500,
+      "issues": []
+    },
+    {
+      "task": "g2-R2-H0.80-A0.70-B0.10-s1001",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22775,
+      "issues": []
+    },
+    {
+      "task": "g3-R1-H0.80-s1001",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18547,
+      "issues": []
+    },
+    {
+      "task": "g3-R2-H0.80-s1001",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22868,
+      "issues": []
+    }
+  ]
+}

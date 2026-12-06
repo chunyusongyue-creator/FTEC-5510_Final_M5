@@ -1,0 +1,20 @@
+{
+  "run_id": "official_1001",
+  "generated_utc": "20261205T124044Z",
+  "config_hash": "9cda27d457fef7eb8b0a8f1bce52d685021c8c1b04b2ca6af7ea5e3f32eef93c",
+  "optimization_version": "opt2",
+  "agent": "Old V1 Legacy",
+  "sources": {
+    "M5\\official_results\\official_1001\\D1_agent_candidates.csv": "058119626a50f1986f42b95978b09a2d052e20eacbe590a3185df23855224804",
+    "M5\\official_results\\official_1001\\D2_agent_candidates.csv": "5b2762119675aa5c794f642eabdf8ef06170bbccfcd731c8c165653f13245d7a",
+    "M5\\official_datasets\\new_d1\\m1\\data\\test\\labels.csv": "6530ba56671c8b2e8ba2dd96fa6ecf45865344a82498ca989ce6b6e6b396d745",
+    "M5\\official_datasets\\new_d2\\m1\\data\\test\\labels.csv": "32cd5802570b4deb6242905d2a52ec21f9e4e59c79019b4e6afbf3103b7546ba"
+  },
+  "groups": {
+    "fraud_FN": 118,
+    "fraud_TP": 100,
+    "fraud_UNC": 52,
+    "fraud_FAIL": 21
+  },
+  "limitations": "Records store tool_trace but not the model citations/reasoning; R4 assessments rely on screening-signal strength, not on internal thought. Ground truth is used only for offline attribution."
+}

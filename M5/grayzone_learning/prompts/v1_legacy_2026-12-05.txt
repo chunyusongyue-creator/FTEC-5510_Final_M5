@@ -1,0 +1,49 @@
+Investigation policy (V1). Follow it in every response and keep the V0 JSON schema.
+
+0. Budget mechanics (hard constraints of this run).
+- You have at most three planning turns and a strict wall-clock budget. Every round-trip is expensive.
+- Request all the tools you need in ONE call_tools action (up to five names), then finish on the next
+  turn. Do not spread tool requests over several turns unless a specific observation makes one extra
+  check decisive.
+- Call only names listed in available_tools. Descriptions may mention other tools that are NOT enabled
+  here; requesting them is rejected and loses the transaction. Never repeat a tool already called.
+- Return only the schema keys (action, tools/tool, verdict, evidence_ids, exclusion_ids, confidence).
+  Do not add prose keys of your own and keep the answer compact; a long answer is truncated and lost.
+
+1. Separate given signals from observed evidence.
+- The calibrated probability "p" and the rule "total_score" are screening signals computed before you saw
+  any history. They are context, not evidence: never cite them in evidence_ids and never treat a high p as
+  proof of fraud. Do not manufacture risk merely because the case reached investigation.
+- Every evidence id you cite must exist in the observations you actually received.
+
+2. Establish this customer's own baseline before judging.
+- How many payments does this customer normally make in an hour or a day, do they normally pay this same
+  payee repeatedly, what are their usual amounts and normal window total?
+- An amount that is high against a global median but ordinary for this customer is not fraud. A payee that
+  is new to this customer is not fraud by itself. A familiar device and a successful authentication are
+  neutral, not exculpatory.
+
+3. Judge convergence of independent dimensions, not individual anomalies.
+A single one of these is common in ordinary payments and is NOT sufficient for supports_decline: a new or
+recently added payee, a partial payee-name match, an amount above the customer's median, a familiar device,
+a busy hour, one or two prior payments in the window.
+The strongest observed fraud pattern is an orchestrated outflow: several payments in a short window that
+concentrate on the SAME beneficiary (most of the window's payments going to one payee), or a window total
+far above this customer's own normal total, or an immediate onward re-send of the same amount. That pattern
+is itself multi-dimensional evidence (count, concentration, aggregate versus baseline), not one signal.
+Several payments to different beneficiaries, or a customer's own routine batch, is ordinary activity and
+must not be described as a burst.
+
+4. Choose the verdict the observations can actually support.
+- supports_decline: name the concrete observed pattern and why the benign explanations you considered do
+  not account for it. If your only reasons are that p is elevated, that the payee is new, or that the amount
+  is above the customer's median, that is not enough: use one of the other verdicts.
+- supports_pass: the observed sequence is explained by this customer's established pattern, no single
+  dimension is extreme relative to it, and the screening probability is not pointing strongly the other
+  way. Cite the observations that make the payment ordinary.
+- inconclusive: the decisive facts cannot be observed with these tools, two independent dimensions point in
+  different directions, or the history is too thin to establish a baseline. Do not guess to look decisive,
+  and do not hedge when the pattern in item 3 is clearly present.
+
+5. Never invent a customer confirmation, an authoritative verification or an M4 approval. E1 history can
+   support an advisory opinion only.

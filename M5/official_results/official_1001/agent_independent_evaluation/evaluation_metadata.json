@@ -1,0 +1,72 @@
+{
+  "run_id": "official_1001",
+  "generated_utc": "20261205T122340Z",
+  "agent": "Old V1 Legacy (reference_label)",
+  "optimization_version": "opt2",
+  "config_hash": "9cda27d457fef7eb8b0a8f1bce52d685021c8c1b04b2ca6af7ea5e3f32eef93c",
+  "source_files": {
+    "M5\\official_results\\official_1001\\D1_agent_candidates.csv": "058119626a50f1986f42b95978b09a2d052e20eacbe590a3185df23855224804",
+    "C:\\Users\\Lenovo\\Desktop\\F5510\\M5\\official_datasets\\new_d1\\m1\\data\\test\\labels.csv": "6530ba56671c8b2e8ba2dd96fa6ecf45865344a82498ca989ce6b6e6b396d745",
+    "M5\\official_results\\official_1001\\D1_opt2_v1_score_results\\v1p2-s20261211-e00067283.json": "per-file hashes omitted (one sample)",
+    "M5\\official_results\\official_1001\\D2_agent_candidates.csv": "5b2762119675aa5c794f642eabdf8ef06170bbccfcd731c8c165653f13245d7a",
+    "C:\\Users\\Lenovo\\Desktop\\F5510\\M5\\official_datasets\\new_d2\\m1\\data\\test\\labels.csv": "32cd5802570b4deb6242905d2a52ec21f9e4e59c79019b4e6afbf3103b7546ba",
+    "M5\\official_results\\official_1001\\D2_opt2_v1_score_results\\v1p2-s20261212-e00067449.json": "per-file hashes omitted (one sample)",
+    "M5\\official_results\\official_1001\\D3_agent_candidates.csv": "fb0233b142d98e921fb485c7586462af018f02b816037aa06eb70b760d15f02e",
+    "C:\\Users\\Lenovo\\Desktop\\F5510\\M5\\official_datasets\\new_d3\\m1\\data\\test\\labels.csv": "2d4889f403016504c85a0888eca6c129929be4cbcbfad9958170317ee780be34"
+  },
+  "integrity": {
+    "D1": {
+      "candidates": 588,
+      "duplicate_candidate_ids": 0,
+      "missing_records": 0,
+      "extra_records": 0,
+      "labels_matched": 588,
+      "status": "COMPLETE"
+    },
+    "D2": {
+      "candidates": 603,
+      "duplicate_candidate_ids": 0,
+      "missing_records": 0,
+      "extra_records": 0,
+      "labels_matched": 603,
+      "status": "COMPLETE"
+    },
+    "D3": {
+      "candidates": 601,
+      "duplicate_candidate_ids": 0,
+      "missing_records": 601,
+      "extra_records": 0,
+      "labels_matched": 601,
+      "status": "NOT_RUN"
+    }
+  },
+  "datasets": {
+    "D1": {
+      "status": "COMPLETE",
+      "candidates": 588
+    },
+    "D2": {
+      "status": "COMPLETE",
+      "candidates": 603
+    },
+    "D3": {
+      "status": "NOT_RUN",
+      "candidates": 601
+    }
+  },
+  "metric_definitions": {
+    "TP": "real fraud judged FRAUD",
+    "TN": "real normal judged NORMAL",
+    "FN": "real fraud explicitly judged NORMAL",
+    "Overall_Accuracy": "(TP+TN)/all candidates",
+    "Conditional_Accuracy": "(TP+TN)/(TP+TN+FP+FN)",
+    "Recall": "TP/all real fraud",
+    "Specificity": "TN/all real normal",
+    "FPR": "FP/all real normal",
+    "Coverage": "(TP+TN+FP+FN)/all candidates",
+    "Technical_Success_Rate": "valid investigations/all candidates",
+    "UNCERTAIN": "valid but not decided; excluded from Conditional_*",
+    "technical_failure": "error record; never counted as a valid UNCERTAIN"
+  },
+  "caveat": "Agent-only evaluation. Simulated human labels, feedback sampling and ML models are not used. D3 metrics are NA until investigations exist."
+}

@@ -1,0 +1,682 @@
+{
+  "fields": [
+    {
+      "field": "transaction_id",
+      "description_zh": "交易唯一标识",
+      "definition_zh": "仅关联，不进模型",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "account_id_hash",
+      "description_zh": "合成付款账户标识",
+      "definition_zh": "实体切分键，不进模型",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "customer_id_hash",
+      "description_zh": "合成客户标识",
+      "definition_zh": "一客户一账户，不进模型",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "split",
+      "description_zh": "训练/验证/测试集合",
+      "definition_zh": "只用于数据管理，不进模型",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "event_time_utc",
+      "description_zh": "当前支付请求时间",
+      "definition_zh": "UTC ISO8601",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "decision_time_utc",
+      "description_zh": "初始风险决策时点",
+      "definition_zh": "当前等于请求时间，不代表实测耗时",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "amount",
+      "description_zh": "当前支付金额",
+      "definition_zh": "HKD，正数",
+      "type": "number",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "currency",
+      "description_zh": "支付币种",
+      "definition_zh": "固定HKD",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "payment_rail",
+      "description_zh": "模拟支付轨道",
+      "definition_zh": "固定synthetic_instant",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "channel",
+      "description_zh": "支付渠道",
+      "definition_zh": "固定mobile，预留扩展",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "customer_segment",
+      "description_zh": "客户类型",
+      "definition_zh": "Retail / SME / Corporate",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "history_txn_count",
+      "description_zh": "画像历史笔数",
+      "definition_zh": "决策前30天已结算支付笔数，不含当前",
+      "type": "integer",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "account_age_days",
+      "description_zh": "账户开立至当前的天数",
+      "definition_zh": "当前时间减账户创建时间",
+      "type": "integer",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "available_balance",
+      "description_zh": "当前支付前可用余额",
+      "definition_zh": "期初余额+已结算入账-已结算出账，HKD",
+      "type": "number",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "balance_ratio",
+      "description_zh": "当前金额占可用余额比例",
+      "definition_zh": "amount/available_balance；分母<=0为null",
+      "type": "number",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "amount_vs_customer_median",
+      "description_zh": "当前金额相对客户典型金额倍数",
+      "definition_zh": "amount/过去30天支付中位数；无历史为null",
+      "type": "number",
+      "nullable": true,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "amount_percentile_customer",
+      "description_zh": "当前金额在历史中的分位排名",
+      "definition_zh": "历史金额<=当前金额的比例；0–1；无历史为null",
+      "type": "number",
+      "nullable": true,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "txn_count_window",
+      "description_zh": "近10分钟支付笔数",
+      "definition_zh": "过去已结算笔数+当前请求一次",
+      "type": "integer",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "sum_amount_window",
+      "description_zh": "近10分钟累计支付金额",
+      "definition_zh": "过去已结算金额+当前金额，HKD",
+      "type": "number",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "txn_count_p95",
+      "description_zh": "客户窗口笔数P95阈值",
+      "definition_zh": "历史事件锚定窗口P95，下限为config中的3",
+      "type": "integer",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "sum_amount_p95",
+      "description_zh": "客户窗口金额P95阈值",
+      "definition_zh": "历史足够用30天事件锚定P95；不足用segment median*8",
+      "type": "number",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "inter_arrival_sec",
+      "description_zh": "距上一笔已结算支付的间隔",
+      "definition_zh": "秒；无历史为null",
+      "type": "number",
+      "nullable": true,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "same_payee_count_window",
+      "description_zh": "近10分钟向同收款人付款笔数",
+      "definition_zh": "已结算历史+当前一次",
+      "type": "integer",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "round_amount_flag",
+      "description_zh": "整额标记",
+      "definition_zh": "是否为配置单位100HKD的整数倍",
+      "type": "boolean",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "retry_count",
+      "description_zh": "同支付意图的历史尝试次数",
+      "definition_zh": "近10分钟相同payment_intent_id的历史请求数",
+      "type": "integer",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "verified_network_retry",
+      "description_zh": "有可见网络失败支持的重试",
+      "definition_zh": "同支付意图历史中存在network_failed；规则辅助字段",
+      "type": "boolean",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "applicable_txn_limit",
+      "description_zh": "适用单笔限额",
+      "definition_zh": "按segment配置，HKD；本版不自动阻断超限",
+      "type": "integer",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "limit_proximity",
+      "description_zh": "金额相对限额比例",
+      "definition_zh": "amount/applicable_txn_limit，可能大于1",
+      "type": "number",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "beneficiary_id_hash",
+      "description_zh": "合成收款关系标识",
+      "definition_zh": "不进模型",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "beneficiary_age_days",
+      "description_zh": "收款关系建立天数",
+      "definition_zh": "不是收款银行账户年龄",
+      "type": "number",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "is_first_payee",
+      "description_zh": "是否首次成功向此关系付款",
+      "definition_zh": "决策前全部历史没有已结算支付",
+      "type": "boolean",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "payee_prior_txn_count_30d",
+      "description_zh": "过去30天向此收款人的付款次数",
+      "definition_zh": "已结算历史，不含当前",
+      "type": "integer",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "payee_name_match_status",
+      "description_zh": "付款前收款信息核验状态",
+      "definition_zh": "match / partial_match / mismatch / unable_to_confirm",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "recent_payee_change",
+      "description_zh": "收款关系资料是否近期变更",
+      "definition_zh": "可见变更距当前0至7天",
+      "type": "boolean",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "payee_network_risk",
+      "description_zh": "先验收款网络风险代理",
+      "definition_zh": "历史外部告警数/关联数；0–1；不使用当前标签",
+      "type": "number",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "beneficiary_bank_risk",
+      "description_zh": "外生银行风险属性",
+      "definition_zh": "预先生成银行池：低风险Beta(2,7)、高风险Beta(9,1.5)混合；场景按不同概率选择已有银行，不按当前标签赋风险值",
+      "type": "number",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "payment_purpose",
+      "description_zh": "客户提供的付款用途占位",
+      "definition_zh": "固定可观测占位，不含生成器真实理由",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "payee_category",
+      "description_zh": "收款人类别",
+      "definition_zh": "family/retail/education/supplier/services",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "device_id_hash",
+      "description_zh": "合成设备标识",
+      "definition_zh": "不进模型",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "device_age_days",
+      "description_zh": "设备首次出现至当前天数",
+      "definition_zh": "已知设备注册时间差",
+      "type": "number",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "device_change_flag",
+      "description_zh": "设备相对成功支付历史是否新颖",
+      "definition_zh": "没有历史时为true，但不直接证明欺诈",
+      "type": "boolean",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "ip_country",
+      "description_zh": "当前会话IP国家",
+      "definition_zh": "合成位置，不等于用户真实所在地",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "geo_distance_km",
+      "description_zh": "当前IP与上一成功支付IP距离",
+      "definition_zh": "Haversine球面距离；无历史为null",
+      "type": "number",
+      "nullable": true,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "login_fail_count_1h",
+      "description_zh": "过去1小时认证失败次数",
+      "definition_zh": "按可见auth_failure事件计数",
+      "type": "integer",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "auth_method",
+      "description_zh": "当前认证方式",
+      "definition_zh": "app_approval/sms_otp/biometric；可扩展",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "auth_method_novel",
+      "description_zh": "认证方式在近30天是否未出现",
+      "definition_zh": "无历史为null",
+      "type": "boolean",
+      "nullable": true,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "ip_country_novel",
+      "description_zh": "IP国家在近30天是否未出现",
+      "definition_zh": "无历史为null",
+      "type": "boolean",
+      "nullable": true,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "sca_result",
+      "description_zh": "当前强认证状态",
+      "definition_zh": "本版支付主要为success；成功不能排除APP",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "session_risk",
+      "description_zh": "会话异常分数",
+      "definition_zh": ".25*新设备+.2*新认证+.2*新IP+.25*min(失败次数/3,1)+.1*距离>=1000，封顶1",
+      "type": "number",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "inflow_sum_window",
+      "description_zh": "近30分钟已到账金额",
+      "definition_zh": "仅已结算、可见入账，HKD",
+      "type": "integer",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "outflow_sum_window",
+      "description_zh": "近30分钟历史已流出金额",
+      "definition_zh": "仅已结算支付，不含当前，HKD",
+      "type": "integer",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "projected_outflow_sum_window",
+      "description_zh": "包含当前请求的预计流出",
+      "definition_zh": "outflow_sum_window+amount，HKD",
+      "type": "number",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "in_out_ratio",
+      "description_zh": "预计流出/已到账流入",
+      "definition_zh": "projected_outflow_sum_window/inflow_sum_window；无流入为null",
+      "type": "number",
+      "nullable": true,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "source_counterparty_count",
+      "description_zh": "近30分钟不同资金来源数",
+      "definition_zh": "对已结算入账来源去重",
+      "type": "integer",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "funds_latency_sec",
+      "description_zh": "距最近已到账资金的秒数",
+      "definition_zh": "观察代理，不是秘密资金链追踪；无入账为null",
+      "type": "number",
+      "nullable": true,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "new_payee_count",
+      "description_zh": "近30分钟流出涉及新关系数",
+      "definition_zh": "关系年龄<=30天，另含当前新/首次收款人，去重",
+      "type": "integer",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "payer_country",
+      "description_zh": "付款方国家",
+      "definition_zh": "本版固定HK",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "payee_country",
+      "description_zh": "收款方国家",
+      "definition_zh": "HK/CN/SG/GB/US",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "corridor",
+      "description_zh": "支付国家路径",
+      "definition_zh": "payer_country->payee_country",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "is_cross_border",
+      "description_zh": "是否跨境",
+      "definition_zh": "payer_country != payee_country",
+      "type": "boolean",
+      "nullable": false,
+      "ml_role": "base",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "corridor_novelty",
+      "description_zh": "该路径相对历史的新颖性",
+      "definition_zh": "1-近30天该收款国占比；0–1；无历史为null",
+      "type": "number",
+      "nullable": true,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "amount_vs_corridor",
+      "description_zh": "金额相对自身历史路径倍数",
+      "definition_zh": "当前金额/自身过去30天该路径中位数；无该路径为null",
+      "type": "number",
+      "nullable": true,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "stated_income_or_turnover_band",
+      "description_zh": "申报收入/营业额档位",
+      "definition_zh": "low/medium/high，含义随segment变化",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "normal_amount_upper",
+      "description_zh": "画像配置的正常单笔规模上界",
+      "definition_zh": "segment+band映射，不等于余额/限额，也不证明欺诈",
+      "type": "integer",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "category_novelty",
+      "description_zh": "收款类别新颖性",
+      "definition_zh": "1-近30天该类别占比；无历史为null",
+      "type": "number",
+      "nullable": true,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "txn_time_local",
+      "description_zh": "交易本地时间",
+      "definition_zh": "UTC转换Asia/Hong_Kong，含时区偏移",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "time_novelty",
+      "description_zh": "交易时段新颖性",
+      "definition_zh": "1-过去30天同4小时时段占比；无历史为null",
+      "type": "number",
+      "nullable": true,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "instruction_urgency",
+      "description_zh": "付款紧迫程度",
+      "definition_zh": "low/medium/high；不是标签",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "customer_contact_context",
+      "description_zh": "客户可报告的接触情境",
+      "definition_zh": "normal/unknown_contact/remote_guidance/impersonation_claim/pressure_or_threat",
+      "type": "string",
+      "nullable": true,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "customer_warning_response",
+      "description_zh": "客户对提示的回应",
+      "definition_zh": "no_concern/uncertain/pressured/insists_to_continue/cancelled/not_shown",
+      "type": "string",
+      "nullable": true,
+      "ml_role": "additional_context",
+      "evidence_stage": "see per-row evidence_time; late S7 fields masked in initial"
+    },
+    {
+      "field": "sanctions_match",
+      "description_zh": "候选模拟名单控制",
+      "definition_zh": "默认false，独立于欺诈标签，未批准不拒绝",
+      "type": "boolean",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "confirmed_fraud_list_match",
+      "description_zh": "候选模拟已确认欺诈名单控制",
+      "definition_zh": "默认false，不从生成真值倒推",
+      "type": "boolean",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "account_blocked",
+      "description_zh": "候选账户冻结控制",
+      "definition_zh": "默认false，不参与S1–S8评分",
+      "type": "boolean",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    },
+    {
+      "field": "evidence_time_utc",
+      "description_zh": "该视图证据可用时间",
+      "definition_zh": "初始视图等于decision；enriched可能晚8秒",
+      "type": "string",
+      "nullable": false,
+      "ml_role": "rule_or_metadata_only",
+      "evidence_stage": "initial"
+    }
+  ],
+  "note": "CSV exports blank for null; booleans True/False. Use explicit allowlists for ML, not all columns.",
+  "labels": {
+    "scenario_truth": "S1–S8 or NONE; primary generated episode, not all rule hits",
+    "generation_mode": "ordinary / clean_single_scene / multi_signal; generator audit only, never ML/rule input",
+    "episode_subtype": "mechanism subtype for audit; never an online input",
+    "injected_signals": "explicit additional or intrinsic overlapping dimensions; audit only",
+    "is_fraud_synthetic": "0/1 hidden latent mechanism truth",
+    "training_label": "possibly noisy training target",
+    "action_truth": "UNSPECIFIED until governance policy exists",
+    "gray_zone_truth": "UNSPECIFIED; model dependent",
+    "support_event_ids": "semicolon-separated observed events attached to generated episode"
+  }
+}

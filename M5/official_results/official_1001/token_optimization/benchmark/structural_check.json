@@ -1,0 +1,19 @@
+{
+  "identical_facts": true,
+  "fields_removed": [
+    "transaction_id",
+    "transaction",
+    "p_b",
+    "total_score"
+  ],
+  "kept": [
+    "total_score",
+    "scene_scores",
+    "rule_hits",
+    "interaction_ids",
+    "interaction_bonus",
+    "missing_reasons",
+    "context{country,history_txn_count,beneficiary_id,device_id}"
+  ],
+  "method": "offline; no API call; tokens are estimated"
+}

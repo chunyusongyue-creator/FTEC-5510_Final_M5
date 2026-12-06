@@ -1,0 +1,236 @@
+{
+  "prepare_D1": {
+    "dataset": "new_d1",
+    "candidates": 588,
+    "fraud": 135,
+    "routes": {
+      "PASS": 5279,
+      "REVIEW_AGENT": 588,
+      "REVIEW_HUMAN": 133
+    }
+  },
+  "investigate": "partial",
+  "investigate_stats": {
+    "complete": 570,
+    "expected": 603,
+    "run": {
+      "done": 37,
+      "cached": 533,
+      "failed": 33,
+      "pending": 0
+    },
+    "circuit_breaker": {
+      "open": false,
+      "consecutive_auth_failures": 0,
+      "threshold": 3,
+      "events": []
+    },
+    "budget": {
+      "calls": 4066,
+      "tokens": 20821615
+    },
+    "agents": [
+      "v1"
+    ],
+    "limited": false,
+    "fake": false
+  },
+  "learn_r1": {
+    "models": 3,
+    "target": "new_d2",
+    "feedback_meta": {
+      "order": {
+        "NORMAL-A": 304,
+        "FRAUD-A": 82,
+        "NORMAL-D": 76,
+        "NORMAL-B": 60,
+        "FRAUD-D": 30,
+        "NORMAL-C": 13,
+        "FRAUD-C": 12,
+        "FRAUD-B": 11
+      },
+      "sampling": {
+        "strategy": "outcome_stratified",
+        "version": "os2",
+        "seed": 1001,
+        "cells": {
+          "NORMAL-A": 304,
+          "NORMAL-B": 60,
+          "NORMAL-C": 13,
+          "NORMAL-D": 76,
+          "FRAUD-A": 82,
+          "FRAUD-B": 11,
+          "FRAUD-C": 12,
+          "FRAUD-D": 30
+        },
+        "quota": {
+          "0.7": {
+            "NORMAL-A": 213,
+            "NORMAL-B": 42,
+            "NORMAL-C": 9,
+            "NORMAL-D": 53,
+            "FRAUD-A": 57,
+            "FRAUD-B": 8,
+            "FRAUD-C": 8,
+            "FRAUD-D": 21
+          }
+        },
+        "totals": {
+          "0.7": 411
+        }
+      },
+      "human_cfg": {
+        "seed": 1001,
+        "p_correct_fraud": 0.7,
+        "p_correct_normal": 0.7,
+        "p_accept_ai_when_human_wrong": 0.7,
+        "p_yield_when_human_right_ai_wrong": 0.3
+      },
+      "human_cfg_hash": "59c2b017ad",
+      "v1_usage": {
+        "dir": "C:\\Users\\Lenovo\\Desktop\\F5510\\M5\\official_results\\official_1001\\D1_opt2_v1_score_results",
+        "records": 588,
+        "normal": 332,
+        "fraud": 114,
+        "uncertain_valid": 115,
+        "technical_failures": 27,
+        "config_hash_mismatch": 0,
+        "hash_expected": "9cda27d457fef7eb8b0a8f1bce52d685021c8c1b04b2ca6af7ea5e3f32eef93c"
+      },
+      "technical_failures_kept": 142
+    },
+    "seed": 1001,
+    "human_cfg_hash": "59c2b017ad",
+    "store": "human_59c2b017ad_outcome_stratified-os2",
+    "readiness": {
+      "ready": true,
+      "expected": 588,
+      "valid": 561,
+      "technical_failures": 27,
+      "pending": 0,
+      "fingerprint_mismatch": 0,
+      "reason": "ok"
+    },
+    "technical_failures_accepted": true
+  },
+  "prepare_D2": {
+    "dataset": "new_d2",
+    "candidates": 603,
+    "fraud": 156,
+    "routes": {
+      "PASS": 5339,
+      "REVIEW_AGENT": 603,
+      "REVIEW_HUMAN": 58
+    }
+  },
+  "learn_r2": {
+    "models": 3,
+    "target": "new_d3",
+    "feedback_meta": {
+      "order": {
+        "NORMAL-A": 294,
+        "FRAUD-A": 98,
+        "NORMAL-D": 77,
+        "NORMAL-B": 57,
+        "FRAUD-D": 36,
+        "NORMAL-C": 19,
+        "FRAUD-B": 11,
+        "FRAUD-C": 11
+      },
+      "sampling": {
+        "strategy": "outcome_stratified",
+        "version": "os2",
+        "seed": 1001,
+        "cells": {
+          "NORMAL-A": 294,
+          "NORMAL-B": 57,
+          "NORMAL-C": 19,
+          "NORMAL-D": 77,
+          "FRAUD-A": 98,
+          "FRAUD-B": 11,
+          "FRAUD-C": 11,
+          "FRAUD-D": 36
+        },
+        "quota": {
+          "0.7": {
+            "NORMAL-A": 205,
+            "NORMAL-B": 39,
+            "NORMAL-C": 13,
+            "NORMAL-D": 53,
+            "FRAUD-A": 68,
+            "FRAUD-B": 7,
+            "FRAUD-C": 7,
+            "FRAUD-D": 25
+          }
+        },
+        "totals": {
+          "0.7": 417
+        }
+      },
+      "human_cfg": {
+        "seed": 1001,
+        "p_correct_fraud": 0.7,
+        "p_correct_normal": 0.7,
+        "p_accept_ai_when_human_wrong": 0.7,
+        "p_yield_when_human_right_ai_wrong": 0.3
+      },
+      "human_cfg_hash": "59c2b017ad",
+      "v1_usage": {
+        "dir": "C:\\Users\\Lenovo\\Desktop\\F5510\\M5\\official_results\\official_1001\\D2_opt2_v1_score_results",
+        "records": 603,
+        "normal": 334,
+        "fraud": 122,
+        "uncertain_valid": 114,
+        "technical_failures": 33,
+        "config_hash_mismatch": 0,
+        "hash_expected": "9cda27d457fef7eb8b0a8f1bce52d685021c8c1b04b2ca6af7ea5e3f32eef93c"
+      },
+      "technical_failures_kept": 147
+    },
+    "seed": 1001,
+    "human_cfg_hash": "59c2b017ad",
+    "store": "human_59c2b017ad_outcome_stratified-os2",
+    "readiness": {
+      "ready": true,
+      "expected": 603,
+      "valid": 570,
+      "technical_failures": 33,
+      "pending": 0,
+      "fingerprint_mismatch": 0,
+      "missing": 0,
+      "duplicates": 0,
+      "extra": 0,
+      "field_errors": 0,
+      "ids_ok": true,
+      "reason": "ok"
+    },
+    "technical_failures_accepted": true
+  },
+  "prepare_D3": {
+    "dataset": "new_d3",
+    "candidates": 601,
+    "fraud": 158,
+    "routes": {
+      "PASS": 5315,
+      "REVIEW_AGENT": 601,
+      "REVIEW_HUMAN": 84
+    }
+  },
+  "final_test": {
+    "systems": 8,
+    "expected_systems": 8,
+    "models": [
+      "G0",
+      "G1-R1-70",
+      "G1-R2-70",
+      "G2-R1-70",
+      "G2-R2-70",
+      "G3-R1-70",
+      "G3-R2-70",
+      "Original"
+    ],
+    "rows": 6000,
+    "rows_metrics": 16,
+    "store": "human_59c2b017ad_outcome_stratified-os2"
+  }
+}

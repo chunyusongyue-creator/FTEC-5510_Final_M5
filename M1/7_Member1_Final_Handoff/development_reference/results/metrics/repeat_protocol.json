@@ -1,0 +1,11 @@
+{
+  "dataset_seeds": [
+    5510,
+    5511,
+    5512
+  ],
+  "model_seeds": [
+    11
+  ],
+  "scope": "independent synthetic datasets under one parameterized simulator; t-interval on run mean, not production uncertainty"
+}

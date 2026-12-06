@@ -1,0 +1,11 @@
+{
+  "optimization_version": "opt0",
+  "run_id": "official_1001",
+  "successful_tasks": 10,
+  "api_calls": 35,
+  "total_tokens": 178155,
+  "provenance": "official_1001 real logs supplied by the operator; per-request usage fields not all present, missing ones are NA",
+  "usage_rows": 22,
+  "estimated_score_context_tokens": 158,
+  "warning": "Cumulative tokens include technical failures and retries; not a per-success mean."
+}

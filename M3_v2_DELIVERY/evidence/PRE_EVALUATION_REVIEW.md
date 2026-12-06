@@ -1,0 +1,7 @@
+# 验收前复核
+
+候选和阈值已在frozen_selection.json封存，未读取新验收性能。代码复核后仅修复输入/验收兼容性：支持sealed_labels/test路径，严格解析控制字段布尔值。原训练数据该字段由Pandas正确识别bool，已完成Validation逐笔前置门控与冻结Router比对，6000/6000一致；冻结M3 missing_key_fields与规则missing_reasons非空也6000/6000一致。无模型、特征、搜索、阈值变化，不重训。
+
+明确限定：initial_context是上下文+工程特征+调参的完整方案比较，不能把收益归因于纯上下文特征。置信区间只支持冻结完整方案与受控基线对比。同模拟器新seed不等于真实外部验证。
+
+验收准备脚本曾使用generator_snapshot中的规则；文件hash与policy_v1.2不同，验收前必须用显式冻结policy_v1.2规则和config重新计算规则输入并记录hash，不能混用版本。

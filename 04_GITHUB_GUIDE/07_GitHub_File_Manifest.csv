@@ -1,0 +1,22 @@
+path,status,note
+M1/7_Member1_Final_Handoff/code/policy_v1.2/rules.py,required,M1 policy rules
+M1/7_Member1_Final_Handoff/code/policy_v1.2/config.json,required,M1 policy config
+M3_v2_DELIVERY/delivery.py,required,M3 scoring
+M3_v2_DELIVERY/model/booster.txt,optional_external,M3 model; Release/LFS
+M5/bank_continual_learning_v2/bcl_v2.py,required,continual learning
+M5/bank_continual_learning_v2/feedback.py,required,G1/G2/G3 feedback
+M5/bank_continual_learning_v2/verify_models.py,required,model verification
+M5/m5_agent.py,required,Agent loop
+M5/m5_tools.py,required,tool observations
+M5/m5_mcp_client.py,required,MCP handlers
+M5/m5_llm.py,required,prompt/API client
+M5/grayzone_learning/configs/gz_config.json,required,model/decoding config
+M5/grayzone_learning/prompts/v1_legacy_2026-12-05.txt,required,formal prompt
+M5/d_final_feedback/investigate.py,required,formal Agent runner
+M5/d_final_feedback/token_opt.py,required,Opt2
+M5/official_results/official_1001/,optional_external,"1,191 Agent/predictions; Release"
+M5/bank_continual_learning_v2/models/,optional_external,390 models; LFS/Release
+M5/official_datasets/,optional_external,synthetic datasets; Release
+F5510_Agent_Decision_Demo_Cases.zip,optional,3 supplementary cases
+99_HISTORY_ARCHIVE/,do_not_upload,local archive
+demo/,do_not_upload,historical; not current

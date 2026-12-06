@@ -1,0 +1,239 @@
+{
+  "dataset_version": "member1-v1.2",
+  "seed": 20261107,
+  "status": "generator/config frozen; original rules; calibration not started",
+  "source_freeze": {
+    "generator_version": "member1-v1.2",
+    "approval": "Third-round review confirms generator/config freeze",
+    "approval_date": "2026-11-07",
+    "approval_document_sha256": "1948f96d532ed52fd8161b577c55d033f1eee112bd3abe0b166834551e053461",
+    "development_seed": 5510,
+    "prior_experiment_seeds": [
+      5510,
+      5511,
+      5512
+    ],
+    "new_formal_seed": 20261107,
+    "allowed_config_changes": [
+      "seed"
+    ],
+    "rule_calibration_status": "not started; original policy preserved",
+    "sha256": {
+      "config/default.json": "114db344a7fb68871e44b90f2c5ca30b4d82ac848dec5eb30b8bb0d9aa17c131",
+      "requirements-lock.txt": "4fd0bfba28c12210de56cf294958e401e71718da6e8a0e22c5eb512e13413c8b",
+      "src/payment_risk/__init__.py": "3556179120c7803d4a3e3e2e1d7b1641c1f7622ce055f5de1a5b8082b88f2a35",
+      "src/payment_risk/documentation.py": "8a3126d6f621c9a082c8b0c3504070b06b3e50a0c0c8d8f2f13c1c72ba858a76",
+      "src/payment_risk/evaluation.py": "a96ebdd92db7609408c3e6a50c074a62ccc84bd3012fdafd89c0c1177c18cae8",
+      "src/payment_risk/features.py": "de407b00c7aeda553bcbaeaee0c2c84eb7bf66133957fc36e01af6f1cf1c79d3",
+      "src/payment_risk/generator.py": "4898460004fba8591b0cfb536aada43155179d3bb1c0ce2de0fa62bb1cc367ec",
+      "src/payment_risk/io.py": "a0372e81f000c62bd50157794f96a3f1686682e8fcebe62d140bcb0a5e0b0dee",
+      "src/payment_risk/models.py": "daf2a71ae04437df552309bbd4384c58f4601959648891d326a1d123bfd228d3",
+      "src/payment_risk/pipeline.py": "095db320ce8eb0ad5f307f05b16c31d3186f3372fbb5deba1a56592b728862c5",
+      "src/payment_risk/quality.py": "a23cdc12f02a91563d9ab8fb67be42a48da4dc890f84d6b6ac4351f1419c0731",
+      "src/payment_risk/reporting.py": "6adff1b19a51a1a536493cea57952106ba9fc2d5df5db8d6239421548ed0486a",
+      "src/payment_risk/rules.py": "1b95f583e13941db978d1a4db5ac7029215b5e23c86e80800ee0f194044de094",
+      "src/payment_risk/scenario_audit.py": "6c940a55df0930cdcc8ec3f3e065bcae0c8489f1cde202ff3e268414c7d86093",
+      "src/payment_risk/tools.py": "54ee5a333aa0e01764daa3fc31cd76fbfb6593a83683e93220b5cdb26dd495b4"
+    }
+  },
+  "config": {
+    "dataset_version": "member1-v1.2",
+    "policy_version": "teammate-v1.1-implementation-v1.0",
+    "seed": 20261107,
+    "accounts": 1000,
+    "transactions": 30000,
+    "history_per_account": 35,
+    "cold_start_rate": 0.03,
+    "fraud_rate": 0.03,
+    "hard_negative_rate": 0.25,
+    "context_missing_rate": 0.015,
+    "label_noise_rate": 0.0,
+    "stress_amount_scale": 1.0,
+    "split_ratios": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "currency": "HKD",
+    "local_timezone": "Asia/Hong_Kong",
+    "warmup_days": 45,
+    "evaluation_days": 14,
+    "start_date": "2026-01-01T00:00:00+00:00",
+    "scenario_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "model_seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "bootstrap_repetitions": 1000,
+    "generation": {
+      "multi_signal_rate": 0.3,
+      "multi_new_payee_rate": 0.6,
+      "multi_amount_shift_rate": 0.45,
+      "s2_fraud_structuring_rate": 0.4,
+      "s4_fraud_combined_anomaly_rate": 0.8,
+      "s4_benign_combined_anomaly_rate": 0.12,
+      "s5_fraud_fast_flow_rate": 0.85,
+      "s5_benign_fast_flow_rate": 0.18,
+      "s5_fraud_many_sources_rate": 0.8,
+      "s5_benign_many_sources_rate": 0.15,
+      "s5_fraud_new_support_payees_rate": 0.8,
+      "s5_benign_new_support_payees_rate": 0.1,
+      "s6_fraud_rare_corridor_rate": 0.8,
+      "s6_benign_rare_corridor_rate": 0.2,
+      "s6_fraud_high_bank_selection_weight": 5.0,
+      "s6_benign_high_bank_selection_weight": -2.5,
+      "s8_fraud_joint_profile_shift_rate": 0.8,
+      "s8_benign_joint_profile_shift_rate": 0.15,
+      "s8_fraud_above_profile_range_rate": 0.4,
+      "s8_benign_above_profile_range_rate": 0.06,
+      "s3_fraud_name_match_weights": [
+        0.2,
+        0.25,
+        0.55
+      ],
+      "s3_benign_name_match_weights": [
+        0.7,
+        0.2,
+        0.1
+      ]
+    },
+    "rules": {
+      "scene_cap": 30,
+      "global_cap": 100,
+      "interaction_bonus": 10,
+      "review_threshold": 30,
+      "approved_interactions": [
+        "INT-01",
+        "INT-02",
+        "INT-03"
+      ],
+      "profile_min_history": 20,
+      "profile_lookback_days": 30,
+      "velocity_minutes": 10,
+      "velocity_count_floor": 3,
+      "flow_minutes": 30,
+      "amount_deviation_medium": 3.0,
+      "amount_deviation_extreme": 5.0,
+      "quantile_amount_medium": 0.95,
+      "quantile_amount_extreme": 0.99,
+      "balance_ratio_high": 0.5,
+      "inter_arrival_short": 60,
+      "same_payee_repeat_min": 3,
+      "limit_proximity_high": 0.9,
+      "round_amount_unit": 100,
+      "new_beneficiary_days": 30,
+      "prior_txn_low_count": 1,
+      "payee_network_risk_high": 0.8,
+      "new_device_days": 7,
+      "session_risk_medium": 0.6,
+      "session_risk_high": 0.8,
+      "login_fail_high": 3,
+      "geo_distance_high": 1000,
+      "funds_latency_short": 300,
+      "in_out_ratio_high": 0.8,
+      "source_count_high": 3,
+      "new_payee_count_high": 3,
+      "corridor_novelty_low": 0.6,
+      "corridor_novelty_high": 0.8,
+      "amount_vs_corridor_medium": 2.0,
+      "amount_vs_corridor_high": 3.0,
+      "beneficiary_bank_risk_medium": 0.6,
+      "beneficiary_bank_risk_high": 0.8,
+      "category_novelty_high": 0.7,
+      "time_novelty_high": 0.7,
+      "profile_amount_medium": 3.0,
+      "profile_amount_high": 5.0,
+      "missing_context_policy": "review_critical",
+      "approved_hard_controls": []
+    },
+    "segments": {
+      "Retail": {
+        "probability": 0.7,
+        "median": 400,
+        "limit": 100000,
+        "normal_upper_by_band": {
+          "low": 8000,
+          "medium": 25000,
+          "high": 100000
+        }
+      },
+      "SME": {
+        "probability": 0.25,
+        "median": 4000,
+        "limit": 1000000,
+        "normal_upper_by_band": {
+          "low": 50000,
+          "medium": 200000,
+          "high": 800000
+        }
+      },
+      "Corporate": {
+        "probability": 0.05,
+        "median": 20000,
+        "limit": 5000000,
+        "normal_upper_by_band": {
+          "low": 300000,
+          "medium": 1000000,
+          "high": 4000000
+        }
+      }
+    }
+  },
+  "config_changes_from_frozen": [
+    "seed"
+  ],
+  "evaluation_split": "validation",
+  "test_rule_evaluation_performed": false,
+  "test_held_for": "Final evaluation after rule calibration is confirmed and frozen",
+  "test_protection": "Workflow separation, not encryption; excluded from review package",
+  "split_counts": {
+    "train": 18000,
+    "validation": 6000,
+    "test": 6000
+  },
+  "quality_checks_passed": 25,
+  "python": "3.14.10 (v3.14.10:b703b2c5e70, Oct 25 2026, 14:17:53) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-26.7.2-arm64-arm-64bit-Mach-O",
+  "sha256": {
+    "config_used.json": "191ea55b44d3701a1c319ed680b85a48f0b5515a60535441ec4df5d71499d77b",
+    "sealed_do_not_use_for_calibration/history/accounts.csv": "db3486747ab80ec5c6122afb9ca72758358e297a27198a6384c42633f855d441",
+    "sealed_do_not_use_for_calibration/history/beneficiaries.csv": "a3552116ac070679ba6930d6503b646ac73e11dad72983273d7ea3d0d413f214",
+    "sealed_do_not_use_for_calibration/history/devices.csv": "73723e4421cbb6b319e15311ea5641eeba3ba67f9b252143fca7773f5e0b1d5d",
+    "sealed_do_not_use_for_calibration/history/feature_provenance.csv": "e6b97da99c0a5c5791cfbc183d821d850e9a39c55e5c42d9878ac1457cf96aaa",
+    "sealed_do_not_use_for_calibration/history/raw_events.csv": "03b81ac996666273e3e820c947601a8d9b51823750049dff667816b020db1d7c",
+    "sealed_do_not_use_for_calibration/integrity_checks/DATA_QUALITY_REPORT.md": "bdc1bd9910fc25f0598e36071fe13a1b826b8ce1ddf3abf3fb5e4021ac074afe",
+    "sealed_do_not_use_for_calibration/integrity_checks/data_quality.json": "b0c63e5f963b61e2568e6f6959dbaa97fcff8efd8c7720fadf62a8d69d8ec7b1",
+    "sealed_do_not_use_for_calibration/integrity_checks/missingness.csv": "a93e131c6b3eaa9a49da9bb35a75553453f76d3d230388479ca31d3b47452ece",
+    "sealed_do_not_use_for_calibration/integrity_checks/scenario_distribution.csv": "a8f2e9852f0a2fd3edc4f26bcd6d0f3baad6dae27226dcba401056cf3f017c3a",
+    "sealed_do_not_use_for_calibration/test/base_features.csv": "d04dfacd748becef1b8611624f81bd83bb99b86d9141874a378400cec9151dca",
+    "sealed_do_not_use_for_calibration/test/context_features.csv": "ac1acd2c09ba7c9c216158b488a5bff0823b02a3e35d3af821047ff3425413b1",
+    "sealed_do_not_use_for_calibration/test/labels.csv": "3312f34abd43bb4ef710e5431726ac45e8c766090528ce6b2fdd30d539bdde7c",
+    "sealed_do_not_use_for_calibration/train/base_features.csv": "495c1f3e0792ab3af9facf6652b03edd07cab8a593606f23792f412a134db717",
+    "sealed_do_not_use_for_calibration/train/context_features.csv": "40da3fc124af509011779add851e36fa912e0b8604e17948822cd7550199ab6d",
+    "sealed_do_not_use_for_calibration/train/labels.csv": "1f8a161ec5850486d348b2c3078f41d5b1427eaee03f052593e407e15290cdcb",
+    "validation_review/data/base_features.csv": "b431781f3577b3f12364bab08c7773f154cee10849763ae48b3c28893609b3e7",
+    "validation_review/data/context_features.csv": "e1dc59f9ce44890c7b402eee73954ecf0189a5bdbb41c70ef70a32035f9f542e",
+    "validation_review/data/labels.csv": "b9b64317c2785bddd468b34b81e467420ab838a75ce49d801bcb565d68230ee7",
+    "validation_review/results/A_enriched_decisions.csv": "281b9bbaf6abd86f4a1261d3225a72b9795bf7221ff5c709486826fc787464e3",
+    "validation_review/results/A_enriched_rule_traces.jsonl": "569977b24c8843ad42973cefd676d8edb4ab38f2bc188587137948296856ebc7",
+    "validation_review/results/A_initial_decisions.csv": "87e0f3b0f46a90ce1bfee7fa7358b70023746c7359f4c8f39930422c7ccc1c0b",
+    "validation_review/results/A_initial_rule_traces.jsonl": "1e66879bf5e23eafd09ef1934e991a4542df4cf76b9a144ab918ec7b09729280",
+    "validation_review/results/data_integrity.json": "b4fffd37b0af681a004c7e265535f673f6249919db0fb1a0f59111ebb07a9227",
+    "validation_review/results/error_cases_validation.csv": "b11f1726d1e92f3330c319258ec43260458ba48fbf4d09bd0d47b7b13a919845",
+    "validation_review/results/rule_summary_validation.csv": "83aaf0f7657197b623bfa70ed5bf93efbc1e5c2bc2e74de84226b334abf40c2c",
+    "validation_review/results/scenario_audit.csv": "6d4cbbe9654cc8512bbd1a74a971cac285e0a957f23a50918d6161024de4a63d",
+    "validation_review/results/scenario_results_validation.csv": "4542bde6344b3c5fcccf6bc16ea1fd1b0496e3dabfb158c2eae2c32eac19ab3a"
+  }
+}

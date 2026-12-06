@@ -1,0 +1,18 @@
+{
+  "validation": {
+    "m5_split": "validation",
+    "n": 6000,
+    "source": "original frozen M1 Validation",
+    "probs": "probabilities/val_probs.csv"
+  },
+  "holdout": {
+    "m5_split": "test",
+    "n": 6000,
+    "seed": 20261203,
+    "source": "new same-simulator synthetic holdout; not original Test",
+    "probs": "probabilities/test_probs.csv"
+  },
+  "labels": "fixtures/*/evaluation_labels.csv and m1-layout copies are evaluation-only; never used in score_frame or routing",
+  "calibration": "held-out Train accounts; fit14400/calibration3600; no account overlap",
+  "selection": "Validation before holdout opened"
+}

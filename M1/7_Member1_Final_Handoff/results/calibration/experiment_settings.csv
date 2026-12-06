@@ -1,0 +1,16 @@
+﻿run_id,group,changed_rules_parameters,review_threshold,interaction_bonus,missing_context_policy,profile_min_history
+G01,global,interaction_bonus;review_threshold,20,0,review_critical,20
+G02,global,interaction_bonus;review_threshold;missing_context_policy,20,0,score_only,20
+G03,global,review_threshold,20,10,review_critical,20
+G04,global,review_threshold;missing_context_policy,20,10,score_only,20
+G05,global,interaction_bonus,30,0,review_critical,20
+G06,global,interaction_bonus;missing_context_policy,30,0,score_only,20
+G07,global,,30,10,review_critical,20
+G08,global,missing_context_policy,30,10,score_only,20
+G09,global,interaction_bonus;review_threshold,40,0,review_critical,20
+G10,global,interaction_bonus;review_threshold;missing_context_policy,40,0,score_only,20
+G11,global,review_threshold,40,10,review_critical,20
+G12,global,review_threshold;missing_context_policy,40,10,score_only,20
+H10,history_gate_only,profile_min_history,30,10,review_critical,10
+H20,history_gate_only,,30,10,review_critical,20
+H30,history_gate_only,profile_min_history,30,10,review_critical,30

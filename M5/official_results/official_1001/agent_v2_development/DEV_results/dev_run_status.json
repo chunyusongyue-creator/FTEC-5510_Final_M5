@@ -1,0 +1,41 @@
+{
+  "plan": {
+    "sample_file": "C:\\Users\\Lenovo\\Desktop\\F5510\\M5\\official_results\\official_1001\\agent_v2_development\\run_20261205T124801Z\\05_Development_Sample_IDs.json",
+    "n": 100,
+    "duplicates": 0,
+    "missing": 0,
+    "by_dataset": {
+      "D1": 49,
+      "D2": 51
+    },
+    "composition": {
+      "D1|0": 38,
+      "D1|1": 11,
+      "D2|0": 38,
+      "D2|1": 13
+    },
+    "agents": [
+      "v2"
+    ],
+    "concurrency": 1,
+    "same_inputs": "V1 and V2 receive the identical score_context and transaction row",
+    "labels_in_input": false,
+    "dry_run": false
+  },
+  "stats": {
+    "done": 13,
+    "cached": 87,
+    "failed": 0,
+    "pending": 0
+  },
+  "budget": {
+    "calls": 4372,
+    "tokens": 22742094
+  },
+  "circuit_breaker": {
+    "open": false,
+    "consecutive_auth_failures": 0,
+    "threshold": 3,
+    "events": []
+  }
+}

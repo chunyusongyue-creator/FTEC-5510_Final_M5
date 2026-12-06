@@ -1,0 +1,16 @@
+{
+  "winner": "initial_context",
+  "criterion": "Validation final-nonPASS recall at pre-human +1pp research budget; AP then Brier tie-break",
+  "original_policy_status": "Evaluate explicitly; no M4 policy change authorized",
+  "agent": "disabled; all candidates return human; no LLM invoked",
+  "models": {
+    "controlled_base": "84a42e841fd1ac9f3b3578bc04d83d731e73424e43fbf162a958532fe30cf944",
+    "tuned_base": "3a1a960f0ec78728c7f74317a16e0448a85655c98aa1355a46fb29994f8287f0",
+    "engineered_only": "77a2af038150ed8de6e77723663f2bc67d917de37e19e280851e796d0e3e65fa",
+    "tuned_engineered": "4f522dcece877038928d78383c43ca2427e4539b61bd5ce6841fd24eabbde9c0",
+    "initial_context": "1f634dfd66f7aabf228b5d06ca1e90133f276b0f6c14686817fcef394c3dcf26"
+  },
+  "experiment_sha256": "6e6578b6224c0ad6665dee1325d8a13441e7b834ef43f9d83c2d0aee21ff0561",
+  "holdout_seed": 20261203,
+  "legacy_test_not_used": true
+}

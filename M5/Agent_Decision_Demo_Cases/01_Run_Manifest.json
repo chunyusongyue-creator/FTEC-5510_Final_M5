@@ -1,0 +1,68 @@
+{
+  "title": "Supplementary Demonstration Cases — Not Part of Official Evaluation",
+  "created_at": "2026-12-06T08:50:47+00:00",
+  "cases": [
+    {
+      "key": "A",
+      "tid": "v1p2-s20261212-e00071151",
+      "dataset": "D2",
+      "expected_historical": "FRAUD",
+      "rationale": "984,300 HKD, ML p=0.9297, score=100, S2/S8 risk, historical FRAUD; five tools recorded.",
+      "input_hash": "5b2762119675aa5c794f642eabdf8ef06170bbccfcd731c8c165653f13245d7a"
+    },
+    {
+      "key": "B",
+      "tid": "v1p2-s20261212-e00068021",
+      "dataset": "D2",
+      "expected_historical": "NORMAL",
+      "rationale": "High ML p=0.7297 and score=30 but historical NORMAL; rich normal-history tools; five tools recorded.",
+      "input_hash": "5b2762119675aa5c794f642eabdf8ef06170bbccfcd731c8c165653f13245d7a"
+    },
+    {
+      "key": "C",
+      "tid": "v1p2-s20261211-e00071940",
+      "dataset": "D1",
+      "expected_historical": "UNCERTAIN",
+      "rationale": "ML p=0.8309, score=30, historical UNCERTAIN with complete five-tool trace; not a technical failure.",
+      "input_hash": "058119626a50f1986f42b95978b09a2d052e20eacbe590a3185df23855224804"
+    }
+  ],
+  "agent_version": "v1",
+  "optimization_version": "opt2",
+  "v1_profile": "legacy",
+  "prompt_path": "M5\\grayzone_learning\\prompts\\v1_legacy_2026-12-05.txt",
+  "prompt_sha256": "b4cd7828e38ffd166204c0fb4484402e892f8b9f7c9b53c77eb20f13c79c81ed",
+  "model": "deepseek-flash",
+  "base_url": "https://api.deepseek.com",
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "max_tokens": 1600,
+  "config_hash": "9cda27d457fef7eb8b0a8f1bce52d685021c8c1b04b2ca6af7ea5e3f32eef93c",
+  "input_hash": "058119626a50f1986f42b95978b09a2d052e20eacbe590a3185df23855224804",
+  "tool_names": [
+    "recent_transactions",
+    "beneficiary_history",
+    "device_history",
+    "velocity",
+    "amount_deviation"
+  ],
+  "max_api_requests": 9,
+  "actual_api_requests": 6,
+  "total_input_tokens": 37867,
+  "total_output_tokens": 2660,
+  "total_tokens": 40527,
+  "before_hashes": {
+    "agent_1191": "ceaefb9c1edecd4c1c3b9f640d4fa6112f084d16dcd9d0af1b28c0e3c0eb0354",
+    "models_390": "9de35b80e5367439c5e8336fbe7ddb60a935c1f77e0058a993a5576d123780d3",
+    "formal_metrics": "7d700d3007c4f61ad3058cbed19565787498c80700f4ea8f01e964b8774dcf03"
+  },
+  "after_hashes": {
+    "agent_1191": "ceaefb9c1edecd4c1c3b9f640d4fa6112f084d16dcd9d0af1b28c0e3c0eb0354",
+    "models_390": "9de35b80e5367439c5e8336fbe7ddb60a935c1f77e0058a993a5576d123780d3",
+    "formal_metrics": "7d700d3007c4f61ad3058cbed19565787498c80700f4ea8f01e964b8774dcf03"
+  },
+  "formal_hashes_unchanged": true,
+  "api_key": "<redacted; not written>",
+  "system_prompt_turn1_sha256": "4ffe0427e8898e9b0cc33f427d3f1f206b1f1589b547a1e6616eb9c2b5424994",
+  "v1_prompt_sha256": "b4cd7828e38ffd166204c0fb4484402e892f8b9f7c9b53c77eb20f13c79c81ed"
+}

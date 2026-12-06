@@ -1,0 +1,25 @@
+{
+  "tasks_expected": 390,
+  "tasks_recomputed": 390,
+  "g1": 30,
+  "g2": 270,
+  "g3": 30,
+  "ablation": 60,
+  "d2_rows": 195,
+  "fixed_rows": 390,
+  "d2_fixed_rows": 195,
+  "old_budget_n": {
+    "min": 689,
+    "max": 715,
+    "n_not_715": 330,
+    "n": 390
+  },
+  "new_budget_n": {
+    "min": 715,
+    "max": 715,
+    "n_not_715": 0,
+    "n": 390
+  },
+  "independent_budget_checks": 390,
+  "issues": []
+}

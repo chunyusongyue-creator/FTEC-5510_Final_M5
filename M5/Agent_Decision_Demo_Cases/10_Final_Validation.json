@@ -1,0 +1,126 @@
+{
+  "status": "COMPLETE",
+  "passed": 15,
+  "failed": 0,
+  "not_run": 0,
+  "checks": [
+    {
+      "check": "exactly three cases",
+      "status": "PASS",
+      "detail": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "check": "frozen V1 Legacy Opt2 config",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "real LLM requests and responses recorded",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "actual five tools recorded",
+      "status": "PASS",
+      "detail": {
+        "A": 5,
+        "B": 5,
+        "C": 5
+      }
+    },
+    {
+      "check": "tool data appears in final LLM context",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "evidence references recorded",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "Python validation recorded",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "ground truth isolated",
+      "status": "PASS",
+      "detail": "scenario_truth/is_fraud_synthetic/fraud_mechanism removed from initial context; stored only in 13_offline_evaluation.json"
+    },
+    {
+      "check": "post-hoc explanation separated",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "1191 formal Agent records unchanged",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "390 formal models unchanged",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "formal metrics and FINAL_VALIDATION unchanged",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "API requests within 12",
+      "status": "PASS",
+      "detail": 6
+    },
+    {
+      "check": "Excel and presentation materials generated",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "no credentials in generated files",
+      "status": "PASS",
+      "detail": null
+    }
+  ],
+  "before_hashes": {
+    "agent_1191": "ceaefb9c1edecd4c1c3b9f640d4fa6112f084d16dcd9d0af1b28c0e3c0eb0354",
+    "models_390": "9de35b80e5367439c5e8336fbe7ddb60a935c1f77e0058a993a5576d123780d3",
+    "formal_metrics": "7d700d3007c4f61ad3058cbed19565787498c80700f4ea8f01e964b8774dcf03"
+  },
+  "after_hashes": {
+    "agent_1191": "ceaefb9c1edecd4c1c3b9f640d4fa6112f084d16dcd9d0af1b28c0e3c0eb0354",
+    "models_390": "9de35b80e5367439c5e8336fbe7ddb60a935c1f77e0058a993a5576d123780d3",
+    "formal_metrics": "7d700d3007c4f61ad3058cbed19565787498c80700f4ea8f01e964b8774dcf03"
+  },
+  "actual_api_requests": 6,
+  "total_tokens": 40527,
+  "cases": [
+    {
+      "key": "A",
+      "tid": "v1p2-s20261212-e00071151",
+      "dataset": "D2",
+      "expected_historical": "FRAUD"
+    },
+    {
+      "key": "B",
+      "tid": "v1p2-s20261212-e00068021",
+      "dataset": "D2",
+      "expected_historical": "NORMAL"
+    },
+    {
+      "key": "C",
+      "tid": "v1p2-s20261211-e00071940",
+      "dataset": "D1",
+      "expected_historical": "UNCERTAIN"
+    }
+  ],
+  "zip_test": null,
+  "zip_entries": 55,
+  "zip_integrity": "PASS"
+}

@@ -1,0 +1,42 @@
+{
+  "run_id": "d_final_1001",
+  "dataset": "dataset1",
+  "model": "D",
+  "t_low": 0.052322803335413934,
+  "t_high": 1.0,
+  "rule_threshold": 101,
+  "seed": 1001,
+  "ratios": [
+    0.3,
+    0.5,
+    0.7,
+    1.0
+  ],
+  "main_ratio": 0.7,
+  "human_cfg": {
+    "p_correct_fraud": 0.8,
+    "p_correct_normal": 0.8,
+    "p_accept_ai_when_human_wrong": 0.4,
+    "p_yield_when_human_right_ai_wrong": 0.3
+  },
+  "agents": [
+    "v0-score",
+    "v1-score"
+  ],
+  "budget": {
+    "tasks": 1194,
+    "agents": [
+      "v0-score",
+      "v1-score"
+    ],
+    "est_llm_calls": 3582,
+    "est_calls_note": "<=3 LLM turns per task (2 plan + 1 finalize)",
+    "est_input_tokens": 14328000,
+    "est_output_tokens": 835800,
+    "hard_budget_suggest": {
+      "max_api_calls": 3642,
+      "max_tokens": 15522000
+    }
+  },
+  "note": "Research only; M1/M2/M3/M4 unchanged; no LLM in this stage."
+}

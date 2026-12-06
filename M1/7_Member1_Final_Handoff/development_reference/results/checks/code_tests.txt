@@ -1,0 +1,42 @@
+test_bank_properties_are_consistent_across_payees (test_project.DataTests.test_bank_properties_are_consistent_across_payees) ... ok
+test_clean_non_payee_scenarios_do_not_force_first_payee (test_project.DataTests.test_clean_non_payee_scenarios_do_not_force_first_payee) ... ok
+test_delayed_context_and_tool_gate (test_project.DataTests.test_delayed_context_and_tool_gate) ... ok
+test_features_respect_projected_flow_identity (test_project.DataTests.test_features_respect_projected_flow_identity) ... ok
+test_future_event_cannot_change_earlier_features (test_project.DataTests.test_future_event_cannot_change_earlier_features) ... ok
+test_ground_truth_not_needed_for_features (test_project.DataTests.test_ground_truth_not_needed_for_features) ... ok
+test_liquidity_credits_do_not_create_instant_current_flow (test_project.DataTests.test_liquidity_credits_do_not_create_instant_current_flow) ... ok
+test_network_retries_keep_ordinary_amount_and_same_intent (test_project.DataTests.test_network_retries_keep_ordinary_amount_and_same_intent) ... ok
+test_policy_thresholds_do_not_assign_generator_truth (test_project.DataTests.test_policy_thresholds_do_not_assign_generator_truth) ... ok
+test_seed_reproducibility (test_project.DataTests.test_seed_reproducibility) ... ok
+test_split_entities_do_not_overlap (test_project.DataTests.test_split_entities_do_not_overlap) ... ok
+test_structuring_and_profile_exposure_mark_intrinsic_overlap (test_project.DataTests.test_structuring_and_profile_exposure_mark_intrinsic_overlap) ... ok
+test_support_payments_do_not_predate_payee_registration (test_project.DataTests.test_support_payments_do_not_predate_payee_registration) ... ok
+test_29_30_boundary (test_project.RuleTests.test_29_30_boundary) ... ok
+test_candidate_control_off_until_approved (test_project.RuleTests.test_candidate_control_off_until_approved) ... ok
+test_domestic_transaction_cannot_trigger_cross_border_rule (test_project.RuleTests.test_domestic_transaction_cannot_trigger_cross_border_rule) ... ok
+test_exact_action_boundary (test_project.RuleTests.test_exact_action_boundary) ... ok
+test_interaction_at_most_once_and_global_cap (test_project.RuleTests.test_interaction_at_most_once_and_global_cap) ... ok
+test_network_retry_does_not_trigger_repeat_rule (test_project.RuleTests.test_network_retry_does_not_trigger_repeat_rule) ... ok
+test_no_history_not_anomaly_score (test_project.RuleTests.test_no_history_not_anomaly_score) ... ok
+test_scene_dedup_and_high_score_no_decline (test_project.RuleTests.test_scene_dedup_and_high_score_no_decline) ... ok
+test_undefined_flow_is_not_zero_or_risk (test_project.RuleTests.test_undefined_flow_is_not_zero_or_risk) ... ok
+test_encoder_fits_only_training_medians_and_vocabulary (test_project.StatisticsTests.test_encoder_fits_only_training_medians_and_vocabulary) ... ok
+test_identical_paired_models_have_zero_difference_interval (test_project.StatisticsTests.test_identical_paired_models_have_zero_difference_interval) ... ok
+test_team_log_rejects_inconsistent_cohort (test_project.StatisticsTests.test_team_log_rejects_inconsistent_cohort) ... ok
+test_team_log_rejects_unknown_latency (test_project.StatisticsTests.test_team_log_rejects_unknown_latency) ... ok
+test_threshold_is_selected_from_validation (test_project.StatisticsTests.test_threshold_is_selected_from_validation) ... ok
+test_undefined_precision_is_not_fabricated (test_project.StatisticsTests.test_undefined_precision_is_not_fabricated) ... ok
+test_clean_scenes_use_existing_payees_and_no_injected_extras (test_review_regressions.ReviewRegressionTests.test_clean_scenes_use_existing_payees_and_no_injected_extras) ... ok
+test_s2_retry_and_batch_are_ordinary_but_structuring_reaches_r3 (test_review_regressions.ReviewRegressionTests.test_s2_retry_and_batch_are_ordinary_but_structuring_reaches_r3) ... ok
+test_s3_adjustment_changes_only_name_match_observations (test_review_regressions.ReviewRegressionTests.test_s3_adjustment_changes_only_name_match_observations) ... ok
+test_s3_name_match_separation_preserves_overlap (test_review_regressions.ReviewRegressionTests.test_s3_name_match_separation_preserves_overlap) ... ok
+test_s4_combined_anomalies_are_more_common_in_fraud_with_overlap (test_review_regressions.ReviewRegressionTests.test_s4_combined_anomalies_are_more_common_in_fraud_with_overlap) ... ok
+test_s5_observed_flow_distributions_and_rule_coverage (test_review_regressions.ReviewRegressionTests.test_s5_observed_flow_distributions_and_rule_coverage) ... ok
+test_s6_existing_corridors_allow_ratios_and_r2_coverage (test_review_regressions.ReviewRegressionTests.test_s6_existing_corridors_allow_ratios_and_r2_coverage) ... ok
+test_s7_evidence_time_boundaries_and_frozen_history (test_review_regressions.ReviewRegressionTests.test_s7_evidence_time_boundaries_and_frozen_history) ... ok
+test_s8_joint_shift_and_above_profile_r2_are_observable (test_review_regressions.ReviewRegressionTests.test_s8_joint_shift_and_above_profile_r2_are_observable) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 1.197s
+
+OK

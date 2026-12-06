@@ -1,0 +1,163 @@
+{
+  "dataset": "dataset2",
+  "verified_utc": "2026-12-04T15:16:23+00:00",
+  "passed": true,
+  "checks": [
+    {
+      "check": "m1_source_manifest_19_files",
+      "passed": true,
+      "detail": 19
+    },
+    {
+      "check": "seed_is_preregistered_20261204",
+      "passed": true,
+      "detail": 20261204
+    },
+    {
+      "check": "derived_hash:routes.csv",
+      "passed": true,
+      "detail": "90f83ccf7425"
+    },
+    {
+      "check": "derived_hash:gray.jsonl",
+      "passed": true,
+      "detail": "df325fbf7351"
+    },
+    {
+      "check": "derived_hash:agent.jsonl",
+      "passed": true,
+      "detail": "4239eba3a5d0"
+    },
+    {
+      "check": "derived_hash:rules.jsonl",
+      "passed": true,
+      "detail": "dd3059f103ff"
+    },
+    {
+      "check": "derived_hash:history.jsonl",
+      "passed": true,
+      "detail": "b65b7b00d0b8"
+    },
+    {
+      "check": "derived_hash:hist.manifest.json",
+      "passed": true,
+      "detail": "dc26db93c9b9"
+    },
+    {
+      "check": "input_hash_matches_agent_jsonl",
+      "passed": true,
+      "detail": "4239eba3a5d0"
+    },
+    {
+      "check": "db_hash_matches_hist_db",
+      "passed": true,
+      "detail": "3a6370f1ede2"
+    },
+    {
+      "check": "6000_transactions",
+      "passed": true,
+      "detail": 6000
+    },
+    {
+      "check": "route_counts_5292_658_50",
+      "passed": true,
+      "detail": {
+        "PASS": 5292,
+        "REVIEW_HUMAN": 658,
+        "REVIEW_AGENT": 50
+      }
+    },
+    {
+      "check": "all_ids_carry_seed_20261204",
+      "passed": true,
+      "detail": "prefix check"
+    },
+    {
+      "check": "50_gray_rows",
+      "passed": true,
+      "detail": 50
+    },
+    {
+      "check": "all_gray_rows_are_review_agent",
+      "passed": true,
+      "detail": "route field"
+    },
+    {
+      "check": "agent_input_whitelist_only",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "re_route_all_review_agent",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "mcp_calls_250",
+      "passed": true,
+      "detail": 250
+    },
+    {
+      "check": "sqlite_integrity_ok",
+      "passed": true,
+      "detail": "pragma"
+    },
+    {
+      "check": "mcp_identity_and_cutoff_all_match",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "history_is_e1_only",
+      "passed": true,
+      "detail": "no verified/E2 evidence"
+    },
+    {
+      "check": "dataset2_predictions_complete_for_frozen_versions",
+      "passed": true,
+      "detail": {
+        "batch": "deepseek_official_r2",
+        "versions": [
+          "v0",
+          "v1"
+        ]
+      }
+    },
+    {
+      "check": "labels_unsealed_only_with_provenance",
+      "passed": true,
+      "detail": "labels_provenance.json records the unseal gate"
+    },
+    {
+      "check": "unseal_provenance_matches_freeze",
+      "passed": true,
+      "detail": [
+        "v0",
+        "v1"
+      ]
+    },
+    {
+      "check": "frozen_thresholds_unchanged",
+      "passed": true,
+      "detail": {
+        "t_low": 0.1700167392413466,
+        "t_high": 1.0
+      }
+    },
+    {
+      "check": "router_rule_threshold_30",
+      "passed": true,
+      "detail": 30
+    },
+    {
+      "check": "config_matches_frozen_spec",
+      "passed": true,
+      "detail": "frozen batch deepseek_official_r2, model deepseek-flash"
+    },
+    {
+      "check": "freeze_exists_before_dataset2",
+      "passed": true,
+      "detail": "best=v0 aux=['v1']"
+    }
+  ]
+}

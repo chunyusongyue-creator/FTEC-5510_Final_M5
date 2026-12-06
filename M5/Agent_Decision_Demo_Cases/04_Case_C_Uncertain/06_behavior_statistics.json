@@ -1,0 +1,40 @@
+{
+  "status": "NOT_IN_ORIGINAL_CONTEXT",
+  "reason": "Legacy V1 Opt2 does not call v1_stats.summarize; behavior_stats is absent from the actual LLM state.",
+  "post_hoc_existing_code_result": {
+    "amount_vs_history": {
+      "n": 11,
+      "mean_ratio": 1.23,
+      "median_ratio": 1.09,
+      "percentile": 54.5,
+      "history_max": 546.86
+    },
+    "velocity": {
+      "count_1h": 1,
+      "count_24h": 3,
+      "sum_24h": 1281.15,
+      "sample_events": 11
+    },
+    "device": {
+      "on_file": true,
+      "first_seen_utc": "2026-01-18T02:33:00.000+00:00",
+      "prior_event_count": 10,
+      "used_by_other_payees": 5
+    },
+    "payee": {
+      "on_file": true,
+      "created_at_utc": "2025-11-12T00:00:00.000+00:00",
+      "prior_event_count": 1
+    },
+    "timing": {
+      "hour": 3,
+      "median_history_hour": 2,
+      "deviation_hours": 1
+    },
+    "combined": {
+      "independent_flags": [],
+      "count": 0
+    }
+  },
+  "post_hoc_label": "POST-HOC ONLY: not part of the original Agent prompt or decision."
+}

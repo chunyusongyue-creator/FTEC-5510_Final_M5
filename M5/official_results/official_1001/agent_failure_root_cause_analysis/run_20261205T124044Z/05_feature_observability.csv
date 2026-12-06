@@ -1,0 +1,8 @@
+feature,generator,ml_visible,agent_initial,agent_tool,actually_obtained,business_real
+收款方是否新/在档,S3 新收款方、beneficiary 创建时间,True,True,True,高（99%+）,True
+设备是否首次出现,S2 新设备,True,True,True,高,True
+短时高频/窗口金额,S1 速度、S4 金额异常,True,True,True,高,True
+历史基线与当前对照,账户开立基线 + 历史中位数,True,False,True,中（依赖样本量）,True
+正常交易的双向资金回流,S8 回流场景（需后续交易才有）,False,False,False,不可得（决策时点不存在）,True
+欺诈标签 is_fraud_synthetic,生成器内部标记,False,False,False,禁止使用,False
+欺诈场景 ID / 种子,内部状态,False,False,False,不可得,False

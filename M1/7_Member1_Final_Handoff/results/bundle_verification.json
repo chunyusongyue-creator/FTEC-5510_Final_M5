@@ -1,0 +1,12 @@
+{
+  "identical_result_files": [
+    "validation/A_v1.2_initial_rule_traces.jsonl",
+    "validation/A_v1.2_enriched_rule_traces.jsonl",
+    "validation/overall_results.csv",
+    "test/A_v1.2_initial_rule_traces.jsonl",
+    "test/A_v1.2_enriched_rule_traces.jsonl",
+    "test/overall_results.csv"
+  ],
+  "policy_unchanged_after_test": true,
+  "unit_tests_passed": 65
+}

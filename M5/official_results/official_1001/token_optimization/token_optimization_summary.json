@@ -1,0 +1,47 @@
+{
+  "baseline": {
+    "optimization_version": "opt0",
+    "run_id": "official_1001",
+    "successful_tasks": 10,
+    "api_calls": 35,
+    "total_tokens": 178155,
+    "provenance": "official_1001 real logs supplied by the operator; per-request usage fields not all present, missing ones are NA",
+    "usage_rows": 22,
+    "estimated_score_context_tokens": 158,
+    "warning": "Cumulative tokens include technical failures and retries; not a per-success mean."
+  },
+  "benchmark": {
+    "mode": "offline",
+    "transactions": [
+      "v1p2-s20261211-e00067283",
+      "v1p2-s20261211-e00067284",
+      "v1p2-s20261211-e00067323"
+    ],
+    "pairs": 12,
+    "baseline_avg_est": 3317.7,
+    "optimized_avg_est": 3233.0,
+    "reduction_ratio": 0.0255,
+    "method": "estimated",
+    "real_measurement": "PENDING operator benchmark --mode real"
+  },
+  "pricing": {
+    "status": "NA",
+    "note": "No verified provider price for this batch was available when the experiment ran. Monetary cost is therefore reported as NA; only token counts are authoritative. Fill in the verified values (and keep the old ones in history) before quoting any cost in the report.",
+    "entries": [],
+    "schema": [
+      "model_name",
+      "provider",
+      "input_cache_hit_per_mtok",
+      "input_cache_miss_per_mtok",
+      "output_per_mtok",
+      "currency",
+      "effective_date",
+      "source"
+    ]
+  },
+  "files": [
+    "Token_Optimization_Comparison.xlsx",
+    "token_usage_detail.csv",
+    "TOKEN_OPTIMIZATION_REPORT.md"
+  ]
+}

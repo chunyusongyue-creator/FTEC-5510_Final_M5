@@ -1,0 +1,34 @@
+{
+  "generator_version": "member1-v1.2",
+  "approval": "Third-round review confirms generator/config freeze",
+  "approval_date": "2026-11-07",
+  "approval_document_sha256": "1948f96d532ed52fd8161b577c55d033f1eee112bd3abe0b166834551e053461",
+  "development_seed": 5510,
+  "prior_experiment_seeds": [
+    5510,
+    5511,
+    5512
+  ],
+  "new_formal_seed": 20261107,
+  "allowed_config_changes": [
+    "seed"
+  ],
+  "rule_calibration_status": "not started; original policy preserved",
+  "sha256": {
+    "config/default.json": "114db344a7fb68871e44b90f2c5ca30b4d82ac848dec5eb30b8bb0d9aa17c131",
+    "requirements-lock.txt": "4fd0bfba28c12210de56cf294958e401e71718da6e8a0e22c5eb512e13413c8b",
+    "src/payment_risk/__init__.py": "3556179120c7803d4a3e3e2e1d7b1641c1f7622ce055f5de1a5b8082b88f2a35",
+    "src/payment_risk/documentation.py": "8a3126d6f621c9a082c8b0c3504070b06b3e50a0c0c8d8f2f13c1c72ba858a76",
+    "src/payment_risk/evaluation.py": "a96ebdd92db7609408c3e6a50c074a62ccc84bd3012fdafd89c0c1177c18cae8",
+    "src/payment_risk/features.py": "de407b00c7aeda553bcbaeaee0c2c84eb7bf66133957fc36e01af6f1cf1c79d3",
+    "src/payment_risk/generator.py": "4898460004fba8591b0cfb536aada43155179d3bb1c0ce2de0fa62bb1cc367ec",
+    "src/payment_risk/io.py": "a0372e81f000c62bd50157794f96a3f1686682e8fcebe62d140bcb0a5e0b0dee",
+    "src/payment_risk/models.py": "daf2a71ae04437df552309bbd4384c58f4601959648891d326a1d123bfd228d3",
+    "src/payment_risk/pipeline.py": "095db320ce8eb0ad5f307f05b16c31d3186f3372fbb5deba1a56592b728862c5",
+    "src/payment_risk/quality.py": "a23cdc12f02a91563d9ab8fb67be42a48da4dc890f84d6b6ac4351f1419c0731",
+    "src/payment_risk/reporting.py": "6adff1b19a51a1a536493cea57952106ba9fc2d5df5db8d6239421548ed0486a",
+    "src/payment_risk/rules.py": "1b95f583e13941db978d1a4db5ac7029215b5e23c86e80800ee0f194044de094",
+    "src/payment_risk/scenario_audit.py": "6c940a55df0930cdcc8ec3f3e065bcae0c8489f1cde202ff3e268414c7d86093",
+    "src/payment_risk/tools.py": "54ee5a333aa0e01764daa3fc31cd76fbfb6593a83683e93220b5cdb26dd495b4"
+  }
+}

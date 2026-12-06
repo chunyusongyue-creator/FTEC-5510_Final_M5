@@ -1,0 +1,14 @@
+{
+  "version": "M3-SCORE-V3-C",
+  "thresholds": {
+    "B": {
+      "t_low": 0.053365251366537005,
+      "t_high": 1.0
+    }
+  },
+  "experimental_router": {
+    "rule_threshold": 101,
+    "approved_controls": []
+  },
+  "validation_nonpass_budget": 715
+}

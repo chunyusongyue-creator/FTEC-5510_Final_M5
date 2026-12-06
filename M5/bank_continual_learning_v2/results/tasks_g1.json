@@ -1,0 +1,550 @@
+{
+  "mode": "g1-only",
+  "tasks": 30,
+  "trained": 0,
+  "reused": 30,
+  "log": [
+    {
+      "task": "g1-R1-H0.70-s1001",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R2-H0.70-s1001",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R1-H0.70-s1002",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R2-H0.70-s1002",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R1-H0.70-s1003",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R2-H0.70-s1003",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R1-H0.70-s1004",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R2-H0.70-s1004",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R1-H0.70-s1005",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R2-H0.70-s1005",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R1-H0.80-s1001",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R2-H0.80-s1001",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R1-H0.80-s1002",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R2-H0.80-s1002",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R1-H0.80-s1003",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R2-H0.80-s1003",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R1-H0.80-s1004",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R2-H0.80-s1004",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R1-H0.80-s1005",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R2-H0.80-s1005",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R1-H0.90-s1001",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R2-H0.90-s1001",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R1-H0.90-s1002",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R2-H0.90-s1002",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R1-H0.90-s1003",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R2-H0.90-s1003",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R1-H0.90-s1004",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R2-H0.90-s1004",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R1-H0.90-s1005",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R2-H0.90-s1005",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    }
+  ],
+  "specs": [
+    {
+      "cfg": {
+        "H": 0.7,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1001
+      },
+      "group": "g1",
+      "round": 1,
+      "ablation": null,
+      "task": "g1-R1-H0.70-s1001"
+    },
+    {
+      "cfg": {
+        "H": 0.7,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1001
+      },
+      "group": "g1",
+      "round": 2,
+      "ablation": null,
+      "task": "g1-R2-H0.70-s1001"
+    },
+    {
+      "cfg": {
+        "H": 0.7,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1002
+      },
+      "group": "g1",
+      "round": 1,
+      "ablation": null,
+      "task": "g1-R1-H0.70-s1002"
+    },
+    {
+      "cfg": {
+        "H": 0.7,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1002
+      },
+      "group": "g1",
+      "round": 2,
+      "ablation": null,
+      "task": "g1-R2-H0.70-s1002"
+    },
+    {
+      "cfg": {
+        "H": 0.7,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1003
+      },
+      "group": "g1",
+      "round": 1,
+      "ablation": null,
+      "task": "g1-R1-H0.70-s1003"
+    },
+    {
+      "cfg": {
+        "H": 0.7,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1003
+      },
+      "group": "g1",
+      "round": 2,
+      "ablation": null,
+      "task": "g1-R2-H0.70-s1003"
+    },
+    {
+      "cfg": {
+        "H": 0.7,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1004
+      },
+      "group": "g1",
+      "round": 1,
+      "ablation": null,
+      "task": "g1-R1-H0.70-s1004"
+    },
+    {
+      "cfg": {
+        "H": 0.7,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1004
+      },
+      "group": "g1",
+      "round": 2,
+      "ablation": null,
+      "task": "g1-R2-H0.70-s1004"
+    },
+    {
+      "cfg": {
+        "H": 0.7,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1005
+      },
+      "group": "g1",
+      "round": 1,
+      "ablation": null,
+      "task": "g1-R1-H0.70-s1005"
+    },
+    {
+      "cfg": {
+        "H": 0.7,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1005
+      },
+      "group": "g1",
+      "round": 2,
+      "ablation": null,
+      "task": "g1-R2-H0.70-s1005"
+    },
+    {
+      "cfg": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1001
+      },
+      "group": "g1",
+      "round": 1,
+      "ablation": null,
+      "task": "g1-R1-H0.80-s1001"
+    },
+    {
+      "cfg": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1001
+      },
+      "group": "g1",
+      "round": 2,
+      "ablation": null,
+      "task": "g1-R2-H0.80-s1001"
+    },
+    {
+      "cfg": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1002
+      },
+      "group": "g1",
+      "round": 1,
+      "ablation": null,
+      "task": "g1-R1-H0.80-s1002"
+    },
+    {
+      "cfg": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1002
+      },
+      "group": "g1",
+      "round": 2,
+      "ablation": null,
+      "task": "g1-R2-H0.80-s1002"
+    },
+    {
+      "cfg": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1003
+      },
+      "group": "g1",
+      "round": 1,
+      "ablation": null,
+      "task": "g1-R1-H0.80-s1003"
+    },
+    {
+      "cfg": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1003
+      },
+      "group": "g1",
+      "round": 2,
+      "ablation": null,
+      "task": "g1-R2-H0.80-s1003"
+    },
+    {
+      "cfg": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1004
+      },
+      "group": "g1",
+      "round": 1,
+      "ablation": null,
+      "task": "g1-R1-H0.80-s1004"
+    },
+    {
+      "cfg": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1004
+      },
+      "group": "g1",
+      "round": 2,
+      "ablation": null,
+      "task": "g1-R2-H0.80-s1004"
+    },
+    {
+      "cfg": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1005
+      },
+      "group": "g1",
+      "round": 1,
+      "ablation": null,
+      "task": "g1-R1-H0.80-s1005"
+    },
+    {
+      "cfg": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1005
+      },
+      "group": "g1",
+      "round": 2,
+      "ablation": null,
+      "task": "g1-R2-H0.80-s1005"
+    },
+    {
+      "cfg": {
+        "H": 0.9,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1001
+      },
+      "group": "g1",
+      "round": 1,
+      "ablation": null,
+      "task": "g1-R1-H0.90-s1001"
+    },
+    {
+      "cfg": {
+        "H": 0.9,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1001
+      },
+      "group": "g1",
+      "round": 2,
+      "ablation": null,
+      "task": "g1-R2-H0.90-s1001"
+    },
+    {
+      "cfg": {
+        "H": 0.9,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1002
+      },
+      "group": "g1",
+      "round": 1,
+      "ablation": null,
+      "task": "g1-R1-H0.90-s1002"
+    },
+    {
+      "cfg": {
+        "H": 0.9,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1002
+      },
+      "group": "g1",
+      "round": 2,
+      "ablation": null,
+      "task": "g1-R2-H0.90-s1002"
+    },
+    {
+      "cfg": {
+        "H": 0.9,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1003
+      },
+      "group": "g1",
+      "round": 1,
+      "ablation": null,
+      "task": "g1-R1-H0.90-s1003"
+    },
+    {
+      "cfg": {
+        "H": 0.9,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1003
+      },
+      "group": "g1",
+      "round": 2,
+      "ablation": null,
+      "task": "g1-R2-H0.90-s1003"
+    },
+    {
+      "cfg": {
+        "H": 0.9,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1004
+      },
+      "group": "g1",
+      "round": 1,
+      "ablation": null,
+      "task": "g1-R1-H0.90-s1004"
+    },
+    {
+      "cfg": {
+        "H": 0.9,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1004
+      },
+      "group": "g1",
+      "round": 2,
+      "ablation": null,
+      "task": "g1-R2-H0.90-s1004"
+    },
+    {
+      "cfg": {
+        "H": 0.9,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1005
+      },
+      "group": "g1",
+      "round": 1,
+      "ablation": null,
+      "task": "g1-R1-H0.90-s1005"
+    },
+    {
+      "cfg": {
+        "H": 0.9,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1005
+      },
+      "group": "g1",
+      "round": 2,
+      "ablation": null,
+      "task": "g1-R2-H0.90-s1005"
+    }
+  ]
+}

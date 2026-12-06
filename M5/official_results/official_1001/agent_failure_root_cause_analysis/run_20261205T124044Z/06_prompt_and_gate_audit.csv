@@ -1,0 +1,6 @@
+rule,file,lines,requirement,bias,cases
+decline 需正向证据，单项异常不足,M5/grayzone_learning/prompts/v1_legacy_2026-12-05.txt,37-43,FRAUD 需具体模式 + 排除良性解释,要求高于 NORMAL；NORMAL 只要求“可被既有模式解释”,FN 中 118 例均判 NORMAL
+pass 需既有模式解释且无维度极端,同名文件,41-43,NORMAL 允许仅“无极端”,未发现异常即倾向 NORMAL,FN 组 score<30 占多数
+inconclusive 仅当不可观测/冲突/历史过薄,同名文件,44-46,有历史即应给结论,压缩 UNCERTAIN，迫使二选一,欺诈 UNCERTAIN 52（17.9%），远低于 FN
+Python 证据门禁,M5/m5_agent.py,378-430,pass 需 strength>=2 且 exclusion ids；否则强制 inconclusive,只会把裁决降级为 UNCERTAIN，不会把 NORMAL 抬成 FRAUD,未观察到 FRAUD→NORMAL 转换
+reference() 降级,M5/grayzone_learning/runner.py,197-204,error/无引用证据→UNCERTAIN,仅降级，无升级,技术失败 60 例归 UNCERTAIN 之外单列

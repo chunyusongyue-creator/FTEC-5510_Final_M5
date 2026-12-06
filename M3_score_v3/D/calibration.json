@@ -1,0 +1,6 @@
+{
+  "kind": "platt_on_clipped_logit",
+  "clip": 1e-06,
+  "coef": 1.0466843042838714,
+  "intercept": 0.1922860763900992
+}

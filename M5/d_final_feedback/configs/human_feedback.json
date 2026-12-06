@@ -1,0 +1,8 @@
+{
+  "seed": 1001,
+  "p_correct_fraud": 0.7,
+  "p_correct_normal": 0.7,
+  "p_accept_ai_when_human_wrong": 0.7,
+  "p_yield_when_human_right_ai_wrong": 0.3,
+  "note": "Central human-feedback simulation parameters. Changing them changes only the offline simulation and the feedback tables; it never triggers new LLM investigations. Each configuration is written to its own output directory keyed by its hash."
+}

@@ -1,0 +1,13 @@
+{
+  "ground_truth": 1,
+  "scenario_truth": "S2",
+  "fraud_mechanism": "structuring_limit_avoidance",
+  "historical_verdict": "FRAUD",
+  "historical_raw_label": "FRAUD",
+  "historical_error": null,
+  "historical_tokens": 11244,
+  "historical_latency_ms": 6822.142,
+  "historical_config_hash": "9cda27d457fef7eb8b0a8f1bce52d685021c8c1b04b2ca6af7ea5e3f32eef93c",
+  "new_config_hash": "9cda27d457fef7eb8b0a8f1bce52d685021c8c1b04b2ca6af7ea5e3f32eef93c",
+  "config_hash_match": true
+}

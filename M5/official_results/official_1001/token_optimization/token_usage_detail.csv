@@ -1,0 +1,7 @@
+﻿component,tokens,method
+V0 system prompt,669,estimated
+V1 policy layer,983,estimated
+finalization prompt,102,estimated
+tool descriptions,258,estimated
+score_context (baseline),158,estimated
+score_context (optimized),116,estimated

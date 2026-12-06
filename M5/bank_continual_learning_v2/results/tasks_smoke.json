@@ -1,0 +1,118 @@
+{
+  "mode": "smoke",
+  "tasks": 6,
+  "trained": 4,
+  "reused": 2,
+  "log": [
+    {
+      "task": "g1-R1-H0.80-s1001",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g1-R2-H0.80-s1001",
+      "reused": true,
+      "source": "disk",
+      "ablation": null
+    },
+    {
+      "task": "g2-R1-H0.80-A0.70-B0.10-s1001",
+      "reused": false,
+      "source": "trained",
+      "ablation": null
+    },
+    {
+      "task": "g2-R2-H0.80-A0.70-B0.10-s1001",
+      "reused": false,
+      "source": "trained",
+      "ablation": null
+    },
+    {
+      "task": "g3-R1-H0.80-s1001",
+      "reused": false,
+      "source": "trained",
+      "ablation": null
+    },
+    {
+      "task": "g3-R2-H0.80-s1001",
+      "reused": false,
+      "source": "trained",
+      "ablation": null
+    }
+  ],
+  "specs": [
+    {
+      "cfg": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1001
+      },
+      "group": "g1",
+      "round": 1,
+      "ablation": null,
+      "task": "g1-R1-H0.80-s1001"
+    },
+    {
+      "cfg": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1001
+      },
+      "group": "g1",
+      "round": 2,
+      "ablation": null,
+      "task": "g1-R2-H0.80-s1001"
+    },
+    {
+      "cfg": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1001
+      },
+      "group": "g2",
+      "round": 1,
+      "ablation": null,
+      "task": "g2-R1-H0.80-A0.70-B0.10-s1001"
+    },
+    {
+      "cfg": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1001
+      },
+      "group": "g2",
+      "round": 2,
+      "ablation": null,
+      "task": "g2-R2-H0.80-A0.70-B0.10-s1001"
+    },
+    {
+      "cfg": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1001
+      },
+      "group": "g3",
+      "round": 1,
+      "ablation": null,
+      "task": "g3-R1-H0.80-s1001"
+    },
+    {
+      "cfg": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1001
+      },
+      "group": "g3",
+      "round": 2,
+      "ablation": null,
+      "task": "g3-R2-H0.80-s1001"
+    }
+  ]
+}

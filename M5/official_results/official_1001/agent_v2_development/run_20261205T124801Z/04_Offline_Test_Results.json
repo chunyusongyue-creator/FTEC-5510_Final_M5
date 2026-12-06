@@ -1,0 +1,61 @@
+{
+  "passed": 11,
+  "total": 11,
+  "checks": [
+    {
+      "check": "V0/old-V1/optimised-V1 prompts still loadable",
+      "pass_": true,
+      "evidence": "v1_legacy_2026-12-05.txt, v1.txt"
+    },
+    {
+      "check": "old V1 fingerprint unchanged",
+      "pass_": true,
+      "evidence": "9cda27d457fef7eb… (same formula; profile/prompt fields only for opt/v2)"
+    },
+    {
+      "check": "V2 has an independent fingerprint",
+      "pass_": true,
+      "evidence": "v2=2e1f1f4233faffa9…"
+    },
+    {
+      "check": "V2 cannot hit the old V1 cache",
+      "pass_": true,
+      "evidence": "config_hash includes v2 prompt sha; results in D<n>_v2_score_results"
+    },
+    {
+      "check": "V2 loads its own prompt",
+      "pass_": true,
+      "evidence": "runner.py: v2_prompt_path branch precedes the v1 layer"
+    },
+    {
+      "check": "structured output schema unchanged",
+      "pass_": true,
+      "evidence": "no new schema keys; audit fields stored beside the record"
+    },
+    {
+      "check": "audit flags never change the verdict",
+      "pass_": true,
+      "evidence": "audit computed after investigate(); rec only"
+    },
+    {
+      "check": "no labels / future fields in agent input",
+      "pass_": true,
+      "evidence": "ids only; score_context has no label keys"
+    },
+    {
+      "check": "100 development ids unique",
+      "pass_": true,
+      "evidence": "100 ids"
+    },
+    {
+      "check": "V1 and V2 share the same sample",
+      "pass_": true,
+      "evidence": "same id list drives both runs"
+    },
+    {
+      "check": "budget accumulation unchanged",
+      "pass_": true,
+      "evidence": "same Budget class; V2 counted globally"
+    }
+  ]
+}

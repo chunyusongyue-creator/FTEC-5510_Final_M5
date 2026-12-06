@@ -1,0 +1,42 @@
+{
+  "dataset_id": "dataset2",
+  "role": "independent_test",
+  "seed": 20261204,
+  "created_utc": "2026-12-04T13:09:15+00:00",
+  "source": "frozen M1 generator_snapshot (read-only) + frozen Rule Policy v1.2",
+  "generator_version": "member1-v1.2",
+  "policy_version": "teammate-v1.2-final",
+  "config_changes_from_frozen": [
+    "seed"
+  ],
+  "training_performed": false,
+  "m3_scoring_performed": false,
+  "evaluation_performed": false,
+  "split_counts": {
+    "train": 18000,
+    "validation": 6000,
+    "test": 6000
+  },
+  "labels_location": "data/<split>/labels.csv (evaluation-only)",
+  "files": {
+    "config_used.json": "a57b3e52984207756093ae8262c0454be90ec905a6180b92f0ba96549e9717ac",
+    "data/test/base_features.csv": "c21e5d91268d5c48b20f61b1078b28229d48531eb2e575e886c3b1922dbb6dd4",
+    "data/test/context_features.csv": "e31eefd0ab027b140f0644d7a217c6f33a85264724bc92cf4044317cac017fb5",
+    "data/test/labels.csv": "233bbcb4ca6ac050211594bfc5dae693fae5607fc2916bbb83e5dad6ee7e434e",
+    "data/train/base_features.csv": "a8d4cb8c7a59534afedef3191d556edec7ae6d79e684269efe4c11ce31510790",
+    "data/train/context_features.csv": "54577d693f1385a58cbbbe08039dcaebd4f8ff6e1f726ab7cc872368c832fc7e",
+    "data/train/labels.csv": "19200c7153a231e5d8c7eab343957cda35fe03fb279538dff09f741eb5ce5864",
+    "data/validation/base_features.csv": "45290559cd47469e1d70e211e7e1d409044ee9e63186f1fccd5f0dc7d1dd50ad",
+    "data/validation/context_features.csv": "64557d37c7c6007f01fa9979ff45565297678d0cc60b7e16ac6e0cf8f9c68665",
+    "data/validation/labels.csv": "aa99b2d030ce31ddb48594b2e5cf34c87f61d50324f410f3add64b8ba69b109c",
+    "decision_config_used.json": "f92fcd0c2223c146da64d8a58d24ec3eef466d743346a101d258958e17652b74",
+    "history/accounts.csv": "59b13671d8ce70f28115913bce9e627329ecd900520e39bab455900087fa3498",
+    "history/beneficiaries.csv": "456ca6a70ff3ff292520213b0fa76c3b3908bf8a9d49580a8735ccf517acf7d4",
+    "history/devices.csv": "6bc1fecbb5c468ae6b1942436f77ad9a53fb215fb07992e40d0c3bdd146ae22e",
+    "history/feature_provenance.csv": "c87f071fe1718d218376da06aee40491eb898175a1aebebbcc1ac6c111d5f571",
+    "history/raw_events.csv": "5a256623a9c910a4b1b43d29505d1c60e248e5bc5e039fd11230448f0bb0536a",
+    "results/test/A_v1.2_initial_decisions.csv": "bdd399aa7f85b9fcca8f4d2d0d4b5a4c31c7232ba3e2844fe61d8c74c3faa968",
+    "results/train/A_v1.2_initial_decisions.csv": "40aba3ce770e7a2e8883adb6aa0a35c06ce5157c4567868788ece5acf6d0059f",
+    "results/validation/A_v1.2_initial_decisions.csv": "696c4bc65407059164267a48e82ee8d6ec9b5ade4a574c6d8db53ab87fac7cf2"
+  }
+}

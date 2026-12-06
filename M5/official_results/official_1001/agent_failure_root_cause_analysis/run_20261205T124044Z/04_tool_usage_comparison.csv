@@ -1,0 +1,6 @@
+tool,role,fraud_FN_n,fraud_FN_call_rate,fraud_FN_mean_tools,fraud_TP_n,fraud_TP_call_rate,fraud_TP_mean_tools,fraud_UNC_n,fraud_UNC_call_rate,fraud_UNC_mean_tools,normal_TN_n,normal_TN_call_rate,normal_TN_mean_tools,normal_FP_n,normal_FP_call_rate,normal_FP_mean_tools
+recent_transactions,同账户近期事件序列（含 auth_failure、金额、币种、收款方）,118,1.0,5.0,100,1.0,5.0,52,1.0,5.0,548,1.0,5.0,136,1.0,5.0
+beneficiary_history,收款方是否在档、创建时间、历史付款次数,118,1.0,5.0,100,1.0,5.0,52,1.0,5.0,548,1.0,5.0,136,1.0,5.0
+device_history,设备是否在档、首次出现时间、历史使用事件,118,1.0,5.0,100,1.0,5.0,52,1.0,5.0,548,1.0,5.0,136,1.0,5.0
+velocity,1h/24h 笔数与金额汇总,118,1.0,5.0,100,1.0,5.0,52,1.0,5.0,548,1.0,5.0,136,1.0,5.0
+amount_deviation,当前金额 vs 账户开立基线/历史中位数,118,1.0,5.0,100,1.0,5.0,52,1.0,5.0,548,1.0,5.0,136,1.0,5.0

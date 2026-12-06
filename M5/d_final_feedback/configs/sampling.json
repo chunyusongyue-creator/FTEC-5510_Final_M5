@@ -1,0 +1,28 @@
+{
+  "strategy": "outcome_stratified",
+  "version": "os2",
+  "seed": 1001,
+  "ratios": {
+    "0.7": 411
+  },
+  "cells": [
+    "NORMAL-A",
+    "NORMAL-B",
+    "NORMAL-C",
+    "NORMAL-D",
+    "FRAUD-A",
+    "FRAUD-B",
+    "FRAUD-C",
+    "FRAUD-D"
+  ],
+  "note": "Main experiment keeps only the 70% ratio (411 transactions). Stratification uses ground-truth-derived outcome cells: this is an offline controlled experiment and does NOT represent a production ability to know in advance whether the AI was right. The legacy 30/50/70/100 results under human_59c2b017ad are preserved unchanged.",
+  "active_ratios": [
+    "0.7"
+  ],
+  "legacy_ratios": {
+    "0.3": 176,
+    "0.5": 294,
+    "0.7": 411,
+    "1.0": 588
+  }
+}

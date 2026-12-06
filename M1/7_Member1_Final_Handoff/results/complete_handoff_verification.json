@@ -1,0 +1,28 @@
+{
+  "regenerated_identical_formal_csv_files": [
+    "history/accounts.csv",
+    "history/beneficiaries.csv",
+    "history/devices.csv",
+    "history/feature_provenance.csv",
+    "history/raw_events.csv",
+    "test/base_features.csv",
+    "test/context_features.csv",
+    "test/labels.csv",
+    "train/base_features.csv",
+    "train/context_features.csv",
+    "train/labels.csv",
+    "validation/base_features.csv",
+    "validation/context_features.csv",
+    "validation/labels.csv"
+  ],
+  "reproduced_identical_final_result_files": [
+    "validation/A_v1.2_initial_rule_traces.jsonl",
+    "validation/A_v1.2_enriched_rule_traces.jsonl",
+    "validation/overall_results.csv",
+    "test/A_v1.2_initial_rule_traces.jsonl",
+    "test/A_v1.2_enriched_rule_traces.jsonl",
+    "test/overall_results.csv"
+  ],
+  "final_policy_unchanged": true,
+  "workspace_tests_passed": 65
+}

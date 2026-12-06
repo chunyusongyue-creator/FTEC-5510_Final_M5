@@ -1,0 +1,7 @@
+{
+  "kind": "platt_on_clipped_logit",
+  "clip": 1e-06,
+  "coef": 1.0965775616623956,
+  "intercept": 0.38410908072921596,
+  "source": "held-out Train accounts; never Validation or Holdout"
+}

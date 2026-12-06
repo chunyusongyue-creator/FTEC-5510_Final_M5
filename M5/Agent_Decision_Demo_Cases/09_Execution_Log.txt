@@ -1,0 +1,5 @@
+START 2026-12-06T08:50:21+00:00
+CASE A v1p2-s20261212-e00071151 calls=2 tokens=13025 model=supports_decline final=supports_decline ref=FRAUD
+CASE B v1p2-s20261212-e00068021 calls=2 tokens=13925 model=supports_pass final=inconclusive ref=NORMAL
+CASE C v1p2-s20261211-e00071940 calls=2 tokens=13577 model=supports_pass final=inconclusive ref=NORMAL
+END 2026-12-06T08:50:47+00:00

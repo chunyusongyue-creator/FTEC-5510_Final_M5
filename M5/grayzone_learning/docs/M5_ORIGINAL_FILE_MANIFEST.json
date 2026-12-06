@@ -1,0 +1,100 @@
+{
+  "created_utc": "2026-12-04T00:40:12+00:00",
+  "m5_root": "/mnt/data/FTEC5510_Integrated/M5",
+  "note": "Original M5 sources must remain byte-identical; new work lives in M5/grayzone_learning.",
+  "file_count": 23,
+  "files": {
+    ".env.example": {
+      "sha256": "71d224208bc0241cadfcafa69938ec54551e237d6275d106499a27c9b5fa1de1",
+      "size": 71
+    },
+    "CONTINUE_PHASE1_3.md": {
+      "sha256": "63cf6df91ecc3ab7959f2e82f9ea97456e8ad24a70046946a6f6bde8821e21ca",
+      "size": 6612
+    },
+    "M5_README_使用与验收.md": {
+      "sha256": "cef7014ff44110cb951f31ed83e5eb3699f035a16474498eed24f5396b2e6cd3",
+      "size": 15136
+    },
+    "M5_TEST_REPORT.md": {
+      "sha256": "1fde01d2740835a1e9e5c6cbc0fc347c4042f290796f246d126208cdfe4cc6d1",
+      "size": 2281
+    },
+    "M5_VERIFY.ps1": {
+      "sha256": "9ef9604d80619b1ec4a15eca349af3030f99d6ac5452b5e4003e1fa8a4b23437",
+      "size": 648
+    },
+    "agent_quality.py": {
+      "sha256": "1ef918ba165f75991dc9922080725d70071797edb0619b8b6c741625251bc508",
+      "size": 15968
+    },
+    "m5_adapters.py": {
+      "sha256": "8e7fa5c2678f7f8aca8edd73eca1fa16c21e91e5c8ad19f58bb91a61872ca96c",
+      "size": 8603
+    },
+    "m5_agent.py": {
+      "sha256": "7b0bcb5d30af65837836d443e1f546cc13f053471b6c8dce758718a61db89b07",
+      "size": 23797
+    },
+    "m5_demo.py": {
+      "sha256": "fc4656f323e3b7cf3de7b67ae1f68dea06e54941490bbfe70a76ecba22a1d373",
+      "size": 3888
+    },
+    "m5_experiments.py": {
+      "sha256": "e19391de3dee9dc82f23d7d52e4f7cce010dd773fc718b2dfd1616b8ded1fd5d",
+      "size": 13415
+    },
+    "m5_integration.py": {
+      "sha256": "c0256a0d8e20a7ab912cd1b2f3467f73c67f4f5e5aab74d5d2b7fe22fc3c40bd",
+      "size": 1546
+    },
+    "m5_llm.py": {
+      "sha256": "079a2f79c3cd369f28e753582a5844203c711cb3a17adcca466c0ce16f8cf40e",
+      "size": 9291
+    },
+    "m5_mcp_client.py": {
+      "sha256": "5cb693b1888af50e90d4ccd16d0bb7fd937447a28e2111e53b5d8827dc4629bf",
+      "size": 11820
+    },
+    "m5_pipeline.py": {
+      "sha256": "a35453bc20bfc8c2d13c3c0c85f8b6d82a1cd7b52cd9b3475abdbee0ce7aeaad",
+      "size": 11888
+    },
+    "m5_run.py": {
+      "sha256": "6bc432f82fd333fd2a2e595bed0f5241c067d4fe863e06c41d08edfac3972bc0",
+      "size": 15810
+    },
+    "m5_tools.py": {
+      "sha256": "82ef92911627195b0ca0d111b4dd71d7d6830289abfd14a62b5bd0611ea5034e",
+      "size": 11017
+    },
+    "models.py": {
+      "sha256": "2bdd9265048eada7b2f3b26392245fc7b4e571e32ce016e8f7e219a8450b6ec7",
+      "size": 1968
+    },
+    "router.py": {
+      "sha256": "8d436f77bb3249901f0eac0b68cb04dcf34934719b03b9b4f3fa80947114deaa",
+      "size": 8574
+    },
+    "test_agent_conclusion.py": {
+      "sha256": "bd82e3b50395e1cbb1b2bab62091097c6d96d1314df04103fd492943904b66cf",
+      "size": 17741
+    },
+    "test_decline_gate.py": {
+      "sha256": "70515c8e969b742022ad75dd24deef64d2c368e1aca2ee000a4fabe8cbddd271",
+      "size": 1709
+    },
+    "test_m5.py": {
+      "sha256": "4fdcbcd543d1346ce04195695241ad0bf5ab75419d5d49963a5852f4a6e72360",
+      "size": 13584
+    },
+    "test_sqlite_mcp.py": {
+      "sha256": "d3e17761111ade4d6165daf7d1c5156b286ff9a13bfac65eba10bdb0644067a6",
+      "size": 6370
+    },
+    "test_verification_evidence.py": {
+      "sha256": "d417983db5221c32f15ac4fba2a2b87f0b0d2f96d1adefa1d2619f205b3b2d7a",
+      "size": 22430
+    }
+  }
+}

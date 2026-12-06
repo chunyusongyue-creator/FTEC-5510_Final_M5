@@ -1,0 +1,320 @@
+{
+  "checks": [
+    {
+      "name": "train_base=14400",
+      "ok": true,
+      "detail": 14400
+    },
+    {
+      "name": "calibration=3600",
+      "ok": true,
+      "detail": 3600
+    },
+    {
+      "name": "validation=6000",
+      "ok": true,
+      "detail": 6000
+    },
+    {
+      "name": "D3=6000",
+      "ok": true,
+      "detail": 6000
+    },
+    {
+      "name": "D3 fraud count",
+      "ok": true,
+      "detail": 197
+    },
+    {
+      "name": "no D3 id in feedback",
+      "ok": true,
+      "detail": 0
+    },
+    {
+      "name": "G1/G2 share human labels",
+      "ok": true,
+      "detail": "same `human` column reused"
+    },
+    {
+      "name": "PASS/HUMAN shared across groups",
+      "ok": true,
+      "detail": "same rows reused for g1/g2/g3"
+    },
+    {
+      "name": "round2 keeps round1 rows",
+      "ok": true,
+      "detail": "prev concatenated in build_round"
+    },
+    {
+      "name": "labels binary",
+      "ok": true,
+      "detail": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "agent api calls in v2",
+      "ok": false,
+      "detail": "none: static replay only"
+    }
+  ],
+  "passed": 10,
+  "total": 11,
+  "main_config": {
+    "H": 0.8,
+    "A": 0.7,
+    "B": 0.1,
+    "seed": 1001
+  },
+  "feedback_stats": [
+    {
+      "round": 1,
+      "group": "G1",
+      "n": 8329,
+      "correct": 8298,
+      "wrong": 31,
+      "acc": 0.9963
+    },
+    {
+      "round": 1,
+      "group": "G2",
+      "n": 8375,
+      "correct": 8351,
+      "wrong": 24,
+      "acc": 0.9971
+    },
+    {
+      "round": 1,
+      "group": "G3",
+      "n": 8468,
+      "correct": 8468,
+      "wrong": 0,
+      "acc": 1.0
+    },
+    {
+      "round": 2,
+      "group": "G1",
+      "n": 8329,
+      "correct": 8298,
+      "wrong": 31,
+      "acc": 0.9963
+    },
+    {
+      "round": 2,
+      "group": "G2",
+      "n": 8375,
+      "correct": 8351,
+      "wrong": 24,
+      "acc": 0.9971
+    },
+    {
+      "round": 2,
+      "group": "G3",
+      "n": 8468,
+      "correct": 8468,
+      "wrong": 0,
+      "acc": 1.0
+    }
+  ],
+  "classwise": {
+    "0": {
+      "total": 11996,
+      "correct": 11980,
+      "wrong": 16,
+      "acc": 0.9987
+    },
+    "1": {
+      "total": 330,
+      "correct": 320,
+      "wrong": 10,
+      "acc": 0.9697
+    }
+  },
+  "task_counts": {
+    "configs_total": 1080,
+    "g2_models": 270,
+    "g1_models": 30,
+    "g3_models": 30,
+    "core_training": 330,
+    "ablation_max": 60,
+    "total_max": 390,
+    "note": "G1/G3 are independent of A and B, so 3x5x2 rounds each"
+  },
+  "smoke_metrics": [
+    {
+      "config": "0.80/0.70/0.10",
+      "seed": 1001,
+      "group": "G1",
+      "round": 1,
+      "n_train": 18479,
+      "t_low": 0.0559016865724991,
+      "auc": 0.9554851289067182,
+      "ap": 0.6517174699200953,
+      "brier": 0.0180515875954817,
+      "accuracy": 0.9225,
+      "recall": 0.8121827411167513,
+      "precision": 0.272108843537415,
+      "f1": 0.4076433121019108,
+      "fpr": 0.0737549543339651,
+      "tp": 160,
+      "tn": 5375,
+      "fp": 428,
+      "fn": 37,
+      "review_rate": 0.1091666666666666,
+      "fraud_coverage": 0.8121827411167513,
+      "normal_review": 0.0853007065311046,
+      "review_n": 655,
+      "budget_n": 698,
+      "budget_fraud": 165,
+      "budget_coverage": 0.8375634517766497,
+      "budget_precision": 0.2363896848137535,
+      "budget_fraud_pass": 32
+    },
+    {
+      "config": "0.80/0.70/0.10",
+      "seed": 1001,
+      "group": "G1",
+      "round": 2,
+      "n_train": 22729,
+      "t_low": 0.0539041180426153,
+      "auc": 0.9568514797614748,
+      "ap": 0.6544008944174874,
+      "brier": 0.0178219943207077,
+      "accuracy": 0.9215,
+      "recall": 0.817258883248731,
+      "precision": 0.2701342281879195,
+      "f1": 0.4060529634300126,
+      "fpr": 0.0749612269515767,
+      "tp": 161,
+      "tn": 5368,
+      "fp": 435,
+      "fn": 36,
+      "review_rate": 0.1106666666666666,
+      "fraud_coverage": 0.817258883248731,
+      "normal_review": 0.0866793038083749,
+      "review_n": 664,
+      "budget_n": 698,
+      "budget_fraud": 164,
+      "budget_coverage": 0.8324873096446701,
+      "budget_precision": 0.2349570200573066,
+      "budget_fraud_pass": 33
+    },
+    {
+      "config": "0.80/0.70/0.10",
+      "seed": 1001,
+      "group": "G2",
+      "round": 1,
+      "n_train": 18500,
+      "t_low": 0.0544392207417614,
+      "auc": 0.9549375388714572,
+      "ap": 0.6444955595644754,
+      "brier": 0.0181652366827831,
+      "accuracy": 0.9231666666666668,
+      "recall": 0.7969543147208121,
+      "precision": 0.2716262975778546,
+      "f1": 0.4051612903225806,
+      "fpr": 0.0725486817163536,
+      "tp": 157,
+      "tn": 5382,
+      "fp": 421,
+      "fn": 40,
+      "review_rate": 0.1078333333333333,
+      "fraud_coverage": 0.7969543147208121,
+      "normal_review": 0.0844390832328106,
+      "review_n": 647,
+      "budget_n": 696,
+      "budget_fraud": 161,
+      "budget_coverage": 0.817258883248731,
+      "budget_precision": 0.2313218390804597,
+      "budget_fraud_pass": 36
+    },
+    {
+      "config": "0.80/0.70/0.10",
+      "seed": 1001,
+      "group": "G2",
+      "round": 2,
+      "n_train": 22775,
+      "t_low": 0.0526794495259693,
+      "auc": 0.956413232784373,
+      "ap": 0.6475575911516387,
+      "brier": 0.0180190909519681,
+      "accuracy": 0.9213333333333332,
+      "recall": 0.817258883248731,
+      "precision": 0.2696817420435511,
+      "f1": 0.4055415617128463,
+      "fpr": 0.0751335516112355,
+      "tp": 161,
+      "tn": 5367,
+      "fp": 436,
+      "fn": 36,
+      "review_rate": 0.1105,
+      "fraud_coverage": 0.817258883248731,
+      "normal_review": 0.0865069791487161,
+      "review_n": 663,
+      "budget_n": 696,
+      "budget_fraud": 162,
+      "budget_coverage": 0.8223350253807107,
+      "budget_precision": 0.2327586206896551,
+      "budget_fraud_pass": 35
+    },
+    {
+      "config": "0.80/0.70/0.10",
+      "seed": 1001,
+      "group": "G3",
+      "round": 1,
+      "n_train": 18547,
+      "t_low": 0.0520491193841642,
+      "auc": 0.954930540915735,
+      "ap": 0.6483742358978588,
+      "brier": 0.0180871204418812,
+      "accuracy": 0.9208333333333332,
+      "recall": 0.7969543147208121,
+      "precision": 0.2652027027027027,
+      "f1": 0.3979721166032953,
+      "fpr": 0.0749612269515767,
+      "tp": 157,
+      "tn": 5368,
+      "fp": 435,
+      "fn": 40,
+      "review_rate": 0.111,
+      "fraud_coverage": 0.8020304568527918,
+      "normal_review": 0.0875409271066689,
+      "review_n": 666,
+      "budget_n": 703,
+      "budget_fraud": 162,
+      "budget_coverage": 0.8223350253807107,
+      "budget_precision": 0.2304409672830725,
+      "budget_fraud_pass": 35
+    },
+    {
+      "config": "0.80/0.70/0.10",
+      "seed": 1001,
+      "group": "G3",
+      "round": 2,
+      "n_train": 22868,
+      "t_low": 0.0511647082816485,
+      "auc": 0.9570290528879252,
+      "ap": 0.6498999478008289,
+      "brier": 0.0179054971317452,
+      "accuracy": 0.9198333333333332,
+      "recall": 0.8274111675126904,
+      "precision": 0.2672131147540983,
+      "f1": 0.4039653035935563,
+      "fpr": 0.0770291228674823,
+      "tp": 163,
+      "tn": 5356,
+      "fp": 447,
+      "fn": 34,
+      "review_rate": 0.1133333333333333,
+      "fraud_coverage": 0.8274111675126904,
+      "normal_review": 0.0890918490435981,
+      "review_n": 680,
+      "budget_n": 701,
+      "budget_fraud": 163,
+      "budget_coverage": 0.8274111675126904,
+      "budget_precision": 0.2325249643366619,
+      "budget_fraud_pass": 34
+    }
+  ]
+}

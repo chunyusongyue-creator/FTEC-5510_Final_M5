@@ -1,0 +1,30 @@
+{
+  "split": "validation",
+  "seed": 20261107,
+  "policy_version": "teammate-v1.2-final",
+  "validation_matches_sensitivity": true,
+  "rule_and_config_sha256": {
+    "rules.py": "265e686a91c02fab6eb2c6d48955e4487c24c8beb2fb8d845deda03be5d2d27b",
+    "config.json": "c2bff91113f251332393c03e0195b3c28dfa2517c81e95073f0628c368e53567"
+  },
+  "data_input_sha256": {
+    "base_features.csv": "b431781f3577b3f12364bab08c7773f154cee10849763ae48b3c28893609b3e7",
+    "context_features.csv": "e1dc59f9ce44890c7b402eee73954ecf0189a5bdbb41c70ef70a32035f9f542e",
+    "labels.csv": "b9b64317c2785bddd468b34b81e467420ab838a75ce49d801bcb565d68230ee7"
+  },
+  "freeze_verified_before_test": false,
+  "parameter_changes_after_test": false,
+  "sha256": {
+    "A_v1.2_enriched_decisions.csv": "fcd45ed5cada37dbbfd1d3ed35346bb127ed6ffea5bb0e3f519d2d6fa4e69511",
+    "A_v1.2_enriched_rule_traces.jsonl": "3fba4b5862005b2dbf57c77dcc969c0dff6bd3f25f5e2ce4557125cbc2376d12",
+    "A_v1.2_initial_decisions.csv": "adeac3326d33dba99817f2e41313061a9f62a618bb364a9a7d195207e7791c81",
+    "A_v1.2_initial_rule_traces.jsonl": "c70e5aec2ddb722d8b4f6e8f1e27fdbb90471764feafe5f6fd190f3c24f31cd5",
+    "data_base_features.csv": "b431781f3577b3f12364bab08c7773f154cee10849763ae48b3c28893609b3e7",
+    "data_context_features.csv": "e1dc59f9ce44890c7b402eee73954ecf0189a5bdbb41c70ef70a32035f9f542e",
+    "data_labels.csv": "b9b64317c2785bddd468b34b81e467420ab838a75ce49d801bcb565d68230ee7",
+    "error_cases.csv": "11949d9c99243a3b186a373b99f47036b9072bbc2085415c9d5978aff436643f",
+    "overall_results.csv": "48798ef77826bd9389fedf8b1aa1983083c760e9c733c1e58abe4b58310758d7",
+    "scenario_audit.csv": "2c7cd4fa04cb31de0407b47b604760f2f081bb3ef52a44cac1aa1b983c260e99",
+    "scenario_results.csv": "2266fca4669bd8ed66000c878f65409da5ce02f6548bcd6b5458ae65ccd0579d"
+  }
+}

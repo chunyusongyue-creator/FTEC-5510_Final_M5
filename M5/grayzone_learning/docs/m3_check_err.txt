@@ -1,0 +1,6 @@
+/mnt/data/work/F5510/M3_v2_DELIVERY/delivery.py:35: FutureWarning: Downcasting behavior in `replace` is deprecated and will be removed in a future version. To retain the old behavior, explicitly call `result.infer_objects(copy=False)`. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  d[c]=d[c].replace({'True':1.,'False':0.,'true':1.,'false':0.})
+/mnt/data/work/F5510/M3_v2_DELIVERY/delivery.py:35: FutureWarning: Downcasting behavior in `replace` is deprecated and will be removed in a future version. To retain the old behavior, explicitly call `result.infer_objects(copy=False)`. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  d[c]=d[c].replace({'True':1.,'False':0.,'true':1.,'false':0.})
+/mnt/data/work/F5510/M3_v2_DELIVERY/delivery.py:35: FutureWarning: Downcasting behavior in `replace` is deprecated and will be removed in a future version. To retain the old behavior, explicitly call `result.infer_objects(copy=False)`. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  d[c]=d[c].replace({'True':1.,'False':0.,'true':1.,'false':0.})

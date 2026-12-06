@@ -1,0 +1,16 @@
+{
+  "version": "M3-V2-INITIAL-1",
+  "selected_variant": "initial_context",
+  "thresholds": {
+    "B": {
+      "t_low": 0.1700167392413466,
+      "t_high": 1.0
+    }
+  },
+  "p_b_semantics": "v2 selected INITIAL-context-enhanced model, not the v1 Base model",
+  "p_bplus": "not supplied; do not run B+",
+  "derived_from": "original Validation, locked before new-seed holdout",
+  "threshold_objective": "pre-human +1 percentage point additional candidates, experimental setting",
+  "original_budget_compliance": false,
+  "approved_controls": []
+}

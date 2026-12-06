@@ -1,0 +1,876 @@
+[
+  {
+    "tool": "recent_transactions",
+    "data": {
+      "as_of_utc": "2026-06-20T04:20:42.000+00:00",
+      "history_scope": "same_account_same_split",
+      "recent_count_returned": 6,
+      "recent_events": [
+        {
+          "transaction_id": "v1p2-s20261212-e00068022",
+          "event_time_utc": "2026-06-20T02:31:01.000+00:00",
+          "event_kind": "payment",
+          "amount": 1914.06,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-0",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        },
+        {
+          "transaction_id": "v1p2-s20261212-e00068020",
+          "event_time_utc": "2026-06-19T03:27:19.000+00:00",
+          "event_kind": "payment",
+          "amount": 1716.88,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-new-10",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        },
+        {
+          "transaction_id": "v1p2-s20261212-e00068019",
+          "event_time_utc": "2026-06-19T02:27:12.000+00:00",
+          "event_kind": "payment",
+          "amount": 3211.68,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        },
+        {
+          "transaction_id": "v1p2-s20261212-e00068018",
+          "event_time_utc": "2026-06-19T02:26:50.000+00:00",
+          "event_kind": "payment",
+          "amount": 3211.68,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        },
+        {
+          "transaction_id": "v1p2-s20261212-e00068017",
+          "event_time_utc": "2026-06-19T02:26:28.000+00:00",
+          "event_kind": "payment",
+          "amount": 3211.68,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        },
+        {
+          "transaction_id": "v1p2-s20261212-e00068016",
+          "event_time_utc": "2026-06-19T02:26:06.000+00:00",
+          "event_kind": "payment",
+          "amount": 3211.68,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "id": "recent_transactions.as_of_utc",
+        "family": "recent_transactions",
+        "field": "as_of_utc",
+        "value": "2026-06-20T04:20:42.000+00:00",
+        "source_tool": "recent_transactions",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "recent_transactions.history_scope",
+        "family": "recent_transactions",
+        "field": "history_scope",
+        "value": "same_account_same_split",
+        "source_tool": "recent_transactions",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "recent_transactions.recent_count_returned",
+        "family": "recent_transactions",
+        "field": "recent_count_returned",
+        "value": 6,
+        "source_tool": "recent_transactions",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "recent_transactions.recent_events",
+        "family": "recent_transactions",
+        "field": "recent_events",
+        "value": [
+          {
+            "transaction_id": "v1p2-s20261212-e00068022",
+            "event_time_utc": "2026-06-20T02:31:01.000+00:00",
+            "event_kind": "payment",
+            "amount": 1914.06,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-0",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          },
+          {
+            "transaction_id": "v1p2-s20261212-e00068020",
+            "event_time_utc": "2026-06-19T03:27:19.000+00:00",
+            "event_kind": "payment",
+            "amount": 1716.88,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-new-10",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          },
+          {
+            "transaction_id": "v1p2-s20261212-e00068019",
+            "event_time_utc": "2026-06-19T02:27:12.000+00:00",
+            "event_kind": "payment",
+            "amount": 3211.68,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          },
+          {
+            "transaction_id": "v1p2-s20261212-e00068018",
+            "event_time_utc": "2026-06-19T02:26:50.000+00:00",
+            "event_kind": "payment",
+            "amount": 3211.68,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          },
+          {
+            "transaction_id": "v1p2-s20261212-e00068017",
+            "event_time_utc": "2026-06-19T02:26:28.000+00:00",
+            "event_kind": "payment",
+            "amount": 3211.68,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          },
+          {
+            "transaction_id": "v1p2-s20261212-e00068016",
+            "event_time_utc": "2026-06-19T02:26:06.000+00:00",
+            "event_kind": "payment",
+            "amount": 3211.68,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          }
+        ],
+        "source_tool": "recent_transactions",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      }
+    ],
+    "exclusions": [],
+    "high_priority": false,
+    "missing": false,
+    "verification_records": [],
+    "verification_conflict": false,
+    "verification_policy": "off",
+    "simulated_m4_approval": false
+  },
+  {
+    "tool": "beneficiary_history",
+    "data": {
+      "as_of_utc": "2026-06-20T04:20:42.000+00:00",
+      "history_scope": "same_account_same_split",
+      "beneficiary_on_file_as_of_decision": true,
+      "beneficiary_record": {
+        "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-rare-1",
+        "created_at_utc": "2025-11-12T00:00:00.000+00:00",
+        "country": "GB",
+        "category": "education",
+        "last_details_change_utc": "2026-02-10T00:00:00.000+00:00"
+      },
+      "prior_payee_event_count_sample": 1,
+      "prior_payee_events": [
+        {
+          "transaction_id": "v1p2-s20261212-e00028011",
+          "event_time_utc": "2026-06-11T04:26:25.714+00:00",
+          "event_kind": "payment",
+          "amount": 889.41,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-rare-1",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "id": "beneficiary_history.as_of_utc",
+        "family": "beneficiary_history",
+        "field": "as_of_utc",
+        "value": "2026-06-20T04:20:42.000+00:00",
+        "source_tool": "beneficiary_history",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "beneficiary_history.history_scope",
+        "family": "beneficiary_history",
+        "field": "history_scope",
+        "value": "same_account_same_split",
+        "source_tool": "beneficiary_history",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "beneficiary_history.beneficiary_on_file_as_of_decision",
+        "family": "beneficiary_history",
+        "field": "beneficiary_on_file_as_of_decision",
+        "value": true,
+        "source_tool": "beneficiary_history",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "beneficiary_history.beneficiary_record",
+        "family": "beneficiary_history",
+        "field": "beneficiary_record",
+        "value": {
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-rare-1",
+          "created_at_utc": "2025-11-12T00:00:00.000+00:00",
+          "country": "GB",
+          "category": "education",
+          "last_details_change_utc": "2026-02-10T00:00:00.000+00:00"
+        },
+        "source_tool": "beneficiary_history",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "beneficiary_history.prior_payee_event_count_sample",
+        "family": "beneficiary_history",
+        "field": "prior_payee_event_count_sample",
+        "value": 1,
+        "source_tool": "beneficiary_history",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "beneficiary_history.prior_payee_events",
+        "family": "beneficiary_history",
+        "field": "prior_payee_events",
+        "value": [
+          {
+            "transaction_id": "v1p2-s20261212-e00028011",
+            "event_time_utc": "2026-06-11T04:26:25.714+00:00",
+            "event_kind": "payment",
+            "amount": 889.41,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-rare-1",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          }
+        ],
+        "source_tool": "beneficiary_history",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      }
+    ],
+    "exclusions": [],
+    "high_priority": false,
+    "missing": false,
+    "verification_records": [],
+    "verification_conflict": false,
+    "verification_policy": "off",
+    "simulated_m4_approval": false
+  },
+  {
+    "tool": "device_history",
+    "data": {
+      "as_of_utc": "2026-06-20T04:20:42.000+00:00",
+      "history_scope": "same_account_same_split",
+      "device_on_file_as_of_decision": true,
+      "device_record": {
+        "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+        "first_seen_utc": "2026-01-18T03:27:00.000+00:00"
+      },
+      "prior_device_event_count_sample": 10,
+      "prior_device_events": [
+        {
+          "transaction_id": "v1p2-s20261212-e00068022",
+          "event_time_utc": "2026-06-20T02:31:01.000+00:00",
+          "event_kind": "payment",
+          "amount": 1914.06,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-0",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        },
+        {
+          "transaction_id": "v1p2-s20261212-e00068020",
+          "event_time_utc": "2026-06-19T03:27:19.000+00:00",
+          "event_kind": "payment",
+          "amount": 1716.88,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-new-10",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        },
+        {
+          "transaction_id": "v1p2-s20261212-e00068019",
+          "event_time_utc": "2026-06-19T02:27:12.000+00:00",
+          "event_kind": "payment",
+          "amount": 3211.68,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        },
+        {
+          "transaction_id": "v1p2-s20261212-e00068018",
+          "event_time_utc": "2026-06-19T02:26:50.000+00:00",
+          "event_kind": "payment",
+          "amount": 3211.68,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        },
+        {
+          "transaction_id": "v1p2-s20261212-e00068017",
+          "event_time_utc": "2026-06-19T02:26:28.000+00:00",
+          "event_kind": "payment",
+          "amount": 3211.68,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        },
+        {
+          "transaction_id": "v1p2-s20261212-e00068016",
+          "event_time_utc": "2026-06-19T02:26:06.000+00:00",
+          "event_kind": "payment",
+          "amount": 3211.68,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        },
+        {
+          "transaction_id": "v1p2-s20261212-e00068015",
+          "event_time_utc": "2026-06-19T02:25:44.000+00:00",
+          "event_kind": "payment",
+          "amount": 3211.68,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        },
+        {
+          "transaction_id": "v1p2-s20261212-e00068014",
+          "event_time_utc": "2026-06-19T02:25:22.000+00:00",
+          "event_kind": "payment",
+          "amount": 3211.68,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        },
+        {
+          "transaction_id": "v1p2-s20261212-e00068013",
+          "event_time_utc": "2026-06-18T04:27:49.000+00:00",
+          "event_kind": "payment",
+          "amount": 2696.82,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        },
+        {
+          "transaction_id": "v1p2-s20261212-e00068012",
+          "event_time_utc": "2026-06-18T03:37:07.000+00:00",
+          "event_kind": "payment",
+          "amount": 16614.8,
+          "currency": "HKD",
+          "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "auth_method": "app_approval",
+          "sca_result": "success",
+          "ip_country": "HK"
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "id": "device_history.as_of_utc",
+        "family": "device_history",
+        "field": "as_of_utc",
+        "value": "2026-06-20T04:20:42.000+00:00",
+        "source_tool": "device_history",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "device_history.history_scope",
+        "family": "device_history",
+        "field": "history_scope",
+        "value": "same_account_same_split",
+        "source_tool": "device_history",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "device_history.device_on_file_as_of_decision",
+        "family": "device_history",
+        "field": "device_on_file_as_of_decision",
+        "value": true,
+        "source_tool": "device_history",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "device_history.device_record",
+        "family": "device_history",
+        "field": "device_record",
+        "value": {
+          "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+          "first_seen_utc": "2026-01-18T03:27:00.000+00:00"
+        },
+        "source_tool": "device_history",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "device_history.prior_device_event_count_sample",
+        "family": "device_history",
+        "field": "prior_device_event_count_sample",
+        "value": 10,
+        "source_tool": "device_history",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "device_history.prior_device_events",
+        "family": "device_history",
+        "field": "prior_device_events",
+        "value": [
+          {
+            "transaction_id": "v1p2-s20261212-e00068022",
+            "event_time_utc": "2026-06-20T02:31:01.000+00:00",
+            "event_kind": "payment",
+            "amount": 1914.06,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-0",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          },
+          {
+            "transaction_id": "v1p2-s20261212-e00068020",
+            "event_time_utc": "2026-06-19T03:27:19.000+00:00",
+            "event_kind": "payment",
+            "amount": 1716.88,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-new-10",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          },
+          {
+            "transaction_id": "v1p2-s20261212-e00068019",
+            "event_time_utc": "2026-06-19T02:27:12.000+00:00",
+            "event_kind": "payment",
+            "amount": 3211.68,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          },
+          {
+            "transaction_id": "v1p2-s20261212-e00068018",
+            "event_time_utc": "2026-06-19T02:26:50.000+00:00",
+            "event_kind": "payment",
+            "amount": 3211.68,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          },
+          {
+            "transaction_id": "v1p2-s20261212-e00068017",
+            "event_time_utc": "2026-06-19T02:26:28.000+00:00",
+            "event_kind": "payment",
+            "amount": 3211.68,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          },
+          {
+            "transaction_id": "v1p2-s20261212-e00068016",
+            "event_time_utc": "2026-06-19T02:26:06.000+00:00",
+            "event_kind": "payment",
+            "amount": 3211.68,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          },
+          {
+            "transaction_id": "v1p2-s20261212-e00068015",
+            "event_time_utc": "2026-06-19T02:25:44.000+00:00",
+            "event_kind": "payment",
+            "amount": 3211.68,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          },
+          {
+            "transaction_id": "v1p2-s20261212-e00068014",
+            "event_time_utc": "2026-06-19T02:25:22.000+00:00",
+            "event_kind": "payment",
+            "amount": 3211.68,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          },
+          {
+            "transaction_id": "v1p2-s20261212-e00068013",
+            "event_time_utc": "2026-06-18T04:27:49.000+00:00",
+            "event_kind": "payment",
+            "amount": 2696.82,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          },
+          {
+            "transaction_id": "v1p2-s20261212-e00068012",
+            "event_time_utc": "2026-06-18T03:37:07.000+00:00",
+            "event_kind": "payment",
+            "amount": 16614.8,
+            "currency": "HKD",
+            "beneficiary_id_hash": "test-v1p2-s20261212-a00814-payee-known-1",
+            "device_id_hash": "test-v1p2-s20261212-a00814-device-usual",
+            "auth_method": "app_approval",
+            "sca_result": "success",
+            "ip_country": "HK"
+          }
+        ],
+        "source_tool": "device_history",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      }
+    ],
+    "exclusions": [],
+    "high_priority": false,
+    "missing": false,
+    "verification_records": [],
+    "verification_conflict": false,
+    "verification_policy": "off",
+    "simulated_m4_approval": false
+  },
+  {
+    "tool": "velocity",
+    "data": {
+      "as_of_utc": "2026-06-20T04:20:42.000+00:00",
+      "history_scope": "same_account_same_split",
+      "previous_1h_payment_count": 0,
+      "previous_1h_payment_sum": 0,
+      "previous_24h_payment_count": 1,
+      "previous_24h_payment_sum": 1914.06
+    },
+    "evidence": [
+      {
+        "id": "velocity.as_of_utc",
+        "family": "velocity",
+        "field": "as_of_utc",
+        "value": "2026-06-20T04:20:42.000+00:00",
+        "source_tool": "velocity",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "velocity.history_scope",
+        "family": "velocity",
+        "field": "history_scope",
+        "value": "same_account_same_split",
+        "source_tool": "velocity",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "velocity.previous_1h_payment_count",
+        "family": "velocity",
+        "field": "previous_1h_payment_count",
+        "value": 0,
+        "source_tool": "velocity",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "velocity.previous_1h_payment_sum",
+        "family": "velocity",
+        "field": "previous_1h_payment_sum",
+        "value": 0,
+        "source_tool": "velocity",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "velocity.previous_24h_payment_count",
+        "family": "velocity",
+        "field": "previous_24h_payment_count",
+        "value": 1,
+        "source_tool": "velocity",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "velocity.previous_24h_payment_sum",
+        "family": "velocity",
+        "field": "previous_24h_payment_sum",
+        "value": 1914.06,
+        "source_tool": "velocity",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      }
+    ],
+    "exclusions": [],
+    "high_priority": false,
+    "missing": false,
+    "verification_records": [],
+    "verification_conflict": false,
+    "verification_policy": "off",
+    "simulated_m4_approval": false
+  },
+  {
+    "tool": "amount_deviation",
+    "data": {
+      "as_of_utc": "2026-06-20T04:20:42.000+00:00",
+      "history_scope": "same_account_same_split",
+      "current_amount": 2924.65,
+      "currency": "HKD",
+      "account_reference_at_opening": {
+        "created_at_utc": "2025-12-17T00:00:00.000+00:00",
+        "typical_amount": 3011.73,
+        "normal_amount_upper": 200000.0,
+        "applicable_txn_limit": 1000000.0,
+        "customer_segment": "SME"
+      },
+      "prior_payment_sample_n": 50,
+      "prior_payment_median": 3211.68,
+      "current_vs_prior_median": 0.9106
+    },
+    "evidence": [
+      {
+        "id": "amount_deviation.as_of_utc",
+        "family": "amount_deviation",
+        "field": "as_of_utc",
+        "value": "2026-06-20T04:20:42.000+00:00",
+        "source_tool": "amount_deviation",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "amount_deviation.history_scope",
+        "family": "amount_deviation",
+        "field": "history_scope",
+        "value": "same_account_same_split",
+        "source_tool": "amount_deviation",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "amount_deviation.current_amount",
+        "family": "amount_deviation",
+        "field": "current_amount",
+        "value": 2924.65,
+        "source_tool": "amount_deviation",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "amount_deviation.currency",
+        "family": "amount_deviation",
+        "field": "currency",
+        "value": "HKD",
+        "source_tool": "amount_deviation",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "amount_deviation.account_reference_at_opening",
+        "family": "amount_deviation",
+        "field": "account_reference_at_opening",
+        "value": {
+          "created_at_utc": "2025-12-17T00:00:00.000+00:00",
+          "typical_amount": 3011.73,
+          "normal_amount_upper": 200000.0,
+          "applicable_txn_limit": 1000000.0,
+          "customer_segment": "SME"
+        },
+        "source_tool": "amount_deviation",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "amount_deviation.prior_payment_sample_n",
+        "family": "amount_deviation",
+        "field": "prior_payment_sample_n",
+        "value": 50,
+        "source_tool": "amount_deviation",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "amount_deviation.prior_payment_median",
+        "family": "amount_deviation",
+        "field": "prior_payment_median",
+        "value": 3211.68,
+        "source_tool": "amount_deviation",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      },
+      {
+        "id": "amount_deviation.current_vs_prior_median",
+        "family": "amount_deviation",
+        "field": "current_vs_prior_median",
+        "value": 0.9106,
+        "source_tool": "amount_deviation",
+        "source": "M1_frozen_synthetic_history_SQLite_MCP",
+        "observed_at": "2026-06-20T04:20:42.000+00:00",
+        "verified": false,
+        "strength": "E1"
+      }
+    ],
+    "exclusions": [],
+    "high_priority": false,
+    "missing": false,
+    "verification_records": [],
+    "verification_conflict": false,
+    "verification_policy": "off",
+    "simulated_m4_approval": false
+  }
+]

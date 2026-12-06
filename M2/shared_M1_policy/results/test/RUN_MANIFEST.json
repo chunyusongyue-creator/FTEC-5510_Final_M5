@@ -1,0 +1,31 @@
+{
+  "split": "test",
+  "seed": 20261107,
+  "policy_version": "teammate-v1.2-final",
+  "validation_matches_sensitivity": "verified before policy freeze",
+  "rule_and_config_sha256": {
+    "rules.py": "265e686a91c02fab6eb2c6d48955e4487c24c8beb2fb8d845deda03be5d2d27b",
+    "config.json": "c2bff91113f251332393c03e0195b3c28dfa2517c81e95073f0628c368e53567"
+  },
+  "data_input_sha256": {
+    "base_features.csv": "d04dfacd748becef1b8611624f81bd83bb99b86d9141874a378400cec9151dca",
+    "context_features.csv": "ac1acd2c09ba7c9c216158b488a5bff0823b02a3e35d3af821047ff3425413b1",
+    "labels.csv": "3312f34abd43bb4ef710e5431726ac45e8c766090528ce6b2fdd30d539bdde7c"
+  },
+  "freeze_verified_before_test": true,
+  "parameter_changes_after_test": false,
+  "sha256": {
+    "A_v1.2_enriched_decisions.csv": "fae6c75f0ca9f982bbcce80e36b3f0719eb28ff697e17d5ea5a32d2122902e82",
+    "A_v1.2_enriched_rule_traces.jsonl": "f10c08ef04337af6c2cecae1d4df3fd528f16ef4bbf36cca59ba04ae5e6d7b68",
+    "A_v1.2_initial_decisions.csv": "6bbaa84a3eed21054de1b9fa408706c8a4ff581c2e509df3e216f1320bfc8750",
+    "A_v1.2_initial_rule_traces.jsonl": "fb080307d24336a0257be6a21c4e5b028258b81dd0d66da433ba0b3b62e673dd",
+    "data_base_features.csv": "d04dfacd748becef1b8611624f81bd83bb99b86d9141874a378400cec9151dca",
+    "data_context_features.csv": "ac1acd2c09ba7c9c216158b488a5bff0823b02a3e35d3af821047ff3425413b1",
+    "data_labels.csv": "3312f34abd43bb4ef710e5431726ac45e8c766090528ce6b2fdd30d539bdde7c",
+    "error_cases.csv": "5b983daf145cf30f0c82ec34d5085d5c255c513b179b6968ac5bfc6c5a3d5fe5",
+    "overall_results.csv": "6340d5adeb14608a562b7d26a9e9a522dd5529e40281009ffa541ece6a42608c",
+    "review_sample_NOT_MODEL_INPUT.csv": "38eb3aaa02addb1ff3bcd55653759b5fbc1341fea8a53819d076abe61573dc39",
+    "scenario_audit.csv": "efb925bf73ccdde3372240368502218c1a3cdd5914a3897412e8f5c1c7108516",
+    "scenario_results.csv": "1f9f4b8230bbacc0a2bb870bf033e476d27f62dc6c796a94ec4a404aa1313c47"
+  }
+}

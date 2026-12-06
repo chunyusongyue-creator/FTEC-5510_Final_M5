@@ -1,0 +1,19 @@
+{
+  "rule": "External files listed here are pre-existing user configuration, not frozen project content. Each is pinned by first-seen SHA-256; modification is reported as allowed_modified and fails the clean check.",
+  "entries": {
+    "project_root::.env": {
+      "sha256": "7ea71e9304923bb7945e33749a9363a5e6aab343c5681a57072f07d6e1b060c0",
+      "size": 486,
+      "reason": "The root .env was restored (outside M5) to the DeepSeek-official credential/model/base_url; a minimal-cost probe now returns HTTP 200 with that key, i.e. the account is funded again. The earlier CodeDuo credential is no longer present in the file, so the CodeDuo batch cannot be completed and stays frozen as an incomplete separate batch. Recorded before resuming the official-batch retest; no project baseline was rebuilt.",
+      "recorded_utc": "2026-12-04T14:59:44+00:00",
+      "recorded_by": "M5 gray-zone study resume",
+      "kind": "user_credential_file",
+      "repinnable_by": "project_root::.env",
+      "history_sha256": [
+        "ac4c78d8ce2557103b9857dcc014483ecb84981521ed8f6210f8c88a56d33971",
+        "d2c08dc988c3ac9cd00c3afc265836425349d219ec3555d50e19172208dcdb78"
+      ],
+      "revision": 3
+    }
+  }
+}

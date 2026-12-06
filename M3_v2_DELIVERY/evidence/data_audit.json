@@ -1,0 +1,21 @@
+{
+  "train": 18000,
+  "validation": 6000,
+  "fit": 14400,
+  "calibration": 3600,
+  "account_overlap": 0,
+  "validation_pre_human_rate": 0.10916666666666666,
+  "validation_rule_rate": 0.09366666666666666,
+  "old_test_loaded": false,
+  "fit_fraud": 418,
+  "calibration_fraud": 98,
+  "feature_availability": "base_features.csv initial view; late interaction values masked by original generator",
+  "input_hashes": {
+    "data/train/labels.csv": "1f8a161ec5850486d348b2c3078f41d5b1427eaee03f052593e407e15290cdcb",
+    "data/train/base_features.csv": "495c1f3e0792ab3af9facf6652b03edd07cab8a593606f23792f412a134db717",
+    "data/train/context_features.csv": "40da3fc124af509011779add851e36fa912e0b8604e17948822cd7550199ab6d",
+    "data/validation/labels.csv": "b9b64317c2785bddd468b34b81e467420ab838a75ce49d801bcb565d68230ee7",
+    "data/validation/base_features.csv": "b431781f3577b3f12364bab08c7773f154cee10849763ae48b3c28893609b3e7",
+    "data/validation/context_features.csv": "e1dc59f9ce44890c7b402eee73954ecf0189a5bdbb41c70ef70a32035f9f542e"
+  }
+}

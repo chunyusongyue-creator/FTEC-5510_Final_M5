@@ -1,0 +1,42 @@
+{
+  "optimization_version": "opt0",
+  "run_id": "official_1001",
+  "config": {
+    "run_id": "official_1001",
+    "pipeline": "official",
+    "model": "D",
+    "t_low": 0.052322803335413934,
+    "t_high": 1.0,
+    "rule_threshold": 101,
+    "seed": 1001,
+    "ratios": [
+      0.3,
+      0.5,
+      0.7,
+      1.0
+    ],
+    "main_ratio": 0.7,
+    "human_cfg": {
+      "p_correct_fraud": 0.8,
+      "p_correct_normal": 0.8,
+      "p_accept_ai_when_human_wrong": 0.4,
+      "p_yield_when_human_right_ai_wrong": 0.3
+    },
+    "datasets": {
+      "new_d1": 20261211,
+      "new_d2": 20261212,
+      "new_d3": 20261213
+    },
+    "note": "Official pipeline config; agents V0-score/V1-score share score context and ML probability."
+  },
+  "source_hashes": {
+    "M5\\m5_llm.py": "079a2f79c3cd369f28e753582a5844203c711cb3a17adcca466c0ce16f8cf40e",
+    "M5\\m5_agent.py": "7b0bcb5d30af65837836d443e1f546cc13f053471b6c8dce758718a61db89b07",
+    "M5\\m5_tools.py": "82ef92911627195b0ca0d111b4dd71d7d6830289abfd14a62b5bd0611ea5034e",
+    "M5\\grayzone_learning\\prompts\\v1.txt": "b4cd7828e38ffd166204c0fb4484402e892f8b9f7c9b53c77eb20f13c79c81ed",
+    "M5\\d_final_feedback\\investigate.py": "b7ce879da7e7ce9f81c88eca529edfbec8d347ea6f15d9b1e5072735af619b55",
+    "M5\\d_final_feedback\\df_common.py": "b3050d999ec6bed99d82dea31be74819bad8ff3b3cfaf9ff7b5a663e9b55749c"
+  },
+  "request_builder": "investigate.ScorePlanner (score_context injected verbatim every turn)",
+  "note": "Frozen record of the pre-optimisation request construction."
+}

@@ -1,0 +1,22 @@
+====================================================================================
+融合决策表验收（M4 v1.1 §8.2 / §8.3）
+====================================================================================
+  ✅ G  非灰区（规则命中）不被 Agent 改写                                 -> REVIEW_HUMAN
+  ✅ G  非灰区（缺失）不被 Agent 改写                                 -> REVIEW_HUMAN
+  ✅ G  非灰区（快路径）不被 Agent 改写                                 -> PASS
+  ✅ G  非灰区（shadow 控制）不被 Agent 改写                                 -> REVIEW_HUMAN
+  ✅ F1  supports_pass + E2 + 有排除性证据 -> PASS                                -> PASS          (agent_excludes)
+  ✅ F2  supports_pass + E3 + 有排除性证据 -> PASS                                -> PASS          (agent_excludes)
+  ✅ F3  supports_pass + E2 但无排除性证据 -> REVIEW_HUMAN（不得仅凭'认为正常'放行）           -> REVIEW_HUMAN  (pass_without_exclusionary_evidence)
+  ✅ F4  supports_pass + E1（证据不足）-> REVIEW_HUMAN                            -> REVIEW_HUMAN  (pass_without_exclusionary_evidence)
+  ✅ F5  supports_decline + E3 -> REVIEW_HUMAN（绝不自动 DECLINE，原则二）            -> REVIEW_HUMAN  (agent_supports_decline_E3)
+  ✅ F6  supports_decline + E2 -> REVIEW_HUMAN（证据不足以支撑升级）                   -> REVIEW_HUMAN  (agent_supports_decline_insufficient)
+  ✅ F7  inconclusive -> REVIEW_HUMAN（不得因'查不出'而 PASS）                       -> REVIEW_HUMAN  (agent_inconclusive_or_failed)
+  ✅ F8  failed（超时/工具失败）-> REVIEW_HUMAN                                     -> REVIEW_HUMAN  (agent_inconclusive_or_failed)
+  ✅ F9  agent_output=None（未调用/超时）-> REVIEW_HUMAN                           -> REVIEW_HUMAN  (agent_unavailable)
+  ✅ F10 confidence=0.99 但 verdict=inconclusive -> 仍 REVIEW_HUMAN（confidence 不当概率） -> REVIEW_HUMAN  (agent_inconclusive_or_failed)
+------------------------------------------------------------------------------------
+全部通过 ✅  14 条用例
+
+关键不变量：Agent 只能把灰区推向 PASS(需 E2/E3+排除性证据) 或 REVIEW_HUMAN；
+它会**扩大**人工队列也可能**缩小**它，但永远不会产生 DECLINE。

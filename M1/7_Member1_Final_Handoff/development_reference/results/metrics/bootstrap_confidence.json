@@ -1,0 +1,144 @@
+{
+  "method": "paired account-cluster percentile bootstrap",
+  "repetitions": 1000,
+  "account_clusters": 200,
+  "seed": 5510,
+  "scope": "fixed generated test set and first model seed; no claim about real banks or generator uncertainty",
+  "models": {
+    "A_initial": {
+      "recall": {
+        "low": 0.5033969716919026,
+        "high": 0.6590991436100131,
+        "valid_repetitions": 1000
+      },
+      "fpr": {
+        "low": 0.12348104121805022,
+        "high": 0.15252080805578302,
+        "valid_repetitions": 1000
+      },
+      "precision": {
+        "low": 0.07576829123680778,
+        "high": 0.11696723225404732,
+        "valid_repetitions": 1000
+      },
+      "f1": {
+        "low": 0.1323812637519244,
+        "high": 0.19556978128828312,
+        "valid_repetitions": 1000
+      },
+      "review_rate": {
+        "low": 0.13382916666666667,
+        "high": 0.16316666666666665,
+        "valid_repetitions": 1000
+      }
+    },
+    "A_enriched": {
+      "recall": {
+        "low": 0.593374060150376,
+        "high": 0.7575960951799878,
+        "valid_repetitions": 1000
+      },
+      "fpr": {
+        "low": 0.13217751321096227,
+        "high": 0.16037727690974157,
+        "valid_repetitions": 1000
+      },
+      "precision": {
+        "low": 0.08350510923185342,
+        "high": 0.12539236051006863,
+        "valid_repetitions": 1000
+      },
+      "f1": {
+        "low": 0.14779565184016974,
+        "high": 0.21280656763984368,
+        "valid_repetitions": 1000
+      },
+      "review_rate": {
+        "low": 0.14466666666666667,
+        "high": 0.1738375,
+        "valid_repetitions": 1000
+      }
+    },
+    "B": {
+      "recall": {
+        "low": 0.3624161073825503,
+        "high": 0.5314796905222436,
+        "valid_repetitions": 1000
+      },
+      "fpr": {
+        "low": 0.04004669375912569,
+        "high": 0.05238056791701823,
+        "valid_repetitions": 1000
+      },
+      "precision": {
+        "low": 0.15430224671470963,
+        "high": 0.23569420621307413,
+        "valid_repetitions": 1000
+      },
+      "f1": {
+        "low": 0.22112851288056207,
+        "high": 0.3166284351578469,
+        "valid_repetitions": 1000
+      },
+      "review_rate": {
+        "low": 0.049,
+        "high": 0.06267083333333333,
+        "valid_repetitions": 1000
+      }
+    },
+    "B_plus": {
+      "recall": {
+        "low": 0.6283701384311141,
+        "high": 0.7875183823529411,
+        "valid_repetitions": 1000
+      },
+      "fpr": {
+        "low": 0.05275491407116664,
+        "high": 0.06560114801325848,
+        "valid_repetitions": 1000
+      },
+      "precision": {
+        "low": 0.1910289764883069,
+        "high": 0.2745674614004991,
+        "valid_repetitions": 1000
+      },
+      "f1": {
+        "low": 0.29729146244690285,
+        "high": 0.4038485221674877,
+        "valid_repetitions": 1000
+      },
+      "review_rate": {
+        "low": 0.06816666666666667,
+        "high": 0.08200416666666667,
+        "valid_repetitions": 1000
+      }
+    }
+  },
+  "B_plus_minus_B": {
+    "recall": {
+      "low": 0.18063722897937595,
+      "high": 0.35862068965517235,
+      "valid_repetitions": 1000
+    },
+    "fpr": {
+      "low": 0.006490068561085889,
+      "high": 0.020181245122247966,
+      "valid_repetitions": 1000
+    },
+    "precision": {
+      "low": 0.00500794133902747,
+      "high": 0.07114724780105165,
+      "valid_repetitions": 1000
+    },
+    "f1": {
+      "low": 0.03271485378133431,
+      "high": 0.12731980730989886,
+      "valid_repetitions": 1000
+    },
+    "review_rate": {
+      "low": 0.012495833333333338,
+      "high": 0.026670833333333335,
+      "valid_repetitions": 1000
+    }
+  }
+}

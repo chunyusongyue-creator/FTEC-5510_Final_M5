@@ -1,0 +1,78 @@
+{
+  "project": "FTEC5510 M5 Gray-Zone Learning (Phase 1-3)",
+  "config_version": "GZ-CFG-1",
+  "created_utc": "2026-12-04T08:20:00+08:00",
+  "frozen_inputs": {
+    "m1_root": "M1/7_Member1_Final_Handoff",
+    "m1_dataset_version": "member1-v1.2",
+    "m1_policy_version": "teammate-v1.2-final",
+    "m1_generator_version": "member1-v1.2",
+    "m3_root": "M3_v2_DELIVERY",
+    "m3_model_version": "M3-V2-INITIAL-1",
+    "m3_t_low": 0.1700167392413466,
+    "m3_t_high": 1.0,
+    "m4_rule_threshold": 30,
+    "m4_approved_controls": [],
+    "mcp_root": "MCP",
+    "m5_root": "M5"
+  },
+  "datasets": {
+    "dataset1": {
+      "seed": 20261203,
+      "role": "development",
+      "origin": "M3 v2 delivered holdout (seed=20261203). Regenerated locally from the frozen M1 generator and verified against fixtures/holdout.",
+      "mcp_split": "test"
+    },
+    "dataset2": {
+      "seed": 20261204,
+      "role": "independent_test",
+      "origin": "New 6,000-transaction holdout generated from the same frozen M1 generator/config with a pre-registered independent seed. Never used for any optimisation decision.",
+      "mcp_split": "test"
+    }
+  },
+  "mcp": {
+    "verification_evidence_seed": 20261204,
+    "default_policy": "off",
+    "c2_policy": "observe"
+  },
+  "llm": {
+    "provider": "openai_compatible_chat_completions",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-flash",
+    "api_key_source": "M5_LLM_API_KEY or DEEPSEEK_API_KEY_OFFICIAL or the official DEEPSEEK_API_KEY line in M5/.env (never written to disk by this study)",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 1600,
+    "max_tokens_note": "Raised from the originally planned 700 before any usable baseline existed. deepseek-flash emits hidden reasoning tokens that count against max_tokens, and the 5-case transport smoke test produced truncated, unparseable finalize JSON (2 of 6 calls; e.g. 407 completion tokens of which 376 were reasoning). 1600 is applied identically to V0/V1/V2 and both datasets; it changes no prompt, evidence policy or routing rule, and prevents transport truncation from being scored as an agent error.",
+    "request_timeout_s": 60,
+    "price_assumption_usd_per_1m_tokens": {
+      "input_cache_miss": 0.28,
+      "input_cache_hit": 0.028,
+      "output": 0.42,
+      "note": "Assumption used only for a clearly labelled ESTIMATED cost column; per-token usage is exact and always reported."
+    }
+  },
+  "agent_budgets": {
+    "v0": {"max_steps": 3, "max_tool_calls": 5, "latency_budget_ms": 20000, "max_llm_calls": 5},
+    "v1": {"max_steps": 4, "max_tool_calls": 6, "latency_budget_ms": 45000, "max_llm_calls": 7},
+    "v2": {"max_steps": 5, "max_tool_calls": 8, "latency_budget_ms": 60000, "max_llm_calls": 9},
+    "v3": {"max_steps": 6, "max_tool_calls": 10, "latency_budget_ms": 75000, "max_llm_calls": 12}
+  },
+  "batch_overrides": {
+    "api_codeduo_ai_deepseek_v4_1_flash": {
+      "latency_budget_ms": 45000,
+      "note": "The CodeDuo-served deepseek-v4.1-flash is about 1.7x slower per call than the DeepSeek-official endpoint used for the earlier batch (measured mean 11-22 s vs 8.5 s per transaction). The frozen 20 s research budget therefore turned normal answers into timeouts: 1 of the 5 smoke cases ended in ReadTimeout. The per-transaction budget is raised to 45 s for THIS BATCH ONLY, uniformly for V0/V1/V2, and is recorded in each run manifest. Tool budget (5), step budget (3), LLM-call budget (5), temperature, top_p, max_tokens and all prompts are unchanged. The earlier 20 s batch is kept intact and is never merged with this one."
+    }
+  },
+  "run_budgets": {
+    "max_total_llm_calls_per_run": 2500,
+    "max_total_tool_calls_per_run": 4000,
+    "max_wall_clock_s_per_run": 7200
+  },
+  "evaluation": {
+    "primary_metric": "overall_accuracy",
+    "secondary_metrics": ["fraud_recall", "fpr", "decisive_coverage", "f1"],
+    "bootstrap_repetitions": 2000,
+    "ci_level": 0.95
+  }
+}

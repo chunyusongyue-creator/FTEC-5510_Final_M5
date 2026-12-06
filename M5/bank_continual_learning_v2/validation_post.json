@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "passed": 7,
+  "failed": 0,
+  "not_run": 0,
+  "total": 7,
+  "checks": [
+    {
+      "check": "model inventory present",
+      "status": "PASS",
+      "detail": {
+        "present": 390,
+        "expected": 390,
+        "missing": 0
+      }
+    },
+    {
+      "check": "actual models and cache completeness",
+      "status": "PASS",
+      "detail": "all required files present"
+    },
+    {
+      "check": "training manifests",
+      "status": "PASS",
+      "detail": "consistent"
+    },
+    {
+      "check": "saved metrics vs recomputed metrics",
+      "status": "PASS",
+      "detail": "consistent"
+    },
+    {
+      "check": "R1 D2 / R2 D3 predictions",
+      "status": "PASS",
+      "detail": "consistent"
+    },
+    {
+      "check": "cumulative training data",
+      "status": "PASS",
+      "detail": "matches replay"
+    },
+    {
+      "check": "booster hashes and configs",
+      "status": "PASS",
+      "detail": "consistent"
+    }
+  ],
+  "mode": "post",
+  "present": 390,
+  "expected": 390
+}

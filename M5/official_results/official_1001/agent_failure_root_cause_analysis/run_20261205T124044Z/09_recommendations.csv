@@ -1,0 +1,5 @@
+recommendation,root_cause,files,cost,need_llm_rerun,validation
+Prompt 中把“缺少欺诈证据”与“有支持正常的证据”显式区分，并要求 NORMAL 也给出正向正常证据,R5,prompts/v1_legacy→新 v1.txt 已部分覆盖,低,True,D1/D2 重跑 V1，比较 FN 率与 FPR
+对高 p（>=0.5）或 score>=30 的交易，要求 Agent 在最终解释中逐条回应筛查信号,R4,prompts + m5_agent evidence 校验,低,True,FN 组中高 p 子集重跑
+在统计层把“不可观测欺诈”（S8 回流等决策时点不存在的信息）单列，避免计入 Agent 能力缺陷,R6,分析口径,零,False,离线重算，无需 API
+补充决策时点可得的账户级基线对照字段（无需新工具）,R2/R3,MCP payload/工具输出,中,True,离线核对字段覆盖后再决定

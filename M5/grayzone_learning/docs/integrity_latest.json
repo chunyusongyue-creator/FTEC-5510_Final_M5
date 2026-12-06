@@ -1,0 +1,33 @@
+{
+  "verified_utc": "2026-12-04T15:16:06+00:00",
+  "baseline_created_utc": "2026-12-04T00:40:12+00:00",
+  "outside_m5": {
+    "files_in_baseline": 346,
+    "files_now": 347,
+    "added": [
+      "project_root::.env"
+    ],
+    "removed": [],
+    "changed": [],
+    "added_count": 1,
+    "removed_count": 0,
+    "changed_count": 0,
+    "added_allowed": [
+      "project_root::.env"
+    ],
+    "allowed_modified": [],
+    "credential_reverted_to_old_revision": [],
+    "allowlisted_missing": [],
+    "added_disallowed": [],
+    "clean": true
+  },
+  "m5_original_sources": {
+    "files_in_baseline": 23,
+    "files_now": 23,
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "clean": true
+  },
+  "clean": true
+}

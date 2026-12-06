@@ -1,0 +1,33 @@
+{
+  "probe_utc": "2026-12-04T15:00:09+00:00",
+  "provider": "api.deepseek.com",
+  "batch": "deepseek_official",
+  "endpoint": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "credential_source": "project .env:DEEPSEEK_*",
+  "key_len": 35,
+  "key_suffix": "8d45",
+  "max_tokens": 1600,
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "ok": true,
+  "action": "call_tools",
+  "tools": [
+    "recent_transactions"
+  ],
+  "response_model": "deepseek-flash",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 618,
+    "completion_tokens": 172,
+    "total_tokens": 790,
+    "prompt_tokens_details": {
+      "cached_tokens": 384
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 155
+    },
+    "prompt_cache_hit_tokens": 384,
+    "prompt_cache_miss_tokens": 234
+  }
+}

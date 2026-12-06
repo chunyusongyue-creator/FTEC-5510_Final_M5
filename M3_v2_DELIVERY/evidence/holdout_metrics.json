@@ -1,0 +1,165 @@
+{
+  "controlled_base": {
+    "ap": 0.4322855937715456,
+    "auc": 0.890556708916084,
+    "brier": 0.021161718894085083,
+    "log_loss": 0.0885707904416417,
+    "recall": 0.8125,
+    "fpr": 0.08997252747252747,
+    "nonpass_rate": 0.11116666666666666,
+    "pre_human_rate": 0.09933333333333333,
+    "rule_only_rate": 0.088,
+    "agent_rate": 0.011833333333333333,
+    "final_human_rate_agent_disabled": 0.11116666666666666,
+    "fast_rate": 0.8888333333333334,
+    "original_policy_cap": 0.09799999999999999,
+    "original_policy_feasible": false,
+    "research_cap": 0.10933333333333332,
+    "research_cap_met": false
+  },
+  "tuned_base": {
+    "ap": 0.4129651916563472,
+    "auc": 0.9046910121128872,
+    "brier": 0.022329082910949646,
+    "log_loss": 0.08853975623301981,
+    "recall": 0.8125,
+    "fpr": 0.09031593406593406,
+    "nonpass_rate": 0.1115,
+    "pre_human_rate": 0.09933333333333333,
+    "rule_only_rate": 0.088,
+    "agent_rate": 0.012166666666666666,
+    "final_human_rate_agent_disabled": 0.1115,
+    "fast_rate": 0.8885,
+    "original_policy_cap": 0.09799999999999999,
+    "original_policy_feasible": false,
+    "research_cap": 0.10933333333333332,
+    "research_cap_met": false
+  },
+  "engineered_only": {
+    "ap": 0.41316420931715736,
+    "auc": 0.8820915412712288,
+    "brier": 0.021430353893306362,
+    "log_loss": 0.0903515962751881,
+    "recall": 0.8181818181818182,
+    "fpr": 0.09014423076923077,
+    "nonpass_rate": 0.1115,
+    "pre_human_rate": 0.09933333333333333,
+    "rule_only_rate": 0.088,
+    "agent_rate": 0.012166666666666666,
+    "final_human_rate_agent_disabled": 0.1115,
+    "fast_rate": 0.8885,
+    "original_policy_cap": 0.09799999999999999,
+    "original_policy_feasible": false,
+    "research_cap": 0.10933333333333332,
+    "research_cap_met": false
+  },
+  "tuned_engineered": {
+    "ap": 0.44646070712665786,
+    "auc": 0.9111728115634365,
+    "brier": 0.020789311047590145,
+    "log_loss": 0.08405882294928337,
+    "recall": 0.8181818181818182,
+    "fpr": 0.08911401098901099,
+    "nonpass_rate": 0.1105,
+    "pre_human_rate": 0.09933333333333333,
+    "rule_only_rate": 0.088,
+    "agent_rate": 0.011166666666666667,
+    "final_human_rate_agent_disabled": 0.1105,
+    "fast_rate": 0.8895,
+    "original_policy_cap": 0.09799999999999999,
+    "original_policy_feasible": false,
+    "research_cap": 0.10933333333333332,
+    "research_cap_met": false
+  },
+  "initial_context": {
+    "ap": 0.6649457657369048,
+    "auc": 0.964405711476024,
+    "brier": 0.015676358712205494,
+    "log_loss": 0.060282911742913455,
+    "recall": 0.8295454545454546,
+    "fpr": 0.08636675824175824,
+    "nonpass_rate": 0.10816666666666666,
+    "pre_human_rate": 0.09933333333333333,
+    "rule_only_rate": 0.088,
+    "agent_rate": 0.008833333333333334,
+    "final_human_rate_agent_disabled": 0.10816666666666666,
+    "fast_rate": 0.8918333333333334,
+    "original_policy_cap": 0.09799999999999999,
+    "original_policy_feasible": false,
+    "research_cap": 0.10933333333333332,
+    "research_cap_met": true
+  },
+  "paired_bootstrap": {
+    "winner": "initial_context",
+    "reference": "controlled_base",
+    "replicates": 1000,
+    "recall_delta_95ci": [
+      0.0,
+      0.03764141568567504
+    ],
+    "ap_delta_95ci": [
+      0.1701770942170796,
+      0.29713403995043375
+    ]
+  },
+  "rule_and_pre_human": {
+    "rule_recall": 0.6988636363636364,
+    "pre_human_recall": 0.7045454545454546,
+    "n": 6000,
+    "fraud": 176
+  },
+  "scenarios": {
+    "NONE": {
+      "fraud": 0,
+      "base_recall": null,
+      "winner_recall": null
+    },
+    "S1": {
+      "fraud": 23,
+      "base_recall": 0.6521739130434783,
+      "winner_recall": 0.6521739130434783
+    },
+    "S2": {
+      "fraud": 29,
+      "base_recall": 1.0,
+      "winner_recall": 1.0
+    },
+    "S3": {
+      "fraud": 18,
+      "base_recall": 0.8888888888888888,
+      "winner_recall": 0.8888888888888888
+    },
+    "S4": {
+      "fraud": 21,
+      "base_recall": 0.9523809523809523,
+      "winner_recall": 0.9523809523809523
+    },
+    "S5": {
+      "fraud": 27,
+      "base_recall": 0.8888888888888888,
+      "winner_recall": 0.9629629629629629
+    },
+    "S6": {
+      "fraud": 18,
+      "base_recall": 0.7777777777777778,
+      "winner_recall": 0.8333333333333334
+    },
+    "S7": {
+      "fraud": 18,
+      "base_recall": 0.16666666666666666,
+      "winner_recall": 0.16666666666666666
+    },
+    "S8": {
+      "fraud": 22,
+      "base_recall": 1.0,
+      "winner_recall": 1.0
+    }
+  },
+  "scoring_latency_ms": {
+    "scope": "single-row feature engineering + encoding + prediction + Platt + local gate; excludes history reconstruction/network/LLM",
+    "n": 300,
+    "p50": 6.292479112744331,
+    "p95": 6.779987527988851,
+    "p99": 7.716115834191436
+  }
+}

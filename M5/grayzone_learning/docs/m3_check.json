@@ -1,0 +1,34 @@
+{
+  "model_version": "M3-V2-INITIAL-1",
+  "hashes_verified": 70,
+  "datasets": {
+    "validation": {
+      "n": 6000,
+      "max_probability_error": 1.1102230246251565e-16,
+      "router_and_M5_B_C_parity": true,
+      "recall": 0.797814,
+      "fpr": 0.097817,
+      "agent_disabled_human_rate": 0.119167,
+      "llm_calls": 0
+    },
+    "holdout": {
+      "n": 6000,
+      "max_probability_error": 1.3877787807814457e-16,
+      "router_and_M5_B_C_parity": true,
+      "recall": 0.829545,
+      "fpr": 0.086367,
+      "agent_disabled_human_rate": 0.108167,
+      "llm_calls": 0
+    }
+  },
+  "input_validation_tests": {
+    "label_rejected": true,
+    "missing_column_rejected": true,
+    "duplicate_id_rejected": true,
+    "future_evidence_rejected": true,
+    "invalid_control_rejected": true,
+    "response_timestamp_required": true,
+    "late_response_rejected": true
+  },
+  "status": "PASS"
+}

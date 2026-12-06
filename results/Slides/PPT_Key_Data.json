@@ -1,0 +1,22 @@
+{
+  "status": {
+    "core_expected": 330,
+    "core_done": 330,
+    "ablation_expected": 60,
+    "ablation_done": 60,
+    "metrics_full": true,
+    "metrics_ablation": true,
+    "m3_status": "COMPLETE",
+    "research_status": "COMPLETE"
+  },
+  "group_mean_auc": {
+    "G1": 0.9551827297450732,
+    "G2": 0.9545571125035097,
+    "G3": 0.9551249091359187
+  },
+  "n_metric_rows": 330,
+  "n_seed_summary_rows": 66,
+  "n_paired_rows": 1350,
+  "n_ablation_rows": 180,
+  "mean_wrong_label_rate": 0.00467319061559447
+}

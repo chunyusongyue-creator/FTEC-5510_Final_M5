@@ -1,0 +1,30 @@
+{
+  "transactions": [
+    "v1p2-s20261211-e00069336",
+    "v1p2-s20261211-e00074467",
+    "v1p2-s20261211-e00074469",
+    "v1p2-s20261211-e00074486",
+    "v1p2-s20261211-e00074494"
+  ],
+  "turns_per_task": 3,
+  "method": "estimated (chars/3.8) on real traces",
+  "task_mean": {
+    "opt0:v0": 10915.8,
+    "opt0:v1": 13864.8,
+    "opt0": 12390.3,
+    "opt1:v0": 10788.0,
+    "opt1:v1": 13737.0,
+    "opt1": 12262.5,
+    "opt2:v0": 8910.6,
+    "opt2:v1": 11859.6,
+    "opt2": 10385.1
+  },
+  "reduction": {
+    "opt1": 0.0103,
+    "opt2": 0.1618
+  },
+  "real_usage": {
+    "successful_v1_rows": 5,
+    "note": "provider prompt/cache fields preserved when returned; task totals here are estimates, not billed tokens"
+  }
+}

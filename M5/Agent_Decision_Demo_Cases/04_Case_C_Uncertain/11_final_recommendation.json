@@ -1,0 +1,9 @@
+{
+  "final_ai_recommendation": "UNCERTAIN",
+  "final_reference_label": "NORMAL",
+  "human_review_required_by_frozen_route": true,
+  "agent_escalation_recommended": true,
+  "note": "Advisory only. final_ai_recommendation is the structural verdict mapped to NORMAL/FRAUD/UNCERTAIN; final_reference_label is the formal reference label. No payment authorization is claimed.",
+  "structural_final_verdict": "inconclusive",
+  "python_downgraded": true
+}

@@ -1,0 +1,12 @@
+{
+  "scenario": "S4",
+  "H": 0.7,
+  "A": 0.8,
+  "B": 0.2,
+  "round": 1,
+  "n_feedback": 411,
+  "base_rows": 14400,
+  "total_rows": 14811,
+  "seed": 1001,
+  "note": "post-hoc sensitivity; shared random mechanism"
+}

@@ -1,0 +1,17 @@
+{
+  "development_seed": 5510,
+  "development_repeat_seeds": [
+    5510,
+    5511,
+    5512
+  ],
+  "formal_seed": 20261107,
+  "formal_policy": "teammate-v1.2-final",
+  "data_roles": "Development reference is not the final formal test comparison.",
+  "source_packages": {
+    "final_test_sha256": "227ac14709c75121f22aff75408cf0de9b89fca32220252dea4e9a835b066bd3",
+    "development_sha256": "3a06b6dc7a33a4392894ec3f19e4ce5884d75d3f62bf2745b5b540ba42e22ae1"
+  },
+  "training_data_included": true,
+  "history_included": true
+}

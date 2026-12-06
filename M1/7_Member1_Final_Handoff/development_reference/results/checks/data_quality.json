@@ -1,0 +1,155 @@
+{
+  "checks": [
+    {
+      "check": "unique_event_ids",
+      "passed": true,
+      "detail": "75392 events"
+    },
+    {
+      "check": "scored_row_count",
+      "passed": true,
+      "detail": "30000"
+    },
+    {
+      "check": "label_feature_allowlist_disjoint",
+      "passed": true,
+      "detail": "Explicit allowlist; IDs/splits/labels excluded"
+    },
+    {
+      "check": "feature_files_have_no_truth",
+      "passed": true,
+      "detail": "Join keys are metadata, never model inputs"
+    },
+    {
+      "check": "historical_information_available",
+      "passed": true,
+      "detail": "Provenance maximum at or before decision"
+    },
+    {
+      "check": "positive_amounts",
+      "passed": true,
+      "detail": "Credits and payments strictly positive"
+    },
+    {
+      "check": "relationships_exist_at_payment",
+      "passed": true,
+      "detail": "Supporting flow legs cannot predate payee creation"
+    },
+    {
+      "check": "devices_exist_at_payment",
+      "passed": true,
+      "detail": "Device registration does not come from the future"
+    },
+    {
+      "check": "no_overdraft_at_decision",
+      "passed": true,
+      "detail": "Visible credits fund simulated executed requests"
+    },
+    {
+      "check": "single_currency",
+      "passed": true,
+      "detail": "No mixed-currency sums"
+    },
+    {
+      "check": "account_id_hash_split_isolation",
+      "passed": true,
+      "detail": "No shared entities across splits"
+    },
+    {
+      "check": "customer_id_hash_split_isolation",
+      "passed": true,
+      "detail": "No shared entities across splits"
+    },
+    {
+      "check": "beneficiary_id_hash_split_isolation",
+      "passed": true,
+      "detail": "No shared entities across splits"
+    },
+    {
+      "check": "device_id_hash_split_isolation",
+      "passed": true,
+      "detail": "No shared entities across splits"
+    },
+    {
+      "check": "fund_source_split_isolation",
+      "passed": true,
+      "detail": "No shared source nodes across splits"
+    },
+    {
+      "check": "evaluation_period_order",
+      "passed": true,
+      "detail": "Evaluation times ordered; per-split prehistory is earlier local context"
+    },
+    {
+      "check": "bounded_scores",
+      "passed": true,
+      "detail": "All defined 0–1 fields within range"
+    },
+    {
+      "check": "first_payee_history_consistent",
+      "passed": true,
+      "detail": "First-ever relationship has zero recent successful payments"
+    },
+    {
+      "check": "projected_flow_consistent",
+      "passed": true,
+      "detail": "Pending request counted once in projected exposure"
+    },
+    {
+      "check": "late_customer_evidence_masked",
+      "passed": true,
+      "detail": "Initial snapshot cannot see late customer responses"
+    },
+    {
+      "check": "hard_controls_disabled",
+      "passed": true,
+      "detail": "Candidate controls have no automatic rejection effect"
+    },
+    {
+      "check": "consistent_exogenous_bank_properties",
+      "passed": true,
+      "detail": "Same pre-generated bank retains its risk across payees and episodes"
+    },
+    {
+      "check": "audit_modes_explicit",
+      "passed": true,
+      "detail": "Generation strata are audit-only labels"
+    },
+    {
+      "check": "intrinsic_overlap_explicit",
+      "passed": true,
+      "detail": "Structuring and above-profile exposure are not claimed to be pure one-signal cases"
+    },
+    {
+      "check": "all_scenarios_both_classes",
+      "passed": true,
+      "detail": "All S1–S8 have fraud and benign lookalikes"
+    }
+  ],
+  "all_passed": true,
+  "warnings": [
+    "S2 test positives=10; per-scenario estimates may be imprecise.",
+    "S4 test positives=13; per-scenario estimates may be imprecise.",
+    "S5 test positives=14; per-scenario estimates may be imprecise.",
+    "S6 test positives=18; per-scenario estimates may be imprecise."
+  ],
+  "evaluation_rows": 30000,
+  "raw_event_rows": 75392,
+  "accounts": 1000,
+  "class_counts": {
+    "0": 29104,
+    "1": 896
+  },
+  "cold_profile_rate": 0.014466666666666666,
+  "known_limitations": [
+    "Synthetic labels are known latent simulation roles, not observed bank adjudications.",
+    "S5 is a bounded star/flow motif with external source/payee nodes, not a fully general interbank graph.",
+    "S5 latency is age of latest observed inflow; no claim of exact identification of fungible funds.",
+    "HKD-only first version; no currency conversion or corridor FX modelling.",
+    "P95 history windows are event-anchored with a configurable count floor of 3.",
+    "Agent/production E2E latency, cost and final fusion decisions are not measured here.",
+    "Decision actions do not feed back into generated histories; this is an offline counterfactual replay.",
+    "Clean means no deliberately injected unrelated dimension; cold start and historical background can still produce other rule hits.",
+    "v1.1 generator distributions are experimental priors, not empirically fitted bank behavior. Data were redesigned after v1.0 test inspection, so new results are development-stage."
+  ]
+}

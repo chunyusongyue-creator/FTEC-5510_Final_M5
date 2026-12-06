@@ -1,0 +1,6 @@
+{
+  "note": "Historical reproducibility sources, not runtime dependencies. Full retraining requires original M1 data/generator; self-contained inference/check/demo require no original project.",
+  "experiment_source": "M3_v2/experiment.py",
+  "feature_source": "最终版/7_Member1_Final_Handoff/code/generator_snapshot/src/payment_risk/features.py",
+  "original_package_unchanged": true
+}

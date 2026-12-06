@@ -1,0 +1,19 @@
+--- candidate_1_before.py
++++ candidate_1_r3_synced.py
+@@ -29,14 +29,14 @@
+     velocity = ((f.get('txn_count_p95') is not None and ge('txn_count_window', f['txn_count_p95'])) or
+                 (f.get('sum_amount_p95') is not None and ge('sum_amount_window', f['sum_amount_p95'])))
+     repeat = le('inter_arrival_sec', p['inter_arrival_short']) and ge('same_payee_count_window', p['same_payee_repeat_min']) and not f.get('verified_network_retry', False)
+-    # Change only R1; R3 retains its original velocity condition.
++    # R3 depends on the revised R1 or R2, as confirmed in candidate review.
+     velocity_r1 = ((f.get('txn_count_p95') is not None and ge('txn_count_window', f['txn_count_p95'])) or
+                    (f.get('sum_amount_p95') is not None and ge('sum_amount_window', f['sum_amount_p95']) and ge('txn_count_window', 2)))
+     if velocity_r1:
+         hit('S2-R1', 20, ['txn_count_window', 'sum_amount_window', 'txn_count_p95', 'sum_amount_p95'])
+     if repeat:
+         hit('S2-R2', 20, ['inter_arrival_sec', 'same_payee_count_window', 'retry_count'])
+-    if (velocity or repeat) and f.get('round_amount_flag') is True and ge('limit_proximity', p['limit_proximity_high']):
++    if (velocity_r1 or repeat) and f.get('round_amount_flag') is True and ge('limit_proximity', p['limit_proximity_high']):
+         hit('S2-R3', 30, ['round_amount_flag', 'limit_proximity'])
+ 
+     # Medium requires first-payee AND young relationship AND low prior count (explicit reading).

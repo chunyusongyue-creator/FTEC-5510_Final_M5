@@ -1,0 +1,22 @@
+{"transaction_id": "v1p2-s20261211-e00074467", "version": "v1", "calls": 1, "tokens": 2094, "latency_ms": 2828.862, "error": "ToolError: MCP refused query or data unavailable; fail-closed"}
+{"transaction_id": "v1p2-s20261211-e00074469", "version": "v0", "calls": 1, "tokens": 1328, "latency_ms": 2913.711, "error": "ToolError: MCP refused query or data unavailable; fail-closed"}
+{"transaction_id": "v1p2-s20261211-e00074469", "version": "v1", "calls": 1, "tokens": 2101, "latency_ms": 2927.154, "error": "ToolError: MCP refused query or data unavailable; fail-closed"}
+{"transaction_id": "v1p2-s20261211-e00074486", "version": "v0", "calls": 1, "tokens": 1398, "latency_ms": 3157.217, "error": "ToolError: MCP refused query or data unavailable; fail-closed"}
+{"transaction_id": "v1p2-s20261211-e00074467", "version": "v0", "calls": 1, "tokens": 1417, "latency_ms": 3259.773, "error": "ToolError: MCP refused query or data unavailable; fail-closed"}
+{"transaction_id": "v1p2-s20261211-e00074486", "version": "v1", "calls": 1, "tokens": 2109, "latency_ms": 2326.236, "error": "ToolError: MCP refused query or data unavailable; fail-closed"}
+{"transaction_id": "v1p2-s20261211-e00074494", "version": "v1", "calls": 1, "tokens": 2079, "latency_ms": 2442.18, "error": "ToolError: MCP refused query or data unavailable; fail-closed"}
+{"transaction_id": "v1p2-s20261211-e00069336", "version": "v1", "calls": 1, "tokens": 2150, "latency_ms": 2330.655, "error": "ToolError: MCP refused query or data unavailable; fail-closed"}
+{"transaction_id": "v1p2-s20261211-e00069336", "version": "v0", "calls": 1, "tokens": 1510, "latency_ms": 3012.497, "error": "ToolError: MCP refused query or data unavailable; fail-closed"}
+{"transaction_id": "v1p2-s20261211-e00074494", "version": "v0", "calls": 1, "tokens": 1512, "latency_ms": 13905.533, "error": "ToolError: MCP refused query or data unavailable; fail-closed"}
+{"transaction_id": "v1p2-s20261211-e00074469", "version": "v1", "calls": 2, "tokens": 11753, "latency_ms": 6740.548, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074469", "version": "v0", "calls": 2, "tokens": 8805, "latency_ms": 8637.309, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074486", "version": "v0", "calls": 2, "tokens": 8819, "latency_ms": 9681.429, "error": "ModelError: duplicate or unauthorized tool"}
+{"transaction_id": "v1p2-s20261211-e00074467", "version": "v1", "calls": 2, "tokens": 13466, "latency_ms": 11334.806, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074494", "version": "v0", "calls": 2, "tokens": 12766, "latency_ms": 8936.776, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074467", "version": "v0", "calls": 3, "tokens": 12329, "latency_ms": 17968.301, "error": null}
+{"transaction_id": "v1p2-s20261211-e00069336", "version": "v0", "calls": 2, "tokens": 10754, "latency_ms": 7136.186, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074494", "version": "v1", "calls": 2, "tokens": 14252, "latency_ms": 12163.865, "error": null}
+{"transaction_id": "v1p2-s20261211-e00069336", "version": "v1", "calls": 2, "tokens": 12495, "latency_ms": 20048.03, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074486", "version": "v1", "calls": 2, "tokens": 2133, "latency_ms": 33257.327, "error": "unexpected UnboundLocalError: cannot access local variable 'out' where it is not associated with a value"}
+{"transaction_id": "v1p2-s20261211-e00074486", "version": "v0", "calls": 2, "tokens": 10835, "latency_ms": 7451.928, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074486", "version": "v1", "calls": 2, "tokens": 12539, "latency_ms": 12159.518, "error": null}

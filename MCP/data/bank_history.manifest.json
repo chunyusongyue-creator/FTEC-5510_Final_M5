@@ -1,0 +1,78 @@
+{
+  "dataset": "FTEC5510_M1_frozen_synthetic_history",
+  "evidence_grade": "E1_SIMULATED_UNVERIFIED",
+  "no_labels": true,
+  "no_enriched_future_fields": true,
+  "files": {
+    "accounts.csv": "db3486747ab80ec5c6122afb9ca72758358e297a27198a6384c42633f855d441",
+    "beneficiaries.csv": "a3552116ac070679ba6930d6503b646ac73e11dad72983273d7ea3d0d413f214",
+    "devices.csv": "73723e4421cbb6b319e15311ea5641eeba3ba67f9b252143fca7773f5e0b1d5d",
+    "raw_events.csv": "03b81ac996666273e3e820c947601a8d9b51823750049dff667816b020db1d7c"
+  },
+  "rows": {
+    "accounts": 1000,
+    "beneficiaries": 12848,
+    "devices": 1585,
+    "events": 75614,
+    "device_auth_events": 32951,
+    "beneficiary_verifications": 30000,
+    "customer_confirmations": 25467
+  },
+  "database_sha256": "91cead8191ae8be627e724c1a9fbcb361432c18e0610c59087f0f348f9e2d292",
+  "verification_evidence": {
+    "version": "SIM-VERIFY-V1",
+    "seed": 20261111,
+    "generated_at_utc": "2026-11-11T00:00:00+00:00",
+    "generator": "MCP/build_verification_evidence.py",
+    "input_tables": [
+      "events"
+    ],
+    "input_fields": [
+      "transaction_id",
+      "account_id_hash",
+      "split",
+      "decision_time_utc",
+      "device_id_hash",
+      "beneficiary_id_hash"
+    ],
+    "excluded_fields": [
+      "y_true",
+      "is_fraud_synthetic",
+      "training_label",
+      "truth_for_evaluation",
+      "generator_truth",
+      "p_b",
+      "p_bplus",
+      "total_score",
+      "rule_action",
+      "customer_warning_response",
+      "customer_contact_context"
+    ],
+    "independence_note": "Label-blind deterministic extension. It uses only transaction/account/split linkage and decision time plus SHA-256(seed, split, transaction_id, purpose). It does not read y_true, training labels, M3 p_b/p_bplus, rule scores, context_features or any enriched/post-decision field.",
+    "source_systems": {
+      "get_device_auth_evidence": "SIM_DEVICE_AUTH_SERVICE",
+      "get_beneficiary_verification": "SIM_BENEFICIARY_VERIFY_SERVICE",
+      "get_customer_confirmation": "SIM_CUSTOMER_CONFIRM_SERVICE"
+    },
+    "tables": {
+      "get_device_auth_evidence": "device_auth_events",
+      "get_beneficiary_verification": "beneficiary_verifications",
+      "get_customer_confirmation": "customer_confirmations"
+    },
+    "row_counts": {
+      "device_auth_events": 32951,
+      "beneficiary_verifications": 30000,
+      "customer_confirmations": 25467
+    },
+    "is_synthetic": true,
+    "not_real_bank_evidence": true,
+    "m4_approval_status": "NOT_APPROVED_FOR_PRODUCTION_PASS",
+    "evidence_grade_note": "Declared E2/E3 is a candidate level only. The default M5 policy keeps all records at E1/unverified; simulated M4 approval is an explicit laboratory mode."
+  },
+  "verification_extension": {
+    "version": "SIM-VERIFY-V1",
+    "is_synthetic": true,
+    "not_real_bank_evidence": true,
+    "database_sha256_before_extension": "a4cf5d166261239b00e8ba71021a3ef662f2b76ef90be14f59bbed4c34b6f2c8"
+  }
+}

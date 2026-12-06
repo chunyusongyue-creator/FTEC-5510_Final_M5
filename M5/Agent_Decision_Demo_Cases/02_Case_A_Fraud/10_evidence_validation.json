@@ -1,0 +1,30 @@
+{
+  "model_verdict": "supports_decline",
+  "final_verdict": "supports_decline",
+  "final_reference_label": "FRAUD",
+  "cited_evidence_ids": [
+    "recent_transactions.recent_events",
+    "velocity.previous_1h_payment_count",
+    "velocity.previous_1h_payment_sum",
+    "velocity.previous_24h_payment_sum",
+    "amount_deviation.current_amount",
+    "amount_deviation.prior_payment_median",
+    "amount_deviation.current_vs_prior_median",
+    "amount_deviation.account_reference_at_opening",
+    "beneficiary_history.beneficiary_record",
+    "beneficiary_history.prior_payee_event_count_sample",
+    "device_history.prior_device_events",
+    "device_history.prior_device_event_count_sample"
+  ],
+  "available_evidence_count": 30,
+  "missing_cited_ids": [],
+  "cited_evidence_valid": true,
+  "evidence_sufficient": true,
+  "verdict_override_reason": null,
+  "inconclusive_reason": null,
+  "verification_conflict": false,
+  "downgraded": false,
+  "accepted": true,
+  "error": null,
+  "note": "Evidence-ID existence check is not semantic proof of fraud."
+}

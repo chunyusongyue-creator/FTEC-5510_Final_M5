@@ -1,0 +1,5 @@
+file,lines,reason
+M5/grayzone_learning/prompts/v2_evidence_fusion.txt,new file,独立的 V2 evidence-fusion 策略层
+M5/grayzone_learning/runner.py,147-156,支持 spec.v2_prompt_path：V2 只加载自身策略层，不继承 V1
+M5/d_final_feedback/investigate.py,agent choices / cfg_hash / vstem / audit,新增 --agent v2、独立指纹与目录、审计字段（不改判）
+M5/d_final_feedback/v2_development.py,new file,100 笔开发样本、基线指标、离线检查与报告生成

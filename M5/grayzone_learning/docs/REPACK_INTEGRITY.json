@@ -1,0 +1,24 @@
+{
+  "verified_utc": "2026-12-04T00:40:13+00:00",
+  "baseline_created_utc": "2026-12-04T00:40:12+00:00",
+  "outside_m5": {
+    "files_in_baseline": 346,
+    "files_now": 346,
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "added_count": 0,
+    "removed_count": 0,
+    "changed_count": 0,
+    "clean": true
+  },
+  "m5_original_sources": {
+    "files_in_baseline": 23,
+    "files_now": 23,
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "clean": true
+  },
+  "clean": true
+}

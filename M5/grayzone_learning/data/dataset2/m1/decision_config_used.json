@@ -1,0 +1,155 @@
+{
+  "dataset_version": "member1-v1.2",
+  "policy_version": "teammate-v1.2-final",
+  "seed": 20261204,
+  "accounts": 1000,
+  "transactions": 30000,
+  "history_per_account": 35,
+  "cold_start_rate": 0.03,
+  "fraud_rate": 0.03,
+  "hard_negative_rate": 0.25,
+  "context_missing_rate": 0.015,
+  "label_noise_rate": 0.0,
+  "stress_amount_scale": 1.0,
+  "split_ratios": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "currency": "HKD",
+  "local_timezone": "Asia/Hong_Kong",
+  "warmup_days": 45,
+  "evaluation_days": 14,
+  "start_date": "2026-01-01T00:00:00+00:00",
+  "scenario_weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "model_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "bootstrap_repetitions": 1000,
+  "generation": {
+    "multi_signal_rate": 0.3,
+    "multi_new_payee_rate": 0.6,
+    "multi_amount_shift_rate": 0.45,
+    "s2_fraud_structuring_rate": 0.4,
+    "s4_fraud_combined_anomaly_rate": 0.8,
+    "s4_benign_combined_anomaly_rate": 0.12,
+    "s5_fraud_fast_flow_rate": 0.85,
+    "s5_benign_fast_flow_rate": 0.18,
+    "s5_fraud_many_sources_rate": 0.8,
+    "s5_benign_many_sources_rate": 0.15,
+    "s5_fraud_new_support_payees_rate": 0.8,
+    "s5_benign_new_support_payees_rate": 0.1,
+    "s6_fraud_rare_corridor_rate": 0.8,
+    "s6_benign_rare_corridor_rate": 0.2,
+    "s6_fraud_high_bank_selection_weight": 5.0,
+    "s6_benign_high_bank_selection_weight": -2.5,
+    "s8_fraud_joint_profile_shift_rate": 0.8,
+    "s8_benign_joint_profile_shift_rate": 0.15,
+    "s8_fraud_above_profile_range_rate": 0.4,
+    "s8_benign_above_profile_range_rate": 0.06,
+    "s3_fraud_name_match_weights": [
+      0.2,
+      0.25,
+      0.55
+    ],
+    "s3_benign_name_match_weights": [
+      0.7,
+      0.2,
+      0.1
+    ]
+  },
+  "rules": {
+    "scene_cap": 30,
+    "global_cap": 100,
+    "interaction_bonus": 10,
+    "review_threshold": 30,
+    "approved_interactions": [
+      "INT-01",
+      "INT-02",
+      "INT-03"
+    ],
+    "profile_min_history": 20,
+    "profile_lookback_days": 30,
+    "velocity_minutes": 10,
+    "velocity_count_floor": 3,
+    "flow_minutes": 30,
+    "amount_deviation_medium": 3.0,
+    "amount_deviation_extreme": 5.0,
+    "quantile_amount_medium": 0.95,
+    "quantile_amount_extreme": 0.99,
+    "balance_ratio_high": 0.5,
+    "inter_arrival_short": 60,
+    "same_payee_repeat_min": 3,
+    "limit_proximity_high": 0.9,
+    "round_amount_unit": 100,
+    "new_beneficiary_days": 30,
+    "prior_txn_low_count": 1,
+    "payee_network_risk_high": 0.8,
+    "new_device_days": 7,
+    "session_risk_medium": 0.6,
+    "session_risk_high": 0.8,
+    "login_fail_high": 3,
+    "geo_distance_high": 1000,
+    "funds_latency_short": 300,
+    "in_out_ratio_high": 0.8,
+    "source_count_high": 3,
+    "new_payee_count_high": 3,
+    "corridor_novelty_low": 0.6,
+    "corridor_novelty_high": 0.8,
+    "amount_vs_corridor_medium": 2.0,
+    "amount_vs_corridor_high": 3.0,
+    "beneficiary_bank_risk_medium": 0.6,
+    "beneficiary_bank_risk_high": 0.8,
+    "category_novelty_high": 0.7,
+    "time_novelty_high": 0.7,
+    "profile_amount_medium": 3.0,
+    "profile_amount_high": 5.0,
+    "missing_context_policy": "score_only",
+    "approved_hard_controls": []
+  },
+  "segments": {
+    "Retail": {
+      "probability": 0.7,
+      "median": 400,
+      "limit": 100000,
+      "normal_upper_by_band": {
+        "low": 8000,
+        "medium": 25000,
+        "high": 100000
+      }
+    },
+    "SME": {
+      "probability": 0.25,
+      "median": 4000,
+      "limit": 1000000,
+      "normal_upper_by_band": {
+        "low": 50000,
+        "medium": 200000,
+        "high": 800000
+      }
+    },
+    "Corporate": {
+      "probability": 0.05,
+      "median": 20000,
+      "limit": 5000000,
+      "normal_upper_by_band": {
+        "low": 300000,
+        "medium": 1000000,
+        "high": 4000000
+      }
+    }
+  }
+}

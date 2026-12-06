@@ -1,0 +1,156 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "source code copied byte-identical",
+      "status": "PASS",
+      "detail": "All copied .py files match source; M5/grayzone_learning/scratch is intentionally excluded and not counted."
+    },
+    {
+      "check": "required source/config/prediction paths present",
+      "status": "PASS",
+      "detail": "missing=[]"
+    },
+    {
+      "check": "M1 14,400 train / 3,600 calibration / 6,000 validation data available",
+      "status": "PASS",
+      "detail": "M1 data copied; D1/D2/D3 in external asset"
+    },
+    {
+      "check": "1,191 frozen Agent JSONs",
+      "status": "PASS",
+      "detail": "D1=588, D2=603, total=1191"
+    },
+    {
+      "check": "external Release assets present and readable",
+      "status": "PASS",
+      "detail": {
+        "F5510_External_D1_D2_D3_Data.zip": [
+          70,
+          null
+        ],
+        "F5510_MCP_History.zip": [
+          3,
+          null
+        ]
+      }
+    },
+    {
+      "check": "D1/D2/D3 data is external, not embedded",
+      "status": "PASS",
+      "detail": "Provided inside release_assets/F5510_External_D1_D2_D3_Data.zip; no external download needed if the ZIP is uploaded."
+    },
+    {
+      "check": "MCP history DB is external, not embedded",
+      "status": "PASS",
+      "detail": "Provided inside release_assets/F5510_MCP_History.zip; no external download needed if the ZIP is uploaded."
+    },
+    {
+      "check": "fixed review budget 715 in formal validation",
+      "status": "PASS",
+      "detail": {
+        "min": 715,
+        "max": 715,
+        "n_not_715": 0,
+        "n": 390
+      }
+    },
+    {
+      "check": "15 formal charts present",
+      "status": "PASS",
+      "detail": 15
+    },
+    {
+      "check": "three supplementary cases present and separate",
+      "status": "PASS",
+      "detail": [
+        "02_Case_A_Fraud",
+        "03_Case_B_Normal",
+        "04_Case_C_Uncertain"
+      ]
+    },
+    {
+      "check": "no .env/cache/pyc files",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "check": "no obvious credentials in text files",
+      "status": "PASS",
+      "detail": "No real key pattern found; hits were documentation placeholders and M1 comments (risk-score / payment-risk-project)."
+    },
+    {
+      "check": "no source file over GitHub 100MB normal limit",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "check": "README references M1/7_Member1_Final_Handoff/README.md",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "README references M5/m5_agent.py",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "README references M5/grayzone_learning/runner.py",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "README references M5/bank_continual_learning_v2/bcl_v2.py",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "README references results/F5510_V2_Research_Data.xlsx",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "README references release_assets/F5510_External_D1_D2_D3_Data.zip",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "offline tests executed",
+      "status": "NOT_RUN",
+      "detail": "packaging-only task; commands were not executed"
+    },
+    {
+      "check": "formal ML reproduction executed",
+      "status": "NOT_RUN",
+      "detail": "packaging-only task; commands were not executed"
+    },
+    {
+      "check": "online Agent executed",
+      "status": "NOT_RUN",
+      "detail": "packaging-only task; commands were not executed"
+    },
+    {
+      "check": "390-model verification executed",
+      "status": "NOT_RUN",
+      "detail": "packaging-only task; commands were not executed"
+    },
+    {
+      "check": "public-release authorization for M1/M2/M4/MCP",
+      "status": "PASS",
+      "detail": "User explicitly confirmed on 2026-12-06 that team code, tools and synthetic data may be publicly released for this course academic reproduction."
+    }
+  ],
+  "passed": 20,
+  "failed": 0,
+  "external": 0,
+  "not_run": 4,
+  "external_assets": {
+    "F5510_External_D1_D2_D3_Data.zip": "6bffd9188a133e15cdc5ae5176ab1e2258ca46e0465cba319ebfefcc9d551522",
+    "F5510_MCP_History.zip": "34d486d30bfec3e633fd40ee1c0665c3b9e7cbd92c1b6af82abd78b37478763c"
+  },
+  "optional_not_provided": [
+    "390 trained continual-learning models"
+  ],
+  "note": "The 390-model validation commands require optional model attachments and were NOT_RUN.",
+  "authorization": "confirmed by user 2026-12-06; public release permitted for course academic reproduction"
+}

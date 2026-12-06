@@ -1,0 +1,113 @@
+{"transaction_id": "v1p2-s20261211-e00068102", "agent": "v2", "tokens": 12373, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00067284", "agent": "v2", "tokens": 12097, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00067537", "agent": "v2", "tokens": 14245, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00068177", "agent": "v2", "tokens": 11657, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00068585", "agent": "v2", "tokens": 7794, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00068710", "agent": "v2", "tokens": 14686, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00068760", "agent": "v2", "tokens": 12216, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00068833", "agent": "v2", "tokens": 6314, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00069436", "agent": "v2", "tokens": 8710, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00068971", "agent": "v2", "tokens": 9974, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00069232", "agent": "v2", "tokens": 12245, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00069711", "agent": "v2", "tokens": 11668, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00069658", "agent": "v2", "tokens": 14677, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00069933", "agent": "v2", "tokens": 12086, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00070094", "agent": "v2", "tokens": 6583, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00070133", "agent": "v2", "tokens": 12489, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00070254", "agent": "v2", "tokens": 0, "calls": 2, "error": "ModelError: output truncated by max_tokens=1600 before valid JSON (finish_reason=length)"}
+{"transaction_id": "v1p2-s20261211-e00070922", "agent": "v2", "tokens": 8685, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00070811", "agent": "v2", "tokens": 7079, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00070448", "agent": "v2", "tokens": 0, "calls": 2, "error": "ModelError: output truncated by max_tokens=1600 before valid JSON (finish_reason=length)"}
+{"transaction_id": "v1p2-s20261211-e00071211", "agent": "v2", "tokens": 9074, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00071562", "agent": "v2", "tokens": 6975, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00071695", "agent": "v2", "tokens": 14522, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00072558", "agent": "v2", "tokens": 9112, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00071186", "agent": "v2", "tokens": 12136, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00072711", "agent": "v2", "tokens": 0, "calls": 2, "error": "ModelError: output truncated by max_tokens=1600 before valid JSON (finish_reason=length)"}
+{"transaction_id": "v1p2-s20261211-e00072234", "agent": "v2", "tokens": 0, "calls": 3, "error": "ModelError: Corrupt response body (ValueError; 6758 chars received)"}
+{"transaction_id": "v1p2-s20261211-e00073059", "agent": "v2", "tokens": 9955, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00072946", "agent": "v2", "tokens": 10155, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00073093", "agent": "v2", "tokens": 6905, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00073584", "agent": "v2", "tokens": 7246, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00073230", "agent": "v2", "tokens": 12159, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00073625", "agent": "v2", "tokens": 0, "calls": 3, "error": "ModelError: output truncated by max_tokens=1600 before valid JSON (finish_reason=length)"}
+{"transaction_id": "v1p2-s20261211-e00073662", "agent": "v2", "tokens": 13483, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00073877", "agent": "v2", "tokens": 12662, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00073997", "agent": "v2", "tokens": 10493, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00073619", "agent": "v2", "tokens": 0, "calls": 2, "error": "ModelError: Corrupt response body (ValueError; 7545 chars received)"}
+{"transaction_id": "v1p2-s20261211-e00074033", "agent": "v2", "tokens": 9549, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074057", "agent": "v2", "tokens": 0, "calls": 3, "error": "ModelError: output truncated by max_tokens=1600 before valid JSON (finish_reason=length)"}
+{"transaction_id": "v1p2-s20261211-e00074021", "agent": "v2", "tokens": 7978, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074250", "agent": "v2", "tokens": 6706, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074135", "agent": "v2", "tokens": 13027, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074122", "agent": "v2", "tokens": 13017, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074452", "agent": "v2", "tokens": 10664, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074350", "agent": "v2", "tokens": 12123, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074451", "agent": "v2", "tokens": 14765, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074594", "agent": "v2", "tokens": 11919, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074565", "agent": "v2", "tokens": 12519, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00075363", "agent": "v2", "tokens": 10088, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00067483", "agent": "v2", "tokens": 12236, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00067674", "agent": "v2", "tokens": 11751, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00067857", "agent": "v2", "tokens": 12407, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00067788", "agent": "v2", "tokens": 11698, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00068002", "agent": "v2", "tokens": 9191, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261212-e00068321", "agent": "v2", "tokens": 12145, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00067889", "agent": "v2", "tokens": 14952, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00068593", "agent": "v2", "tokens": 11915, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00068954", "agent": "v2", "tokens": 8984, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261212-e00069157", "agent": "v2", "tokens": 0, "calls": 2, "error": "ModelError: output truncated by max_tokens=1600 before valid JSON (finish_reason=length)"}
+{"transaction_id": "v1p2-s20261212-e00069320", "agent": "v2", "tokens": 9144, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261212-e00069558", "agent": "v2", "tokens": 12991, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00069568", "agent": "v2", "tokens": 6991, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261212-e00069957", "agent": "v2", "tokens": 6566, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261212-e00070383", "agent": "v2", "tokens": 11802, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00070236", "agent": "v2", "tokens": 11920, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00070436", "agent": "v2", "tokens": 9216, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261212-e00070461", "agent": "v2", "tokens": 12728, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00070904", "agent": "v2", "tokens": 13878, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00071219", "agent": "v2", "tokens": 12049, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00071474", "agent": "v2", "tokens": 6041, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261212-e00071281", "agent": "v2", "tokens": 12442, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00071619", "agent": "v2", "tokens": 9298, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261212-e00071987", "agent": "v2", "tokens": 8944, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00071924", "agent": "v2", "tokens": 11835, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261212-e00072155", "agent": "v2", "tokens": 9937, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00072152", "agent": "v2", "tokens": 11796, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00071725", "agent": "v2", "tokens": 12333, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00072357", "agent": "v2", "tokens": 11838, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00072435", "agent": "v2", "tokens": 12016, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00072972", "agent": "v2", "tokens": 8967, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261212-e00072997", "agent": "v2", "tokens": 9476, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261212-e00072476", "agent": "v2", "tokens": 0, "calls": 3, "error": "ModelError: output truncated by max_tokens=1600 before valid JSON (finish_reason=length)"}
+{"transaction_id": "v1p2-s20261212-e00073271", "agent": "v2", "tokens": 9320, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261212-e00073306", "agent": "v2", "tokens": 7251, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261212-e00073277", "agent": "v2", "tokens": 12187, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00073121", "agent": "v2", "tokens": 0, "calls": 3, "error": "ModelError: output truncated by max_tokens=1600 before valid JSON (finish_reason=length)"}
+{"transaction_id": "v1p2-s20261212-e00073360", "agent": "v2", "tokens": 0, "calls": 3, "error": "ModelError: output truncated by max_tokens=1600 before valid JSON (finish_reason=length)"}
+{"transaction_id": "v1p2-s20261212-e00073469", "agent": "v2", "tokens": 0, "calls": 2, "error": "ModelError: Corrupt response body (ValueError; 7421 chars received)"}
+{"transaction_id": "v1p2-s20261212-e00073754", "agent": "v2", "tokens": 0, "calls": 3, "error": "ModelError: Corrupt response body (ValueError; 7170 chars received)"}
+{"transaction_id": "v1p2-s20261212-e00074118", "agent": "v2", "tokens": 13974, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00074225", "agent": "v2", "tokens": 12203, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00074685", "agent": "v2", "tokens": 8377, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261212-e00074302", "agent": "v2", "tokens": 12300, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00074930", "agent": "v2", "tokens": 11970, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00075198", "agent": "v2", "tokens": 12666, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00075231", "agent": "v2", "tokens": 13332, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00075503", "agent": "v2", "tokens": 11641, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00075344", "agent": "v2", "tokens": 12994, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00075365", "agent": "v2", "tokens": 11684, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00075530", "agent": "v2", "tokens": 9817, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00070254", "agent": "v2", "tokens": 7892, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00070448", "agent": "v2", "tokens": 10615, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00072234", "agent": "v2", "tokens": 8062, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00072711", "agent": "v2", "tokens": 12655, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00073619", "agent": "v2", "tokens": 6894, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261211-e00073625", "agent": "v2", "tokens": 12540, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261211-e00074057", "agent": "v2", "tokens": 7717, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261212-e00069157", "agent": "v2", "tokens": 12843, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00072476", "agent": "v2", "tokens": 12456, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00073121", "agent": "v2", "tokens": 11749, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00073360", "agent": "v2", "tokens": 13082, "calls": 3, "error": null}
+{"transaction_id": "v1p2-s20261212-e00073469", "agent": "v2", "tokens": 9019, "calls": 2, "error": null}
+{"transaction_id": "v1p2-s20261212-e00073754", "agent": "v2", "tokens": 12366, "calls": 3, "error": null}

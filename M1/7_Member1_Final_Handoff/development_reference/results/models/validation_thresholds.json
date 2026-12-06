@@ -1,0 +1,212 @@
+[
+  {
+    "model": "B",
+    "model_seed": 11,
+    "threshold": 0.512,
+    "selection_split": "validation",
+    "objective": "max recall at validation FPR <= 0.05",
+    "validation_metrics": {
+      "recall": 0.41397849462365593,
+      "fpr": 0.049707602339181284,
+      "precision": 0.2103825136612022,
+      "f1": 0.27898550724637683,
+      "review_rate": 0.061,
+      "tp": 77,
+      "fp": 289,
+      "tn": 5525,
+      "fn": 109,
+      "n": 6000,
+      "fraud_count": 186,
+      "fraud_rate": 0.031
+    }
+  },
+  {
+    "model": "B",
+    "model_seed": 22,
+    "threshold": 0.532,
+    "selection_split": "validation",
+    "objective": "max recall at validation FPR <= 0.05",
+    "validation_metrics": {
+      "recall": 0.4032258064516129,
+      "fpr": 0.048503611971104234,
+      "precision": 0.21008403361344538,
+      "f1": 0.27624309392265195,
+      "review_rate": 0.0595,
+      "tp": 75,
+      "fp": 282,
+      "tn": 5532,
+      "fn": 111,
+      "n": 6000,
+      "fraud_count": 186,
+      "fraud_rate": 0.031
+    }
+  },
+  {
+    "model": "B",
+    "model_seed": 33,
+    "threshold": 0.55,
+    "selection_split": "validation",
+    "objective": "max recall at validation FPR <= 0.05",
+    "validation_metrics": {
+      "recall": 0.3978494623655914,
+      "fpr": 0.043343653250773995,
+      "precision": 0.22699386503067484,
+      "f1": 0.2890625,
+      "review_rate": 0.05433333333333333,
+      "tp": 74,
+      "fp": 252,
+      "tn": 5562,
+      "fn": 112,
+      "n": 6000,
+      "fraud_count": 186,
+      "fraud_rate": 0.031
+    }
+  },
+  {
+    "model": "B",
+    "model_seed": 44,
+    "threshold": 0.532,
+    "selection_split": "validation",
+    "objective": "max recall at validation FPR <= 0.05",
+    "validation_metrics": {
+      "recall": 0.3924731182795699,
+      "fpr": 0.04936360509115927,
+      "precision": 0.20277777777777778,
+      "f1": 0.2673992673992674,
+      "review_rate": 0.06,
+      "tp": 73,
+      "fp": 287,
+      "tn": 5527,
+      "fn": 113,
+      "n": 6000,
+      "fraud_count": 186,
+      "fraud_rate": 0.031
+    }
+  },
+  {
+    "model": "B",
+    "model_seed": 55,
+    "threshold": 0.53,
+    "selection_split": "validation",
+    "objective": "max recall at validation FPR <= 0.05",
+    "validation_metrics": {
+      "recall": 0.41397849462365593,
+      "fpr": 0.049707602339181284,
+      "precision": 0.2103825136612022,
+      "f1": 0.27898550724637683,
+      "review_rate": 0.061,
+      "tp": 77,
+      "fp": 289,
+      "tn": 5525,
+      "fn": 109,
+      "n": 6000,
+      "fraud_count": 186,
+      "fraud_rate": 0.031
+    }
+  },
+  {
+    "model": "B_plus",
+    "model_seed": 11,
+    "threshold": 0.448,
+    "selection_split": "validation",
+    "objective": "max recall at validation FPR <= 0.05",
+    "validation_metrics": {
+      "recall": 0.6397849462365591,
+      "fpr": 0.049707602339181284,
+      "precision": 0.2916666666666667,
+      "f1": 0.4006734006734007,
+      "review_rate": 0.068,
+      "tp": 119,
+      "fp": 289,
+      "tn": 5525,
+      "fn": 67,
+      "n": 6000,
+      "fraud_count": 186,
+      "fraud_rate": 0.031
+    }
+  },
+  {
+    "model": "B_plus",
+    "model_seed": 22,
+    "threshold": 0.464,
+    "selection_split": "validation",
+    "objective": "max recall at validation FPR <= 0.05",
+    "validation_metrics": {
+      "recall": 0.6075268817204301,
+      "fpr": 0.049707602339181284,
+      "precision": 0.2810945273631841,
+      "f1": 0.3843537414965986,
+      "review_rate": 0.067,
+      "tp": 113,
+      "fp": 289,
+      "tn": 5525,
+      "fn": 73,
+      "n": 6000,
+      "fraud_count": 186,
+      "fraud_rate": 0.031
+    }
+  },
+  {
+    "model": "B_plus",
+    "model_seed": 33,
+    "threshold": 0.456,
+    "selection_split": "validation",
+    "objective": "max recall at validation FPR <= 0.05",
+    "validation_metrics": {
+      "recall": 0.6505376344086021,
+      "fpr": 0.04919160646714826,
+      "precision": 0.2972972972972973,
+      "f1": 0.40809443507588533,
+      "review_rate": 0.06783333333333333,
+      "tp": 121,
+      "fp": 286,
+      "tn": 5528,
+      "fn": 65,
+      "n": 6000,
+      "fraud_count": 186,
+      "fraud_rate": 0.031
+    }
+  },
+  {
+    "model": "B_plus",
+    "model_seed": 44,
+    "threshold": 0.462,
+    "selection_split": "validation",
+    "objective": "max recall at validation FPR <= 0.05",
+    "validation_metrics": {
+      "recall": 0.6236559139784946,
+      "fpr": 0.048847609219126245,
+      "precision": 0.29,
+      "f1": 0.39590443686006827,
+      "review_rate": 0.06666666666666667,
+      "tp": 116,
+      "fp": 284,
+      "tn": 5530,
+      "fn": 70,
+      "n": 6000,
+      "fraud_count": 186,
+      "fraud_rate": 0.031
+    }
+  },
+  {
+    "model": "B_plus",
+    "model_seed": 55,
+    "threshold": 0.45,
+    "selection_split": "validation",
+    "objective": "max recall at validation FPR <= 0.05",
+    "validation_metrics": {
+      "recall": 0.6505376344086021,
+      "fpr": 0.04953560371517028,
+      "precision": 0.29584352078239606,
+      "f1": 0.40672268907563025,
+      "review_rate": 0.06816666666666667,
+      "tp": 121,
+      "fp": 288,
+      "tn": 5526,
+      "fn": 65,
+      "n": 6000,
+      "fraud_count": 186,
+      "fraud_rate": 0.031
+    }
+  }
+]

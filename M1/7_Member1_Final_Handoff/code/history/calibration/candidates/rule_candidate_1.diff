@@ -1,0 +1,29 @@
+--- original_policy_v1.1.py
++++ rule_candidate_1.py
+@@ -1,4 +1,4 @@
+-"""Teammate policy v1.1. Truth fields are never read by the engine."""
++"""Unfrozen calibration candidate 1: only S2-R1 trigger and S8-R1 points change."""
+ 
+ 
+ def evaluate(f, config):
+@@ -29,7 +29,10 @@
+     velocity = ((f.get('txn_count_p95') is not None and ge('txn_count_window', f['txn_count_p95'])) or
+                 (f.get('sum_amount_p95') is not None and ge('sum_amount_window', f['sum_amount_p95'])))
+     repeat = le('inter_arrival_sec', p['inter_arrival_short']) and ge('same_payee_count_window', p['same_payee_repeat_min']) and not f.get('verified_network_retry', False)
+-    if velocity:
++    # Change only R1; R3 retains its original velocity condition.
++    velocity_r1 = ((f.get('txn_count_p95') is not None and ge('txn_count_window', f['txn_count_p95'])) or
++                   (f.get('sum_amount_p95') is not None and ge('sum_amount_window', f['sum_amount_p95']) and ge('txn_count_window', 2)))
++    if velocity_r1:
+         hit('S2-R1', 20, ['txn_count_window', 'sum_amount_window', 'txn_count_p95', 'sum_amount_p95'])
+     if repeat:
+         hit('S2-R2', 20, ['inter_arrival_sec', 'same_payee_count_window', 'retry_count'])
+@@ -80,7 +83,7 @@
+         hit('S7-R2', 30, ['customer_warning_response', 'instruction_urgency', 'customer_contact_context'])
+ 
+     if sufficient and ge('category_novelty', p['category_novelty_high']) and ge('time_novelty', p['time_novelty_high']):
+-        hit('S8-R1', 20, ['category_novelty', 'time_novelty', 'history_txn_count'])
++        hit('S8-R1', 30, ['category_novelty', 'time_novelty', 'history_txn_count'])
+     if sufficient and ge('amount_vs_customer_median', p['profile_amount_medium']) and f.get('normal_amount_upper') is not None and ge('amount', f['normal_amount_upper']):
+         hit('S8-R2', 30 if ge('amount_vs_customer_median', p['profile_amount_high']) else 20,
+             ['amount', 'normal_amount_upper', 'amount_vs_customer_median', 'customer_segment', 'stated_income_or_turnover_band'])

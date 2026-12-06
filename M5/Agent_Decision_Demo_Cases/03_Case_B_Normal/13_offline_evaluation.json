@@ -1,0 +1,13 @@
+{
+  "ground_truth": 0,
+  "scenario_truth": "S6",
+  "fraud_mechanism": "none",
+  "historical_verdict": "NORMAL",
+  "historical_raw_label": "NORMAL",
+  "historical_error": null,
+  "historical_tokens": 12223,
+  "historical_latency_ms": 9571.259,
+  "historical_config_hash": "9cda27d457fef7eb8b0a8f1bce52d685021c8c1b04b2ca6af7ea5e3f32eef93c",
+  "new_config_hash": "9cda27d457fef7eb8b0a8f1bce52d685021c8c1b04b2ca6af7ea5e3f32eef93c",
+  "config_hash_match": true
+}

@@ -1,0 +1,17 @@
+{
+  "hashes": {
+    "M5/grayzone_learning/prompts/v1.txt": "02d12dcd373ae602668827837725be483687acaa23d06bc64fe7a1cde0355f94",
+    "M5/grayzone_learning/prompts/v1_legacy_2026-12-05.txt": "b4cd7828e38ffd166204c0fb4484402e892f8b9f7c9b53c77eb20f13c79c81ed",
+    "M5/grayzone_learning/prompts/v2_evidence_fusion.txt": "5e076c0f667d5f883b3f71d17236757d4abee7acaa2d48d8f8cbdf036f5ff782",
+    "D1_v1_records": 588,
+    "D2_v1_records": 603
+  },
+  "v1_config_hash": "9cda27d457fef7eb8b0a8f1bce52d685021c8c1b04b2ca6af7ea5e3f32eef93c",
+  "untouched": [
+    "D1/D2/D3 investigations",
+    "R1/R2 models",
+    "human_59c2b017ad*",
+    "70/70/30 config",
+    "budget_state.json"
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "columns": [
+    "amount",
+    "amount_vs_customer_median",
+    "amount_percentile_customer",
+    "history_txn_count",
+    "account_age_days",
+    "balance_ratio",
+    "txn_count_window",
+    "sum_amount_window",
+    "txn_count_p95",
+    "sum_amount_p95",
+    "inter_arrival_sec",
+    "same_payee_count_window",
+    "retry_count",
+    "limit_proximity",
+    "round_amount_flag",
+    "is_first_payee",
+    "device_age_days",
+    "device_change_flag",
+    "login_fail_count_1h",
+    "is_cross_border",
+    "beneficiary_age_days",
+    "payee_prior_txn_count_30d",
+    "recent_payee_change",
+    "payee_network_risk",
+    "beneficiary_bank_risk",
+    "session_risk",
+    "geo_distance_km",
+    "auth_method_novel",
+    "ip_country_novel",
+    "inflow_sum_window",
+    "outflow_sum_window",
+    "projected_outflow_sum_window",
+    "in_out_ratio",
+    "source_counterparty_count",
+    "funds_latency_sec",
+    "new_payee_count",
+    "corridor_novelty",
+    "amount_vs_corridor",
+    "category_novelty",
+    "time_novelty",
+    "normal_amount_upper",
+    "customer_segment",
+    "sca_result",
+    "auth_method",
+    "channel",
+    "payee_name_match_status",
+    "payee_category",
+    "stated_income_or_turnover_band",
+    "instruction_urgency",
+    "customer_contact_context",
+    "customer_warning_response",
+    "corridor",
+    "velocity_count_ratio",
+    "velocity_amount_ratio",
+    "new_payee_amount",
+    "new_device_payee",
+    "retry_amount",
+    "history_short",
+    "missing_numeric_count",
+    "log1p_amount",
+    "log1p_amount_vs_customer_median",
+    "log1p_balance_ratio",
+    "log1p_inter_arrival_sec"
+  ],
+  "cats": [
+    "customer_segment",
+    "sca_result",
+    "auth_method",
+    "channel",
+    "payee_name_match_status",
+    "payee_category",
+    "stated_income_or_turnover_band",
+    "instruction_urgency",
+    "customer_contact_context",
+    "customer_warning_response",
+    "corridor"
+  ],
+  "maps": {
+    "customer_segment": {
+      "Retail": 0,
+      "SME": 1,
+      "Corporate": 2
+    },
+    "sca_result": {
+      "success": 0
+    },
+    "auth_method": {
+      "app_approval": 0,
+      "sms_otp": 1,
+      "biometric": 2
+    },
+    "channel": {
+      "mobile": 0
+    },
+    "payee_name_match_status": {
+      "match": 0,
+      "partial_match": 1,
+      "mismatch": 2,
+      "unable_to_confirm": 3
+    },
+    "payee_category": {
+      "retail": 0,
+      "supplier": 1,
+      "education": 2,
+      "services": 3,
+      "family": 4
+    },
+    "stated_income_or_turnover_band": {
+      "medium": 0,
+      "low": 1,
+      "high": 2
+    },
+    "instruction_urgency": {
+      "low": 0,
+      "high": 1,
+      "medium": 2
+    },
+    "customer_contact_context": {
+      "normal": 0,
+      "__MISSING__": 1
+    },
+    "customer_warning_response": {
+      "not_shown": 0,
+      "__MISSING__": 1
+    },
+    "corridor": {
+      "HK->HK": 0,
+      "HK->CN": 1,
+      "HK->SG": 2,
+      "HK->GB": 3,
+      "HK->US": 4
+    }
+  }
+}

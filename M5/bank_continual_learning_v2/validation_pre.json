@@ -1,0 +1,287 @@
+{
+  "status": "PASS",
+  "passed": 48,
+  "failed": 0,
+  "not_run": 0,
+  "total": 48,
+  "checks": [
+    {
+      "check": "partition sizes 14400/3600/6000/6000",
+      "status": "PASS",
+      "detail": {
+        "fit": 14400,
+        "calibration": 3600,
+        "validation": 6000,
+        "D3": 6000
+      }
+    },
+    {
+      "check": "D3 fraud count",
+      "status": "PASS",
+      "detail": 197
+    },
+    {
+      "check": "all labels binary 0/1",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "partition isolation (transaction ids)",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "no D3 id in feedback",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "no D3 id in any original split",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "feedback ids disjoint from fit/cal/val",
+      "status": "PASS",
+      "detail": 0
+    },
+    {
+      "check": "exact task inventory 6/30/30/330/60/0",
+      "status": "PASS",
+      "detail": {
+        "smoke": 6,
+        "main-only": 30,
+        "g1-only": 30,
+        "full": 330,
+        "ablation-only": 60,
+        "export-only": 0
+      }
+    },
+    {
+      "check": "g1-only equals the 30 G1 tasks inside full",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "full contains no ablation task",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "core group counts G1/G2/G3 = 30/270/30",
+      "status": "PASS",
+      "detail": {
+        "g1": 30,
+        "g3": 30,
+        "g2": 270
+      }
+    },
+    {
+      "check": "ablation group counts G1/G2 = 30/30",
+      "status": "PASS",
+      "detail": {
+        "g1": 30,
+        "g2": 30
+      }
+    },
+    {
+      "check": "task ids unique per mode",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "unknown mode raises instead of falling back to configs()",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "R1 PASS rows identical after transaction_id sort/reset_index",
+      "status": "PASS",
+      "detail": 3675
+    },
+    {
+      "check": "R1 HUMAN rows identical after transaction_id sort/reset_index",
+      "status": "PASS",
+      "detail": 73
+    },
+    {
+      "check": "R1 PASS/HUMAN ids sorted and index reset",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "R1 G3 grey labels equal ground truth",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "R1 G3 grey label_correct all true",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "R1 human errors identical across G1/G2/G3",
+      "status": "PASS",
+      "detail": 3
+    },
+    {
+      "check": "R2 PASS rows identical after transaction_id sort/reset_index",
+      "status": "PASS",
+      "detail": 7536
+    },
+    {
+      "check": "R2 HUMAN rows identical after transaction_id sort/reset_index",
+      "status": "PASS",
+      "detail": 103
+    },
+    {
+      "check": "R2 PASS/HUMAN ids sorted and index reset",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "R2 G3 grey labels equal ground truth",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "R2 G3 grey label_correct all true",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "R2 human errors identical across G1/G2/G3",
+      "status": "PASS",
+      "detail": 5
+    },
+    {
+      "check": "R2 PASS+HUMAN transaction count = 7639",
+      "status": "PASS",
+      "detail": 7639
+    },
+    {
+      "check": "R2 PASS+HUMAN frame has unique sorted ids",
+      "status": "PASS",
+      "detail": 7639
+    },
+    {
+      "check": "R2 keeps every R1 id for g1",
+      "status": "PASS",
+      "detail": 4079
+    },
+    {
+      "check": "R2 preserves R1 labels for g1",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "R2 keeps every R1 id for g2",
+      "status": "PASS",
+      "detail": 4100
+    },
+    {
+      "check": "R2 preserves R1 labels for g2",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "R2 keeps every R1 id for g3",
+      "status": "PASS",
+      "detail": 4147
+    },
+    {
+      "check": "R2 preserves R1 labels for g3",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "quality control: correct G1 selected iff u<0.70",
+      "status": "PASS",
+      "detail": 390
+    },
+    {
+      "check": "quality control: wrong G1 selected iff u<0.10",
+      "status": "PASS",
+      "detail": 14
+    },
+    {
+      "check": "quality control: G2 uses assisted correctness",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "quality control: G3 grey selection uses 70% availability",
+      "status": "PASS",
+      "detail": 588
+    },
+    {
+      "check": "quality control realisation near 70%/10%",
+      "status": "PASS",
+      "detail": {
+        "correct_rate": 0.6770833333333334,
+        "wrong_rate": 0.09655172413793103
+      }
+    },
+    {
+      "check": "PASS availability near 70%",
+      "status": "PASS",
+      "detail": {
+        "available": 5279,
+        "selected": 3675,
+        "rate": 0.6961545747300625
+      }
+    },
+    {
+      "check": "PASS sample independent of A/B",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "deterministic hash u(stream, ...) in [0,1)",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "feedback replay deterministic",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "UNCERTAIN/FAILED keep human label",
+      "status": "PASS",
+      "detail": 3830
+    },
+    {
+      "check": "fixed review budget = 715",
+      "status": "PASS",
+      "detail": 715
+    },
+    {
+      "check": "27 x 5 = 135 feedback configs",
+      "status": "PASS",
+      "detail": 135
+    },
+    {
+      "check": "no GT/simulated field in model features",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "main configuration is 80/70/10 seed 1001",
+      "status": "PASS",
+      "detail": {
+        "H": 0.8,
+        "A": 0.7,
+        "B": 0.1,
+        "seed": 1001
+      }
+    }
+  ],
+  "mode": "pre",
+  "config": {
+    "H": 0.8,
+    "A": 0.7,
+    "B": 0.1,
+    "seed": 1001
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema": [
+    "transaction_id",
+    "p_b",
+    "total_score",
+    "scene_scores",
+    "rule_hits",
+    "interaction_ids",
+    "interaction_bonus",
+    "missing_reasons",
+    "transaction"
+  ],
+  "key_order": [
+    "transaction_id",
+    "p_b",
+    "total_score",
+    "scene_scores",
+    "rule_hits",
+    "interaction_ids",
+    "interaction_bonus",
+    "missing_reasons",
+    "transaction"
+  ],
+  "serialization": "json.dumps(ensure_ascii=False) default separators",
+  "duplication": [
+    "score_context.transaction duplicates state.transaction",
+    "score_context.p_b duplicates state.transaction.p",
+    "score_context.total_score duplicates the rule score already in state"
+  ],
+  "cache_note": "FINALIZATION_PROMPT is appended to the system message, changing the prefix on the last turn and lowering cache hits (recorded, not changed)."
+}

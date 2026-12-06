@@ -1,0 +1,281 @@
+{
+  "mode": "g1",
+  "status": "PASS",
+  "checks": 30,
+  "passed": 30,
+  "failed": 0,
+  "not_run": 0,
+  "max_numeric_difference": 1.1102230246251565e-16,
+  "tasks": [
+    {
+      "task": "g1-R1-H0.70-s1001",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18437,
+      "issues": []
+    },
+    {
+      "task": "g1-R2-H0.70-s1001",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22649,
+      "issues": []
+    },
+    {
+      "task": "g1-R1-H0.70-s1002",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18476,
+      "issues": []
+    },
+    {
+      "task": "g1-R2-H0.70-s1002",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22541,
+      "issues": []
+    },
+    {
+      "task": "g1-R1-H0.70-s1003",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18425,
+      "issues": []
+    },
+    {
+      "task": "g1-R2-H0.70-s1003",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22483,
+      "issues": []
+    },
+    {
+      "task": "g1-R1-H0.70-s1004",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18482,
+      "issues": []
+    },
+    {
+      "task": "g1-R2-H0.70-s1004",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22585,
+      "issues": []
+    },
+    {
+      "task": "g1-R1-H0.70-s1005",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18497,
+      "issues": []
+    },
+    {
+      "task": "g1-R2-H0.70-s1005",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22587,
+      "issues": []
+    },
+    {
+      "task": "g1-R1-H0.80-s1001",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18479,
+      "issues": []
+    },
+    {
+      "task": "g1-R2-H0.80-s1001",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22729,
+      "issues": []
+    },
+    {
+      "task": "g1-R1-H0.80-s1002",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18513,
+      "issues": []
+    },
+    {
+      "task": "g1-R2-H0.80-s1002",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22607,
+      "issues": []
+    },
+    {
+      "task": "g1-R1-H0.80-s1003",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18458,
+      "issues": []
+    },
+    {
+      "task": "g1-R2-H0.80-s1003",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22570,
+      "issues": []
+    },
+    {
+      "task": "g1-R1-H0.80-s1004",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18523,
+      "issues": []
+    },
+    {
+      "task": "g1-R2-H0.80-s1004",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22654,
+      "issues": []
+    },
+    {
+      "task": "g1-R1-H0.80-s1005",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18547,
+      "issues": []
+    },
+    {
+      "task": "g1-R2-H0.80-s1005",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22687,
+      "issues": []
+    },
+    {
+      "task": "g1-R1-H0.90-s1001",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18520,
+      "issues": []
+    },
+    {
+      "task": "g1-R2-H0.90-s1001",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22809,
+      "issues": []
+    },
+    {
+      "task": "g1-R1-H0.90-s1002",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18559,
+      "issues": []
+    },
+    {
+      "task": "g1-R2-H0.90-s1002",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22699,
+      "issues": []
+    },
+    {
+      "task": "g1-R1-H0.90-s1003",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18495,
+      "issues": []
+    },
+    {
+      "task": "g1-R2-H0.90-s1003",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22627,
+      "issues": []
+    },
+    {
+      "task": "g1-R1-H0.90-s1004",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18568,
+      "issues": []
+    },
+    {
+      "task": "g1-R2-H0.90-s1004",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22744,
+      "issues": []
+    },
+    {
+      "task": "g1-R1-H0.90-s1005",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": 1.1102230246251565e-16,
+      "n_train": 18585,
+      "issues": []
+    },
+    {
+      "task": "g1-R2-H0.90-s1005",
+      "status": "PASS",
+      "max_abs_diff": 1.1102230246251565e-16,
+      "max_abs_diff_D3": 1.1102230246251565e-16,
+      "max_abs_diff_D2": null,
+      "n_train": 22760,
+      "issues": []
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "mode": "offline",
+  "transactions": [
+    "v1p2-s20261211-e00067283",
+    "v1p2-s20261211-e00067284",
+    "v1p2-s20261211-e00067323"
+  ],
+  "pairs": 12,
+  "baseline_avg_est": 3562.7,
+  "optimized_avg_est": 3478.0,
+  "reduction_ratio": 0.0238,
+  "method": "estimated",
+  "real_measurement": "PENDING operator benchmark --mode real"
+}

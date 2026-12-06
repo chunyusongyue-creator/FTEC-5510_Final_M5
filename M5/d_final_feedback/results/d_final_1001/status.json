@@ -1,0 +1,27 @@
+{
+  "prepare": "done",
+  "investigate": "partial",
+  "evaluate": "pending",
+  "learn": "pending",
+  "report": "pending",
+  "candidates": 597,
+  "investigate_stats": {
+    "complete": 10,
+    "expected": 1194,
+    "run": {
+      "done": 10,
+      "cached": 0,
+      "failed": 0
+    },
+    "budget": {
+      "calls": 20,
+      "tokens": 128499
+    },
+    "agents": [
+      "v0",
+      "v1"
+    ],
+    "limited": true,
+    "fake": false
+  }
+}

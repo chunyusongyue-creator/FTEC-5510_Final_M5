@@ -1,0 +1,15 @@
+{
+  "seed": 1001,
+  "n": 100,
+  "sources": {
+    "D1_candidates": "C:\\Users\\Lenovo\\Desktop\\F5510\\M5\\official_results\\official_1001\\D1_agent_candidates.csv",
+    "D2_candidates": "C:\\Users\\Lenovo\\Desktop\\F5510\\M5\\official_results\\official_1001\\D2_agent_candidates.csv"
+  },
+  "composition": {
+    "D1|0": 38,
+    "D1|1": 11,
+    "D2|0": 38,
+    "D2|1": 13
+  },
+  "note": "Development sample only, not an independent test set. Labels used for offline sampling/evaluation; never passed to the agent."
+}
